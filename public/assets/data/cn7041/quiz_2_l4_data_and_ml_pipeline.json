@@ -1,0 +1,671 @@
+[
+  {
+    "id": "l45-01",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "ML pipeline",
+    "type": "true_false",
+    "question": "In real ML projects, much of the time goes into the data steps: collecting, cleaning and preparing data.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. The data steps usually take most of the time. A great algorithm with bad data still gives a bad model.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-02",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "ML pipeline",
+    "type": "multiple",
+    "question": "Which is the first step of the ML pipeline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collect data"
+      },
+      {
+        "id": "B",
+        "text": "Define the problem"
+      },
+      {
+        "id": "C",
+        "text": "Choose and train a model"
+      },
+      {
+        "id": "D",
+        "text": "Deploy and monitor"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Define the problem first: who uses it, what goes in, what comes out, what happens if it is wrong.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-03",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "ML pipeline",
+    "type": "true_false",
+    "question": "Once a model is deployed, it is finished. The pipeline is a straight line.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. The pipeline is a loop: monitor, collect feedback, retrain. A model is never finished.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-04",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Cooking analogy",
+    "type": "multiple",
+    "question": "In the cooking analogy, 'keep a portion aside so a new guest can taste it' matches which ML step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Define the problem"
+      },
+      {
+        "id": "B",
+        "text": "Split, then test on unseen data"
+      },
+      {
+        "id": "C",
+        "text": "Deploy and monitor"
+      },
+      {
+        "id": "D",
+        "text": "Clean the data"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "The test set is kept aside and never seen in training, so it can judge fairly.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-05",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Data leakage",
+    "type": "multiple",
+    "question": "'The taster watched you cook and knew the answer.' In ML, this is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Overfitting"
+      },
+      {
+        "id": "B",
+        "text": "Data bias"
+      },
+      {
+        "id": "C",
+        "text": "Data leakage"
+      },
+      {
+        "id": "D",
+        "text": "Underfitting"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "Data leakage: test information gets into training. The score looks excellent but fails in real use.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-06",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Data quality",
+    "type": "multiple",
+    "question": "Which of these are data quality problems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An age is missing"
+      },
+      {
+        "id": "B",
+        "text": "An age of 250"
+      },
+      {
+        "id": "C",
+        "text": "'Yes', 'Y' and 'no' in the same column"
+      },
+      {
+        "id": "D",
+        "text": "The same row appears twice"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four: missing, impossible, inconsistent and duplicate. Fix them and write down what you changed.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-07",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Data quality",
+    "type": "true_false",
+    "question": "Filling a missing value with the median is one way to handle missing data.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. Options: remove the row (if few), fill in (e.g., median), correct it or ask an expert.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-08",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Categorical data",
+    "type": "multiple",
+    "question": "Why should we not code cities as London = 1, Delhi = 2, Kathmandu = 3?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The model may think Kathmandu is 'bigger' than London"
+      },
+      {
+        "id": "B",
+        "text": "It uses too much memory"
+      },
+      {
+        "id": "C",
+        "text": "Cities can never be features"
+      },
+      {
+        "id": "D",
+        "text": "Python cannot read numbers"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Numbers have an order, cities do not. Use one-hot encoding.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-09",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "One-hot encoding",
+    "type": "multiple",
+    "question": "One-hot encoding means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deleting all categories"
+      },
+      {
+        "id": "B",
+        "text": "Scaling numbers to 0 to 1"
+      },
+      {
+        "id": "C",
+        "text": "Giving each category a random number"
+      },
+      {
+        "id": "D",
+        "text": "One column per category, with 1 or 0"
+      }
+    ],
+    "answer": ["D"],
+    "explanation": "Each category gets its own column, e.g. London = 1 0 0. No false order.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-10",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Scaling",
+    "type": "true_false",
+    "question": "Scaling is only needed for text data.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. Scaling is for numbers on very different ranges (e.g., salary 30,000 and age 30) so one does not dominate.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-11",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Numerical vs categorical",
+    "type": "multiple",
+    "question": "Which of these is numerical data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blood group"
+      },
+      {
+        "id": "B",
+        "text": "City"
+      },
+      {
+        "id": "C",
+        "text": "Heart rate"
+      },
+      {
+        "id": "D",
+        "text": "Smoker: yes or no"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "Heart rate is a number. The others are categories.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-12",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Feature engineering",
+    "type": "multiple",
+    "question": "Which of these are examples of feature engineering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Date of birth -> age"
+      },
+      {
+        "id": "B",
+        "text": "Height and weight -> BMI"
+      },
+      {
+        "id": "C",
+        "text": "Time stamp -> hour of day"
+      },
+      {
+        "id": "D",
+        "text": "Raw sensor signal -> mean and variance"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four make better features from raw data.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-13",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Feature selection",
+    "type": "true_false",
+    "question": "A patient's ID number is a useful feature for predicting disease.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. An ID does not cause disease. Exclude IDs from model inputs (keep them separately to identify patients and prevent leakage).",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-14",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Who makes features",
+    "type": "multiple",
+    "question": "For mammogram images, who mostly makes the features?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The patient"
+      },
+      {
+        "id": "B",
+        "text": "We type them in by hand"
+      },
+      {
+        "id": "C",
+        "text": "Deep learning learns them from the pixels"
+      },
+      {
+        "id": "D",
+        "text": "Images have no features"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "For images, deep learning finds its own features (lumps, edges, white spots).",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-15",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Train/validate/test",
+    "type": "true_false",
+    "question": "The test set should be used only at the end, after the model is chosen.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. Study (train), practise test (validation), final exam (test). Never study the exam paper.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-16",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Cross-validation",
+    "type": "multiple",
+    "question": "5-fold cross-validation gives 94%, 91%, 96%, 93% and 95%. What is the average?",
+    "options": [
+      {
+        "id": "A",
+        "text": "94%"
+      },
+      {
+        "id": "B",
+        "text": "96%"
+      },
+      {
+        "id": "C",
+        "text": "91%"
+      },
+      {
+        "id": "D",
+        "text": "93.8%"
+      }
+    ],
+    "answer": ["D"],
+    "explanation": "(94+91+96+93+95) / 5 = 469 / 5 = 93.8%.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-17",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Overfitting",
+    "type": "multiple",
+    "question": "A model scores 100% on training data and 80% on test data. This is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data drift"
+      },
+      {
+        "id": "B",
+        "text": "Underfitting"
+      },
+      {
+        "id": "C",
+        "text": "A good fit"
+      },
+      {
+        "id": "D",
+        "text": "Overfitting"
+      }
+    ],
+    "answer": ["D"],
+    "explanation": "Very high on train, much lower on test = memorised the training data.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-18",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Underfitting",
+    "type": "true_false",
+    "question": "Underfitting means low scores on both training and test data.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True, e.g., 65% train and 63% test. The model is too simple.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-19",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Accuracy",
+    "type": "multiple",
+    "question": "1,000 people are tested. 10 are sick. A 'lazy' model says 'healthy' to everyone. What is its accuracy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "99%"
+      },
+      {
+        "id": "B",
+        "text": "10%"
+      },
+      {
+        "id": "C",
+        "text": "1%"
+      },
+      {
+        "id": "D",
+        "text": "90%"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "990 / 1,000 = 99%, but it found 0 of the 10 sick people. Accuracy hides the problem on unbalanced classes.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-20",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Validation set",
+    "type": "multiple",
+    "question": "Data is split into about 70% training, 15% validation and 15% test. What is the validation set for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The final exam on unseen data"
+      },
+      {
+        "id": "B",
+        "text": "A practise test, to tune the model"
+      },
+      {
+        "id": "C",
+        "text": "Training the model"
+      },
+      {
+        "id": "D",
+        "text": "Removing bad rows"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Validation is the practice test used to tune the model.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-21",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Features vs label",
+    "type": "multiple",
+    "question": "In the breast cancer dataset, what is the label?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cell radius"
+      },
+      {
+        "id": "B",
+        "text": "Texture"
+      },
+      {
+        "id": "C",
+        "text": "Malignant or benign"
+      },
+      {
+        "id": "D",
+        "text": "569"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "The label is the answer to predict. Radius and texture are features; 569 is the number of cases.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-22",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Generalisation",
+    "type": "true_false",
+    "question": "Generalisation means a model works well on new, unseen data, not just on the training data.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. It is the real goal.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-23",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Data leakage",
+    "type": "multiple",
+    "question": "Which of these are examples of data leakage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The same patient in both training and test data"
+      },
+      {
+        "id": "B",
+        "text": "Scaling with the whole dataset before splitting"
+      },
+      {
+        "id": "C",
+        "text": "Using 'chemotherapy given' to predict cancer"
+      },
+      {
+        "id": "D",
+        "text": "Filling missing values using the whole dataset before splitting"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four. Split first, split by person, keep the test set locked away.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-24",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Data drift",
+    "type": "true_false",
+    "question": "Data drift means the real world changes after deployment, e.g., new users, new devices, new behaviour.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. This is why we monitor after deployment.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-25",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L4",
+    "topic": "Deployment",
+    "type": "multiple",
+    "question": "Google's eye-screening model did very well in the lab, but had problems in Thai clinics. Why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The model was badly trained"
+      },
+      {
+        "id": "B",
+        "text": "Real photos and settings were different from the lab"
+      },
+      {
+        "id": "C",
+        "text": "The doctors refused to use it"
+      },
+      {
+        "id": "D",
+        "text": "There were no patients"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Poor lighting and busy clinics meant over 1 in 5 photos were rejected. The real world was different. Test with real users in real places.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  }
+]

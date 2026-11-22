@@ -1,0 +1,302 @@
+[
+  {
+    "id": "q2p-11",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "Narrow AI",
+    "type": "multiple",
+    "question": "Which statements about narrow (weak) AI are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is designed for one specific task."
+      },
+      {
+        "id": "B",
+        "text": "It can easily move its skill to a completely different job."
+      },
+      {
+        "id": "C",
+        "text": "A chess AI that beats world champions is an example."
+      },
+      {
+        "id": "D",
+        "text": "It is useless because it is 'weak'."
+      }
+    ],
+    "answer": ["A", "C"],
+    "explanation": "A and C. 'Weak' means narrow scope, not poor quality; it cannot transfer skill to a new domain.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-12",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "AGI",
+    "type": "multiple",
+    "question": "Which statements about AGI (Artificial General Intelligence) are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AGI was achieved in 2025."
+      },
+      {
+        "id": "B",
+        "text": "AGI would match humans across most cognitive tasks."
+      },
+      {
+        "id": "C",
+        "text": "Experts agree AGI will arrive in 2027."
+      },
+      {
+        "id": "D",
+        "text": "AGI means the same as superintelligence."
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "B only. AGI is not yet achieved; experts disagree on whether and when; superintelligence goes far beyond the best humans.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-13",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "Google Translate history",
+    "type": "multiple",
+    "question": "How did Google Translate change over time? Which are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 2006: statistical machine translation (phrase by phrase)."
+      },
+      {
+        "id": "B",
+        "text": "2016: neural machine translation (deep learning, whole sentence)."
+      },
+      {
+        "id": "C",
+        "text": "2025: the Gemini-powered version made it AGI."
+      },
+      {
+        "id": "D",
+        "text": "Every stage is still narrow AI."
+      }
+    ],
+    "answer": ["A", "B", "D"],
+    "explanation": "A, B, D. It got better at translating, not at general tasks.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-14",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "Jagged AI",
+    "type": "multiple",
+    "question": "What does 'jagged' AI mean?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AI is equally good at every task."
+      },
+      {
+        "id": "B",
+        "text": "AI can be superhuman at some tasks and surprisingly weak at others."
+      },
+      {
+        "id": "C",
+        "text": "Top AI models read analog clocks correctly only about 50% of the time, humans about 90%."
+      },
+      {
+        "id": "D",
+        "text": "AI is always worse than humans."
+      }
+    ],
+    "answer": ["B", "C"],
+    "explanation": "B and C. Skills are uneven (Stanford AI Index 2026 example for the clock-reading figure).",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-15",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "Smart home AI",
+    "type": "multiple",
+    "question": "A smart home device (e.g., Alexa). Which parts are AI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 'Good night' routine you set yourself: lights off at 9:30 pm"
+      },
+      {
+        "id": "B",
+        "text": "The device learning your habits and suggesting routines"
+      },
+      {
+        "id": "C",
+        "text": "Understanding your spoken command"
+      },
+      {
+        "id": "D",
+        "text": "A simple timer plug"
+      }
+    ],
+    "answer": ["B", "C"],
+    "explanation": "B and C. A and D are rules or simple automation.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-16",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "Robots",
+    "type": "multiple",
+    "question": "Robots and 'machines'. Which statements are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A factory robot repeating the same pre-programmed movement is not AI."
+      },
+      {
+        "id": "B",
+        "text": "A robot using cameras and ML to pick items of different shapes is AI."
+      },
+      {
+        "id": "C",
+        "text": "All robots are AI."
+      },
+      {
+        "id": "D",
+        "text": "An AI 'machine' is always a physical device."
+      }
+    ],
+    "answer": ["A", "B"],
+    "explanation": "A and B. Fixed movements are not AI; perceiving and adapting is. AI is often software inside a device.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-17",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "AI in healthcare",
+    "type": "multiple",
+    "question": "AI in healthcare. Which statements are TRUE (from the lecture)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AI can help detect diseases in X-ray, MRI or CT images."
+      },
+      {
+        "id": "B",
+        "text": "The final decision should stay with the doctor."
+      },
+      {
+        "id": "C",
+        "text": "AI has replaced doctors in the NHS."
+      },
+      {
+        "id": "D",
+        "text": "DeepMind's tool for eye (OCT) scans could match expert doctors."
+      }
+    ],
+    "answer": ["A", "B", "D"],
+    "explanation": "A, B, D. AI supports doctors (e.g., trials such as NHS EDITH); it has not replaced them.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-18",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "AI myths",
+    "type": "multiple",
+    "question": "Which statements are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AI is a kind of magic."
+      },
+      {
+        "id": "B",
+        "text": "There is scientific evidence that current AI is conscious."
+      },
+      {
+        "id": "C",
+        "text": "AI never makes mistakes."
+      },
+      {
+        "id": "D",
+        "text": "AI is always free from bias."
+      }
+    ],
+    "answer": [],
+    "explanation": "None of them. AI is algorithms and data; no evidence of consciousness; it makes mistakes and can copy bias.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-19",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "Hallucinations",
+    "type": "multiple",
+    "question": "About AI 'hallucinations', which are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generative AI can give a confident answer that is false."
+      },
+      {
+        "id": "B",
+        "text": "It can invent fake references or links."
+      },
+      {
+        "id": "C",
+        "text": "In 2023 (Mata v. Avianca), US lawyers were fined for citing fake cases made up by ChatGPT."
+      },
+      {
+        "id": "D",
+        "text": "If an AI answer sounds confident, you do not need to check it."
+      }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "A, B, C. Always check key answers against reliable sources.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  },
+  {
+    "id": "q2p-20",
+    "set": "Quiz 2 practice (Understanding AI)",
+    "lecture": "L1-L2",
+    "topic": "Bias and risks",
+    "type": "multiple",
+    "question": "Bias and risks. Which statements are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AI can reflect and amplify biases in its training data."
+      },
+      {
+        "id": "B",
+        "text": "Face recognition accuracy can differ across demographic groups."
+      },
+      {
+        "id": "C",
+        "text": "All experts agree advanced AI has no long-term risks."
+      },
+      {
+        "id": "D",
+        "text": "Experts disagree about the long-term risks of advanced AI."
+      }
+    ],
+    "answer": ["A", "B", "D"],
+    "explanation": "A, B, D. A US NIST study of 189 algorithms showed accuracy differences across groups.",
+    "origin": "quiz",
+    "instruction": "Choose ALL correct answers. There may be none."
+  }
+]

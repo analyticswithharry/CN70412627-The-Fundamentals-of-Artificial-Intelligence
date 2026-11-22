@@ -1,0 +1,302 @@
+[
+  {
+    "id": "l45s-61",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "ML model",
+    "type": "single",
+    "question": "Input: a student's coding and communication scores. Output: 'Offer: yes (80%)'. What is the model, in simple words?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hand-written list of every student"
+      },
+      {
+        "id": "B",
+        "text": "A learned function that turns the input into an output"
+      },
+      {
+        "id": "C",
+        "text": "A database of past offers"
+      },
+      {
+        "id": "D",
+        "text": "A spreadsheet"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "A learned function, learned from examples, not written by hand.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-62",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "Task types",
+    "type": "single",
+    "question": "A bank wants to predict how much money a customer will spend next month. Regression, classification or clustering?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regression"
+      },
+      {
+        "id": "B",
+        "text": "Classification"
+      },
+      {
+        "id": "C",
+        "text": "Clustering"
+      },
+      {
+        "id": "D",
+        "text": "None"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "The answer is a number, so regression.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-63",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "Task types",
+    "type": "single",
+    "question": "The same bank wants to predict: will this customer leave the bank, yes or no?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regression"
+      },
+      {
+        "id": "B",
+        "text": "Binary classification"
+      },
+      {
+        "id": "C",
+        "text": "Clustering"
+      },
+      {
+        "id": "D",
+        "text": "None"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "One of 2 categories = binary classification.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-64",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "Task types",
+    "type": "single",
+    "question": "The same bank wants to group its customers by spending habits. There are no labels.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regression"
+      },
+      {
+        "id": "B",
+        "text": "Classification"
+      },
+      {
+        "id": "C",
+        "text": "Clustering"
+      },
+      {
+        "id": "D",
+        "text": "None"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "No labels, so the model finds the groups: clustering.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-65",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "ML vs classification",
+    "type": "single",
+    "question": "Your friend says: 'Machine Learning and classification are two different things.' Is that right?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, they are unrelated"
+      },
+      {
+        "id": "B",
+        "text": "Not quite: classification is one task inside ML (supervised learning)"
+      },
+      {
+        "id": "C",
+        "text": "Yes, classification is not ML"
+      },
+      {
+        "id": "D",
+        "text": "No, ML is only classification"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "ML is the umbrella; regression, classification and clustering are all types of ML.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-66",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "Linear regression",
+    "type": "single",
+    "question": "The salary model is y = 1,829 x + 35,015. What are x and y?",
+    "options": [
+      {
+        "id": "A",
+        "text": "x = predicted salary; y = years of experience"
+      },
+      {
+        "id": "B",
+        "text": "x = years of experience (input); y = predicted salary (output)"
+      },
+      {
+        "id": "C",
+        "text": "x and y are both parameters"
+      },
+      {
+        "id": "D",
+        "text": "x = 1,829; y = 35,015"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "x is the input; y is the output.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-67",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "Decision tree",
+    "type": "single",
+    "question": "The tree asks: 'Coding > 42?' If yes: 'Communication > 59?' If yes: Offer. A student has coding 70 and communication 65. What does the tree predict?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer"
+      },
+      {
+        "id": "B",
+        "text": "No offer"
+      },
+      {
+        "id": "C",
+        "text": "Cannot decide"
+      },
+      {
+        "id": "D",
+        "text": "It asks another question"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "70 > 42 (yes), then 65 > 59 (yes): Offer.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-68",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "k-NN",
+    "type": "single",
+    "question": "k-NN with k = 5. The 5 nearest neighbours say: walking, walking, walking, walking, running. What is the prediction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Running"
+      },
+      {
+        "id": "B",
+        "text": "Walking"
+      },
+      {
+        "id": "C",
+        "text": "Sitting"
+      },
+      {
+        "id": "D",
+        "text": "No answer"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Majority vote: 4 of 5 say walking.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-69",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "K-means vs k-NN",
+    "type": "single",
+    "question": "Two names look alike: K-means and k-NN. Are they the same thing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, same algorithm"
+      },
+      {
+        "id": "B",
+        "text": "No: K-means is unsupervised clustering; k-NN is supervised classification"
+      },
+      {
+        "id": "C",
+        "text": "No: both are clustering"
+      },
+      {
+        "id": "D",
+        "text": "No: both are regression"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "K-means finds groups with no labels; k-NN predicts a label from the nearest neighbours.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-70",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L5",
+    "topic": "Hyperparameters",
+    "type": "single",
+    "question": "You build a decision tree and set max depth = 3 before training. Is max depth a parameter or a hyperparameter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parameter, learned from data"
+      },
+      {
+        "id": "B",
+        "text": "Hyperparameter, chosen before training"
+      },
+      {
+        "id": "C",
+        "text": "Neither"
+      },
+      {
+        "id": "D",
+        "text": "Both"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Hyperparameter: you choose it. Parameters (e.g., thresholds) are learned.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  }
+]

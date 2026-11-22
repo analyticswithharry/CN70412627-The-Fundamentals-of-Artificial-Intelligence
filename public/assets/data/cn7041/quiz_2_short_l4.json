@@ -1,0 +1,302 @@
+[
+  {
+    "id": "l45s-51",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Types of learning",
+    "type": "single",
+    "question": "An app learns from 10,000 old emails, each marked 'spam' or 'not spam'. Then it sorts new emails. Which type of learning is this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervised learning"
+      },
+      {
+        "id": "B",
+        "text": "Unsupervised learning"
+      },
+      {
+        "id": "C",
+        "text": "Reinforcement learning"
+      },
+      {
+        "id": "D",
+        "text": "Semi-supervised learning"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Supervised. The old emails have labels.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-52",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Types of learning",
+    "type": "single",
+    "question": "A shop has data on 5,000 customers, but no labels. It wants to find groups of similar shoppers. Which type of learning is this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervised learning"
+      },
+      {
+        "id": "B",
+        "text": "Unsupervised learning"
+      },
+      {
+        "id": "C",
+        "text": "Reinforcement learning"
+      },
+      {
+        "id": "D",
+        "text": "Semi-supervised learning"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Unsupervised. No labels, so the model finds the groups itself.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-53",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Types of learning",
+    "type": "single",
+    "question": "A robot learns to walk. It tries, falls, tries again, and gets a reward when it stays up. Which type of learning is this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervised learning"
+      },
+      {
+        "id": "B",
+        "text": "Unsupervised learning"
+      },
+      {
+        "id": "C",
+        "text": "Reinforcement learning"
+      },
+      {
+        "id": "D",
+        "text": "Semi-supervised learning"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "Reinforcement learning: trial and reward.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-54",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Types of learning",
+    "type": "single",
+    "question": "A hospital has 100,000 X-rays, but doctors labelled only 1,000 of them. The model learns from all of them. Which type of learning is this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervised learning"
+      },
+      {
+        "id": "B",
+        "text": "Unsupervised learning"
+      },
+      {
+        "id": "C",
+        "text": "Reinforcement learning"
+      },
+      {
+        "id": "D",
+        "text": "Semi-supervised learning"
+      }
+    ],
+    "answer": ["D"],
+    "explanation": "Semi-supervised: a few labels plus lots of unlabelled data.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-55",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Types of learning",
+    "type": "single",
+    "question": "A model hides one word in a sentence ('I drink a cup of ___') and learns to guess it. No human gives any labels. Which type of learning is this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervised learning"
+      },
+      {
+        "id": "B",
+        "text": "Reinforcement learning"
+      },
+      {
+        "id": "C",
+        "text": "Self-supervised learning"
+      },
+      {
+        "id": "D",
+        "text": "Semi-supervised learning"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "Self-supervised: the data makes its own labels; the hidden word is the answer.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-56",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "ML pipeline",
+    "type": "single",
+    "question": "Your group wants to build an AI model. What is the very first step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collect data"
+      },
+      {
+        "id": "B",
+        "text": "Train a model"
+      },
+      {
+        "id": "C",
+        "text": "Define the problem"
+      },
+      {
+        "id": "D",
+        "text": "Deploy the model"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "Define the problem: who will use it, what goes in, what comes out.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-57",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Data quality",
+    "type": "single",
+    "question": "In a patient table, one person's age is 250. What kind of data problem is this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Missing value"
+      },
+      {
+        "id": "B",
+        "text": "Impossible (wrong) value, probably a typo"
+      },
+      {
+        "id": "C",
+        "text": "Duplicate row"
+      },
+      {
+        "id": "D",
+        "text": "Inconsistent label"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Impossible value. Correct it, ask an expert, or remove the row.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-58",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Features vs label",
+    "type": "single",
+    "question": "You want to predict a house price from its size, number of bedrooms and area. What are the features and the label?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Features: price; label: size, bedrooms, area"
+      },
+      {
+        "id": "B",
+        "text": "Features: size, bedrooms, area; label: price"
+      },
+      {
+        "id": "C",
+        "text": "Features: size; label: bedrooms"
+      },
+      {
+        "id": "D",
+        "text": "Features: none; label: price"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "Features are the inputs; the label (price) is the answer.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-59",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Test set",
+    "type": "single",
+    "question": "Why do we not use the test set in training?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It makes training slower"
+      },
+      {
+        "id": "B",
+        "text": "To check the model on unseen data, like a final exam"
+      },
+      {
+        "id": "C",
+        "text": "The test set is always wrong"
+      },
+      {
+        "id": "D",
+        "text": "Python does not allow it"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "If the model has seen the exam paper, the score is not fair.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  },
+  {
+    "id": "l45s-60",
+    "set": "Quiz 2 practice (L4-L5 short questions, converted to MCQ)",
+    "lecture": "L4",
+    "topic": "Overfitting",
+    "type": "single",
+    "question": "A model scores 100% on its training data, but only 70% on new data. What is this problem called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Underfitting"
+      },
+      {
+        "id": "B",
+        "text": "Data drift"
+      },
+      {
+        "id": "C",
+        "text": "Overfitting"
+      },
+      {
+        "id": "D",
+        "text": "Regression"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "Overfitting: it memorised the training data.",
+    "origin": "converted from short question",
+    "instruction": "Choose one answer."
+  }
+]

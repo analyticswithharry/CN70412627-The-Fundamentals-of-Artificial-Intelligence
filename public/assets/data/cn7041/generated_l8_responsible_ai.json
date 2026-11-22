@@ -1,0 +1,302 @@
+[
+  {
+    "id": "gen-l8-01",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "Responsible AI cases",
+    "type": "multiple",
+    "question": "Which real case is the lecture example of BIAS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amazon's CV-screening tool penalising 'women's'"
+      },
+      {
+        "id": "B",
+        "text": "Cambridge Analytica profiling"
+      },
+      {
+        "id": "C",
+        "text": "An Uber self-driving test car crash"
+      },
+      {
+        "id": "D",
+        "text": "Deepfake video call fraud"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Amazon's tool: bias. Cambridge Analytica: privacy. Uber: safety. A US hospital algorithm also showed racial bias.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-02",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "Responsible AI cases",
+    "type": "multiple",
+    "question": "Which statements about the 2018 US health-care algorithm case are TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Black patients had to be sicker to get the same extra care"
+      },
+      {
+        "id": "B",
+        "text": "It showed the algorithm was biased"
+      },
+      {
+        "id": "C",
+        "text": "It was only about accuracy"
+      },
+      {
+        "id": "D",
+        "text": "It was published in Science"
+      }
+    ],
+    "answer": ["A", "B", "D"],
+    "explanation": "The lecture cites 'Dissecting racial bias in an algorithm used to manage the health of populations' (Science). Accurate is not enough: AI must also be fair.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-03",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "Deepfakes",
+    "type": "multiple",
+    "question": "Which are simple defences against deepfake money-request scams?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Call back on a number you already know"
+      },
+      {
+        "id": "B",
+        "text": "Agree a family or team safe word"
+      },
+      {
+        "id": "C",
+        "text": "Pause when you feel strong emotion"
+      },
+      {
+        "id": "D",
+        "text": "Trust the voice if it sounds familiar"
+      }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "Seeing or hearing is no longer believing.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-04",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "Verification",
+    "type": "multiple",
+    "question": "Which are among the '6 checks before you share or report'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pause"
+      },
+      {
+        "id": "B",
+        "text": "Trace"
+      },
+      {
+        "id": "C",
+        "text": "Search (reverse-search images)"
+      },
+      {
+        "id": "D",
+        "text": "Ask"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "Pause, Trace, Outlet, Search, Ask, Compare. AI detectors give a hint, not a verdict.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-05",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "Hallucinations",
+    "type": "multiple",
+    "question": "In the May 2025 Chicago Sun-Times summer reading list case, how many of the 15 books were real?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "0"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "Only 5 were real; 10 did not exist. Fluent is not the same as true.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-06",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "AI and news",
+    "type": "multiple",
+    "question": "In the EBU/BBC study (Oct. 2025), what share of AI answers had at least one significant issue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10%"
+      },
+      {
+        "id": "B",
+        "text": "31%"
+      },
+      {
+        "id": "C",
+        "text": "45%"
+      },
+      {
+        "id": "D",
+        "text": "90%"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "45% had a significant issue; 31% had serious sourcing problems.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-07",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "Humble AI",
+    "type": "multiple",
+    "question": "Which behaviours match Humble AI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shows how sure it is"
+      },
+      {
+        "id": "B",
+        "text": "Hands over to a human when unsure or high risk"
+      },
+      {
+        "id": "C",
+        "text": "Says 'I don't know' for something it has never seen"
+      },
+      {
+        "id": "D",
+        "text": "Always acts without human input"
+      }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "Humble AI knows its limits and asks a human when needed.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-08",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "EU AI Act",
+    "type": "multiple",
+    "question": "Which is the correct matching of EU AI Act risk level and lecture example?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unacceptable - social scoring"
+      },
+      {
+        "id": "B",
+        "text": "High risk - CV screening"
+      },
+      {
+        "id": "C",
+        "text": "Limited risk - chatbots and deepfakes must be labelled"
+      },
+      {
+        "id": "D",
+        "text": "Minimal risk - spam filters"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four match the lecture. Higher risk, stricter rules: human oversight, documentation, testing.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-09",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "ELSEA",
+    "type": "multiple",
+    "question": "What does ELSEA stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethical, Legal, Societal, Environmental, Algorithmic"
+      },
+      {
+        "id": "B",
+        "text": "Ethical, Legal, Social, Economic, Applied"
+      },
+      {
+        "id": "C",
+        "text": "Energy, Law, Safety, Ethics, Accuracy"
+      },
+      {
+        "id": "D",
+        "text": "Ethical, Local, Societal, Environmental, Automated"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Coursework asks for ELSA; adding Environmental (ELSEA) makes it stronger.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l8-10",
+    "set": "Generated from lecture slides",
+    "lecture": "L8",
+    "topic": "ELSEA",
+    "type": "multiple",
+    "question": "Which is the correct order of the ELSEA step-by-step method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Describe, Ask, Rate, Fix, Human, Write"
+      },
+      {
+        "id": "B",
+        "text": "Ask, Describe, Fix, Rate, Write, Human"
+      },
+      {
+        "id": "C",
+        "text": "Write, Describe, Ask, Rate, Fix, Human"
+      },
+      {
+        "id": "D",
+        "text": "Rate, Fix, Describe, Ask, Human, Write"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Describe, ask, rate, fix, keep a human, write (Section 5 of your report).",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  }
+]

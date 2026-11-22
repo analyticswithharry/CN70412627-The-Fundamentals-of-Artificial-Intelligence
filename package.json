@@ -1,0 +1,14 @@
+{
+  "name": "cn7041-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CN7041 Fundamentals of Artificial Intelligence quiz. Questions are JSON files stored in the repo.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "validate": "node scripts/validate.js",
+    "build": "node scripts/validate.js"
+  }
+}

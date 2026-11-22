@@ -1,0 +1,680 @@
+[
+  {
+    "id": "l45-26",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Regression",
+    "type": "multiple",
+    "question": "Predicting a graduate's starting salary in pounds is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regression"
+      },
+      {
+        "id": "B",
+        "text": "Classification"
+      },
+      {
+        "id": "C",
+        "text": "Clustering"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "The answer is a number, so it is regression.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-27",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Classification",
+    "type": "multiple",
+    "question": "'Walking, sitting or running?' from smartwatch data is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regression"
+      },
+      {
+        "id": "B",
+        "text": "Clustering"
+      },
+      {
+        "id": "C",
+        "text": "Multiclass classification"
+      },
+      {
+        "id": "D",
+        "text": "Binary classification"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "One of 3 categories = multiclass classification.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-28",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "ML model",
+    "type": "true_false",
+    "question": "Once trained, a deterministic model normally gives the same prediction for the same input.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. A model is a learned function: same input, same output.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-29",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Linear regression",
+    "type": "multiple",
+    "question": "In y = m x + c, which are the learned parameters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "m and c"
+      },
+      {
+        "id": "B",
+        "text": "Only y"
+      },
+      {
+        "id": "C",
+        "text": "None, we set them all"
+      },
+      {
+        "id": "D",
+        "text": "x and y"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "m (slope) and c (intercept) are learned. x is the input, y the prediction.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-30",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Linear regression",
+    "type": "multiple",
+    "question": "The salary model is y = 1,829 x + 35,015 (x = years of experience). Predict for 2 years.",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 36,844"
+      },
+      {
+        "id": "B",
+        "text": "35,015"
+      },
+      {
+        "id": "C",
+        "text": "42,330"
+      },
+      {
+        "id": "D",
+        "text": "About 38,670"
+      }
+    ],
+    "answer": ["D"],
+    "explanation": "1,829 x 2 + 35,015 = 38,673, about 38,670.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-31",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Linear regression",
+    "type": "true_false",
+    "question": "If m = 0, the line is flat: experience does not change the predicted salary.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. m is the slope; m = 0 adds nothing per extra year.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-32",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "MAE",
+    "type": "multiple",
+    "question": "MAE (Mean Absolute Error) tells us:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The accuracy in %"
+      },
+      {
+        "id": "B",
+        "text": "The biggest mistake"
+      },
+      {
+        "id": "C",
+        "text": "The average size of the mistakes"
+      },
+      {
+        "id": "D",
+        "text": "How many predictions were wrong"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "MAE = (|e1| + ... + |en|) / n. The lecture model's MAE was 1,391 (about 1,400 off on average).",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-33",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Features",
+    "type": "true_false",
+    "question": "Using 5 features gave a much better MAE than using 1 feature.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. 5 features: MAE 1,417; 1 feature: 1,391. More features is not always better; always test.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-34",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Decision boundary",
+    "type": "multiple",
+    "question": "A decision boundary is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The edge of the dataset"
+      },
+      {
+        "id": "B",
+        "text": "The biggest error"
+      },
+      {
+        "id": "C",
+        "text": "The test set"
+      },
+      {
+        "id": "D",
+        "text": "The line or curve where the model's answer changes"
+      }
+    ],
+    "answer": ["D"],
+    "explanation": "One side 'yes', the other side 'no'.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-35",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Decision boundary",
+    "type": "true_false",
+    "question": "Decision trees and k-NN can draw curvy (non-straight) boundaries.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "True. Trees draw boxy boundaries, k-NN wavy ones.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-36",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "k-NN",
+    "type": "multiple",
+    "question": "k-NN with k = 3: the 3 nearest neighbours say 'no offer', 'no offer' and 'offer'. What is the prediction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Offer"
+      },
+      {
+        "id": "B",
+        "text": "It asks 3 more"
+      },
+      {
+        "id": "C",
+        "text": "No answer"
+      },
+      {
+        "id": "D",
+        "text": "No offer"
+      }
+    ],
+    "answer": ["D"],
+    "explanation": "Majority vote: 2 'no offer' vs 1 'offer'.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-37",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Distance",
+    "type": "multiple",
+    "question": "What is the distance between students (65, 70) and (60, 74)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "41"
+      },
+      {
+        "id": "B",
+        "text": "About 6.4"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "9"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "sqrt((65-60)^2 + (70-74)^2) = sqrt(25+16) = sqrt(41) = about 6.4.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-38",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "k-NN",
+    "type": "true_false",
+    "question": "Standard k-NN learns an equation during training.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. k-NN stores the training examples and uses distances to predict.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-39",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "k-NN overfitting",
+    "type": "multiple",
+    "question": "k-NN with k = 1 gets 99% on training but 75% on test. What should we try?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test on the training data"
+      },
+      {
+        "id": "B",
+        "text": "Delete the test set"
+      },
+      {
+        "id": "C",
+        "text": "A bigger k, e.g., 15"
+      },
+      {
+        "id": "D",
+        "text": "k = 0"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "k = 1 copies the nearest student and overfits. k = 15 is smoother (78% on test).",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-40",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Naive Bayes",
+    "type": "multiple",
+    "question": "Why is Naive Bayes called 'naive'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It never makes mistakes"
+      },
+      {
+        "id": "B",
+        "text": "It assumes features are independent given the class"
+      },
+      {
+        "id": "C",
+        "text": "It only works on small data"
+      },
+      {
+        "id": "D",
+        "text": "It is a very old method"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "It treats each clue as independent given the class.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-41",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Naive Bayes",
+    "type": "multiple",
+    "question": "Which tasks suit Naive Bayes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spam filter"
+      },
+      {
+        "id": "B",
+        "text": "Review sentiment (positive or negative)"
+      },
+      {
+        "id": "C",
+        "text": "News topic"
+      },
+      {
+        "id": "D",
+        "text": "Symptom check"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four are in the lecture. Fast, works with little data, great for text.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-42",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Naive Bayes",
+    "type": "multiple",
+    "question": "An email has the words 'free' and 'winner'. A Naive Bayes spam filter sees them. Which class do these words point to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spam"
+      },
+      {
+        "id": "B",
+        "text": "Normal email"
+      },
+      {
+        "id": "C",
+        "text": "Clustering"
+      },
+      {
+        "id": "D",
+        "text": "Regression"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Common in spam, rare in normal emails: strong spam clues.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-43",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "K-means",
+    "type": "multiple",
+    "question": "K-means (not k-NN) is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Find groups in data without labels"
+      },
+      {
+        "id": "B",
+        "text": "Ask neighbours to vote"
+      },
+      {
+        "id": "C",
+        "text": "Predict a number"
+      },
+      {
+        "id": "D",
+        "text": "Classify with labels"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "K-means is clustering (unsupervised). k-NN is a supervised classifier.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-44",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "K-means",
+    "type": "multiple",
+    "question": "Which are steps of K-means?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Place k centres"
+      },
+      {
+        "id": "B",
+        "text": "Each point joins its nearest centre"
+      },
+      {
+        "id": "C",
+        "text": "Move each centre to the average of its group"
+      },
+      {
+        "id": "D",
+        "text": "Repeat until nothing changes"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four, in this order.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-45",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "K-means",
+    "type": "true_false",
+    "question": "After K-means finds 3 groups, the model gives each group a meaningful name.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. It only gives group numbers; a human decides what they mean.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-46",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Hyperparameters",
+    "type": "multiple",
+    "question": "Which of these is a hyperparameter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "k in k-NN"
+      },
+      {
+        "id": "B",
+        "text": "c in y = m x + c"
+      },
+      {
+        "id": "C",
+        "text": "m in y = m x + c"
+      },
+      {
+        "id": "D",
+        "text": "The K-means centres"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Hyperparameters are set before training (k, tree depth). m, c and centres are learned.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-47",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Parameters",
+    "type": "multiple",
+    "question": "Which of these are learned parameters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "m and c in linear regression"
+      },
+      {
+        "id": "B",
+        "text": "A decision tree's thresholds"
+      },
+      {
+        "id": "C",
+        "text": "K-means centres"
+      },
+      {
+        "id": "D",
+        "text": "Naive Bayes clue probabilities"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four are learned from training data.",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-48",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Hyperparameters",
+    "type": "true_false",
+    "question": "We should choose a hyperparameter (e.g., k) using the test set.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. Use validation data or cross-validation; keep the test set unseen until the end.",
+    "origin": "quiz"
+  },
+  {
+    "id": "l45-49",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Model comparison",
+    "type": "multiple",
+    "question": "On the breast cancer data, which model missed the fewest cancers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decision tree (depth 3)"
+      },
+      {
+        "id": "B",
+        "text": "Naive Bayes"
+      },
+      {
+        "id": "C",
+        "text": "k-NN (k = 5, scaled)"
+      },
+      {
+        "id": "D",
+        "text": "All missed the same"
+      }
+    ],
+    "answer": ["C"],
+    "explanation": "k-NN missed 3 of 42 (recall 0.929); tree and Naive Bayes each missed 4 (recall 0.905).",
+    "origin": "quiz",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "l45-50",
+    "set": "Quiz 2 practice (L4-L5)",
+    "lecture": "L5",
+    "topic": "Unsupervised learning",
+    "type": "true_false",
+    "question": "Clustering is the only type of unsupervised learning.",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      }
+    ],
+    "answer": ["B"],
+    "explanation": "False. Unsupervised learning also includes dimensionality reduction and others.",
+    "origin": "quiz"
+  }
+]

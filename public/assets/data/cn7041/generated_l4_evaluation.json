@@ -1,0 +1,92 @@
+[
+  {
+    "id": "gen-l4-01",
+    "set": "Generated from lecture slides",
+    "lecture": "L4",
+    "topic": "Evaluation",
+    "type": "multiple",
+    "question": "A malignant class has 43 test patients and recall 0.91. Roughly how many cancers were found?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About 39 of 43"
+      },
+      {
+        "id": "B",
+        "text": "About 43 of 43"
+      },
+      {
+        "id": "C",
+        "text": "About 4 of 43"
+      },
+      {
+        "id": "D",
+        "text": "About 91 of 43"
+      }
+    ],
+    "answer": ["A"],
+    "explanation": "Recall 0.91 means 39 of 43 found, so 4 were missed.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l4-02",
+    "set": "Generated from lecture slides",
+    "lecture": "L4",
+    "topic": "Evaluation",
+    "type": "multiple",
+    "question": "Which are reasons evaluation can mislead?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unbalanced classes"
+      },
+      {
+        "id": "B",
+        "text": "Leakage between training and test data"
+      },
+      {
+        "id": "C",
+        "text": "A test set that is too small"
+      },
+      {
+        "id": "D",
+        "text": "Test data not like the real world"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four are on the lecture checklist. Ask: tested on what, and on whom?",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  },
+  {
+    "id": "gen-l4-03",
+    "set": "Generated from lecture slides",
+    "lecture": "L4",
+    "topic": "Overfitting",
+    "type": "multiple",
+    "question": "Which are fixes for overfitting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "More data"
+      },
+      {
+        "id": "B",
+        "text": "A simpler model"
+      },
+      {
+        "id": "C",
+        "text": "Fewer features"
+      },
+      {
+        "id": "D",
+        "text": "Cross-validation"
+      }
+    ],
+    "answer": ["A", "B", "C", "D"],
+    "explanation": "All four are listed for overfitting. Underfitting fixes: better features, a more flexible model, train longer.",
+    "origin": "generated from lecture slides",
+    "instruction": "Choose one, or all four may be correct."
+  }
+]
