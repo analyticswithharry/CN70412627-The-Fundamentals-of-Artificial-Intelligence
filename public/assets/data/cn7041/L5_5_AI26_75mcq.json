@@ -30,9 +30,7 @@
           "text": "None of these"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The answer is a number, so it is regression.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -63,9 +61,7 @@
           "text": "Binary classification"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "One of 3 categories = multiclass classification.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -88,9 +84,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. A model is a learned function: same input, same output.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -120,9 +114,7 @@
           "text": "x and y"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "m (slope) and c (intercept) are learned. x is the input, y the prediction.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -153,9 +145,7 @@
           "text": "About 38,670"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "1,829 x 2 + 35,015 = 38,673, about 38,670.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -178,9 +168,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. m is the slope; m = 0 adds nothing per extra year.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -210,9 +198,7 @@
           "text": "How many predictions were wrong"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "MAE = (|e1| + ... + |en|) / n. The lecture model's MAE was 1,391 (about 1,400 off on average).",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -235,9 +221,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. 5 features: MAE 1,417; 1 feature: 1,391. More features is not always better; always test.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -267,9 +251,7 @@
           "text": "The line or curve where the model's answer changes"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "One side 'yes', the other side 'no'.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -292,9 +274,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. Trees draw boxy boundaries, k-NN wavy ones.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -324,9 +304,7 @@
           "text": "No offer"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Majority vote: 2 'no offer' vs 1 'offer'.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -357,9 +335,7 @@
           "text": "9"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "sqrt((65-60)^2 + (70-74)^2) = sqrt(25+16) = sqrt(41) = about 6.4.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -382,9 +358,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. k-NN stores the training examples and uses distances to predict.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -414,9 +388,7 @@
           "text": "k = 0"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "k = 1 copies the nearest student and overfits. k = 15 is smoother (78% on test).",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -447,9 +419,7 @@
           "text": "It is a very old method"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "It treats each clue as independent given the class.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -480,12 +450,7 @@
           "text": "Symptom check"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four are in the lecture. Fast, works with little data, great for text.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -516,9 +481,7 @@
           "text": "Regression"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Common in spam, rare in normal emails: strong spam clues.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -549,9 +512,7 @@
           "text": "Classify with labels"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "K-means is clustering (unsupervised). k-NN is a supervised classifier.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -582,12 +543,7 @@
           "text": "Repeat until nothing changes"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four, in this order.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -610,9 +566,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. It only gives group numbers; a human decides what they mean.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -642,9 +596,7 @@
           "text": "The K-means centres"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Hyperparameters are set before training (k, tree depth). m, c and centres are learned.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -675,12 +627,7 @@
           "text": "Naive Bayes clue probabilities"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four are learned from training data.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -703,9 +650,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. Use validation data or cross-validation; keep the test set unseen until the end.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -735,9 +680,7 @@
           "text": "All missed the same"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "k-NN missed 3 of 42 (recall 0.929); tree and Naive Bayes each missed 4 (recall 0.905).",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -760,9 +703,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. Unsupervised learning also includes dimensionality reduction and others.",
       "origin": "your quiz file",
       "pdf": "5_AI26.pdf"
@@ -792,9 +733,7 @@
           "text": "A spreadsheet"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "A learned function, learned from examples, not written by hand.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -825,9 +764,7 @@
           "text": "None"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The answer is a number, so regression.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -858,9 +795,7 @@
           "text": "None"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "One of 2 categories = binary classification.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -891,9 +826,7 @@
           "text": "None"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "No labels, so the model finds the groups: clustering.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -924,9 +857,7 @@
           "text": "No, ML is only classification"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "ML is the umbrella; regression, classification and clustering are all types of ML.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -957,9 +888,7 @@
           "text": "x = 1,829; y = 35,015"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "x is the input; y is the output.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -990,9 +919,7 @@
           "text": "It asks another question"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "70 > 42 (yes), then 65 > 59 (yes): Offer.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1023,9 +950,7 @@
           "text": "No answer"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Majority vote: 4 of 5 say walking.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1056,9 +981,7 @@
           "text": "No: both are regression"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "K-means finds groups with no labels; k-NN predicts a label from the nearest neighbours.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1089,9 +1012,7 @@
           "text": "Both"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Hyperparameter: you choose it. Parameters (e.g., thresholds) are learned.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1123,9 +1044,7 @@
           "text": "Regression"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Three questions, three models.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1156,9 +1075,7 @@
           "text": "Regression"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "E.g., offer yes or no.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1189,9 +1106,7 @@
           "text": "Clustering"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "E.g., what kinds of graduates are there?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1222,9 +1137,7 @@
           "text": "Clustering and regression"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Same data, different question, different model.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1255,9 +1168,7 @@
           "text": "Regression"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "2 classes: yes or no.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1288,9 +1199,7 @@
           "text": "Never"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "175 graduates had offers.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1321,9 +1230,7 @@
           "text": "75% training (131) and 25% test (44)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "test_size=0.25.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1354,9 +1261,7 @@
           "text": "2 rows are test rows"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Deliberate data quality issues.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1387,9 +1292,7 @@
           "text": "Makes the largest error biggest"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Least squares.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1420,9 +1323,7 @@
           "text": "It makes errors smaller"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the self-study slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1453,9 +1354,7 @@
           "text": "The first data point"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "c = ȳ − m × x̄.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1486,9 +1385,7 @@
           "text": "m = Σx ÷ Σy"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Self-study slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1519,9 +1416,7 @@
           "text": "£1,829 per year"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "685,487 ÷ 374.84 ≈ 1,828.7.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1552,9 +1447,7 @@
           "text": "£44 ÷ 61,199"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Total absolute error divided by the 44 test graduates.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1585,9 +1478,7 @@
           "text": "Goes up"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "What if m or c changes?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1618,9 +1509,7 @@
           "text": "A straight line fits poorly; a more flexible model or curve is needed"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Straight line or curve?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1651,9 +1540,7 @@
           "text": "It cannot"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1684,9 +1571,7 @@
           "text": "Regression"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "3 or more classes.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1717,9 +1602,7 @@
           "text": "A flat boundary only"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "No straight line separates them.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1750,9 +1633,7 @@
           "text": "No offer (the first question 'Coding > 42?' is No)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The tree was learned from data (test accuracy about 74%).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1783,9 +1664,7 @@
           "text": "Depth 20"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Choose this depth.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1816,9 +1695,7 @@
           "text": "Overfitting"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The gap = overfitting.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1849,9 +1726,7 @@
           "text": "Hard to explain and never overfits"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the examples slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1882,9 +1757,7 @@
           "text": "It is slow because it compares with every example"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Simple and powerful but slow.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1915,9 +1788,7 @@
           "text": "Overfits heavily"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "k = 1 wiggly overfit; k = 15 smoother.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1948,9 +1819,7 @@
           "text": "0.4"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Compare with normal 0.00012.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1981,9 +1850,7 @@
           "text": "0.12; normal wins"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Spam score 0.04 is bigger.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2014,9 +1881,7 @@
           "text": "Huge images"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Spam filters, sentiment, topics.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2047,9 +1912,7 @@
           "text": "Labels appear"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "k too big splits a real group.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2080,9 +1943,7 @@
           "text": "k = 1"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Here k = 3.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2113,9 +1974,7 @@
           "text": "It is hyperactive"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Set by you before training.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2146,9 +2005,7 @@
           "text": "A hyperparameter; the knowledge acquired is what is learned (parameters)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From 'Not only for deep learning'.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2179,9 +2036,7 @@
           "text": "Use the training score only"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Never use the test set.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2212,9 +2067,7 @@
           "text": "MAE"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Choosing the evaluation measure table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2245,9 +2098,7 @@
           "text": "MAE only"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Which mistake costs more?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2278,9 +2129,7 @@
           "text": "Accuracy 0.80"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Recall for malignant cases is particularly important.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2311,9 +2160,7 @@
           "text": "It improves accuracy"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Compare recall, precision and other measures.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2344,9 +2191,7 @@
           "text": "Ready for hospitals"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "They are teaching examples.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2377,9 +2222,7 @@
           "text": "Recall"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "For regression models the default score is R².",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2410,9 +2253,7 @@
           "text": "Use only the test set"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Consider consequences of errors, interpretability and cost.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."

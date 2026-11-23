@@ -29,12 +29,7 @@
           "text": "IEEE format"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four are stated in the guide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct."
@@ -64,11 +59,7 @@
           "text": "Abstract should be 400-500 words"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "Abstract guidance is 100-150 words.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct."
@@ -98,9 +89,7 @@
           "text": "Everything with OR"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "OR inside a concept, AND between concepts, NOT only when you must.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct."
@@ -130,11 +119,7 @@
           "text": "Google Scholar alone as the full search method"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "Google Scholar is good for discovery but not on its own (results change, mixes sources).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct."
@@ -164,9 +149,7 @@
           "text": "A list of all papers by year"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Synthesis groups, compares and ends with a gap.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct."
@@ -196,11 +179,7 @@
           "text": "Copy-pasting images from elsewhere is fine if credited"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "Never copy-paste an image or table; draw your own and cite the source of the information.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct."

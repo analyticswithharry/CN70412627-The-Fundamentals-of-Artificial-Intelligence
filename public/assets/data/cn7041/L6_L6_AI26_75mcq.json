@@ -31,9 +31,7 @@
           "text": "A database of images"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "They learn increasingly complex patterns from simple pieces to whole ideas.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -64,9 +62,7 @@
           "text": "As a grid of numbers (pixels)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "A 12-megapixel photo = 12 million pixels × 3 colours.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -97,9 +93,7 @@
           "text": "Both are colours"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "In normal 8-bit photos, 0 = black and 255 = white per colour channel.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -130,9 +124,7 @@
           "text": "Digits vary in thickness, slant and shape, so thousands of rules still make mistakes"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Better: learn patterns from many labelled examples.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -163,9 +155,7 @@
           "text": "A human"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Deep learning learns useful features automatically.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -196,9 +186,7 @@
           "text": "Always hand-designed"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Raw data → network learns features and the answer.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -229,9 +217,7 @@
           "text": "Images, sound and text"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Classic ML is usually better for tables and small data.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -266,12 +252,7 @@
           "text": "Google Translate (neural since 2016)"
         }
       ],
-      "answer": [
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["B", "C", "D", "E"],
       "explanation": "Also medical images and chatbots.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -302,9 +283,7 @@
           "text": "0.80"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "A small gain; the tree is easier to explain.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -335,9 +314,7 @@
           "text": "0.75"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Images are where neural networks shine.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -368,9 +345,7 @@
           "text": "Deep learning always wins"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Does Deep Learning always win? No.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -401,9 +376,7 @@
           "text": "It works exactly like a brain neuron"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Inspired by the brain, not a copy.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -434,9 +407,7 @@
           "text": "Bias"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "A strong synapse has more effect: the idea behind a weight.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -467,9 +438,7 @@
           "text": "Input"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Then the activation decides the output.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -500,9 +469,7 @@
           "text": "The answer"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "What is an input?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -533,9 +500,7 @@
           "text": "The learning rate"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Weights are learned from data.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -566,9 +531,7 @@
           "text": "A fixed constant set by humans"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Without bias, all-zero inputs would force output 0.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -599,9 +562,7 @@
           "text": "Weight and bias"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Fare = 2 × miles + 3.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -632,9 +593,7 @@
           "text": "0"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "z = 3 − 1 + 0 − 1 = 1.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -665,9 +624,7 @@
           "text": "−1 (stay home; the bias decided)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "z = 0 + 0 + 0 − 1.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -698,9 +655,7 @@
           "text": "The decision: same weights, different bias, different outcome"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The bias shifts the whole sum.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -731,9 +686,7 @@
           "text": "z = x + y"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "f is the activation function.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -764,9 +717,7 @@
           "text": "2.4"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "1.4 + 2.4 − 3 = 0.8; sigmoid gives about 0.69.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -797,9 +748,7 @@
           "text": "1"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "1×2 + 0×5 − 1 = 1.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -830,9 +779,7 @@
           "text": "5.5"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "2×3 + 1×(−1) + 0.5.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -863,9 +810,7 @@
           "text": "To remove the bias"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Activation = non-linearity.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -896,9 +841,7 @@
           "text": "Squashes values into 0 to 1"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "3 → 3, −2 → 0.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -929,9 +872,7 @@
           "text": "−5"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Negative becomes 0.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -962,9 +903,7 @@
           "text": "It outputs probabilities"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Used in most modern networks.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -995,9 +934,7 @@
           "text": "0 to 1"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "E.g., 0.8 → 0.69.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1028,9 +965,7 @@
           "text": "Sigmoid"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "It gives a probability.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1061,9 +996,7 @@
           "text": "Sigmoid has no weights"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "One reason ReLU is used inside.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1094,9 +1027,7 @@
           "text": "Add up to 1; the answer is walking (66%)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Used for 3+ classes.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1127,9 +1058,7 @@
           "text": "Linear"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Output £38,670.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1160,9 +1089,7 @@
           "text": "Start, middle, end only"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Hidden layers find patterns.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1193,9 +1120,7 @@
           "text": "They are secret"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Not secret, just not given by us.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1226,9 +1151,7 @@
           "text": "Deleting layers"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "prediction = f₃(f₂(f₁(x))).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1259,9 +1182,7 @@
           "text": "One weight per neuron"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Counting parameters rule.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1292,9 +1213,7 @@
           "text": "88"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Weights 88 + biases 17.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1325,9 +1244,7 @@
           "text": "2,410"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "64×32 + 32×10 + 32 + 10.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1358,9 +1275,7 @@
           "text": "25"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "3×4 + 4×1 + 4 + 1.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1391,9 +1306,7 @@
           "text": "30"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Weights 30 + biases 7.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1424,9 +1337,7 @@
           "text": "Very large data"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Edges → eyes/nose → face.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1457,9 +1368,7 @@
           "text": "They are too small; ResNet adds data"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "ResNet-152 still learns.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1490,9 +1399,7 @@
           "text": "Shallow networks never work"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The jobs data needed only a small network.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1527,12 +1434,7 @@
           "text": "Loss"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "B", "D", "E"],
       "explanation": "Repeat many times.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1563,9 +1465,7 @@
           "text": "Error 2; squared error 4"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Actual − prediction = 2; 2² = 4.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1596,9 +1496,7 @@
           "text": "The maximum error"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Lower loss = better.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1629,9 +1527,7 @@
           "text": "3"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "(4 + 1 + 0) ÷ 3.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1662,9 +1558,7 @@
           "text": "Reading a map"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Bottom = best weights; step size = learning rate.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1695,9 +1589,7 @@
           "text": "1.95"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "w_new = w_old − η × slope.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1728,9 +1620,7 @@
           "text": "The size of each step when the weights are updated"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "It is a hyperparameter.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1761,9 +1651,7 @@
           "text": "It learns fastest and best"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Validation accuracy 0.67; 0.01 gave 0.83.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1794,9 +1682,7 @@
           "text": "It is perfect"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Validation accuracy 0.60.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1827,9 +1713,7 @@
           "text": "Splits the data"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Backprop finds the direction.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1860,9 +1744,7 @@
           "text": "Computes the loss"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Backprop finds the direction; GD takes the step.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1893,9 +1775,7 @@
           "text": "One example"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The number of epochs is a hyperparameter.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1926,9 +1806,7 @@
           "text": "5"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "240 ÷ 40.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1959,9 +1837,7 @@
           "text": "1,800"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "6 × 300.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1992,9 +1868,7 @@
           "text": "Overfitting; stop early, use more data or a smaller network"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Validation loss was best at epoch 27 in the digits example.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2025,9 +1899,7 @@
           "text": "A fixed edge detector chosen by hand"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "It finds the same pattern everywhere.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2058,9 +1930,7 @@
           "text": "27 (an edge found)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Three rows of 9 added.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2091,9 +1961,7 @@
           "text": "Shrinks the feature map, keeping the strongest signals"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "E.g., 4 × 4 → 2 × 2 using the maximum.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2124,9 +1992,7 @@
           "text": "Order matters only for images"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "A table row has no order.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2157,9 +2023,7 @@
           "text": "A network with memory that repeats the same step for each word or time point"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Problem: memory fades over long sequences.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2190,9 +2054,7 @@
           "text": "More pixels"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Longer memory than a plain RNN.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2223,9 +2085,7 @@
           "text": "A type of clustering"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "They power LLMs like ChatGPT.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2256,9 +2116,7 @@
           "text": "Linear regression"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Which network for which data?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2289,9 +2147,7 @@
           "text": "Tables such as graduate jobs or patient records"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Try a baseline first.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2322,9 +2178,7 @@
           "text": "Rules improved"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "AlexNet won with ~15% top-5 error vs 26% for the next best entry.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2355,9 +2209,7 @@
           "text": "1.2 million labelled training photos in 1,000 categories"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Russakovsky et al. (2015).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2388,9 +2240,7 @@
           "text": "Quantum computing"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Mentioned in Lecture 1.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2425,12 +2275,7 @@
           "text": "Never needs data"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "Also may not generalise to new settings; often overkill for small tables.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2461,9 +2306,7 @@
           "text": "Start with a simple baseline such as logistic regression or a decision tree; try a neural network only if clearly better"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Doctors need to explain each risk score.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2494,9 +2337,7 @@
           "text": "A rule failure"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Same lesson as Thailand clinics.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."

@@ -31,9 +31,7 @@
           "text": "Any software that runs on a computer"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "The OECD / EU AI Act style definition: tasks associated with intelligent behaviour.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -64,9 +62,7 @@
           "text": "All digital systems are AI"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Running on a computer or switching automatically does not make something AI.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -97,9 +93,7 @@
           "text": "Rule-based AI follows rules written by humans; learning-based AI learns patterns from data"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Rule-based AI does not learn; learning-based AI (ML) does.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -130,9 +124,7 @@
           "text": "Yes, all AI learns from data"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "AI is not equal to ML.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -167,12 +159,7 @@
           "text": "Rules"
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "C", "D", "E"],
       "explanation": "AI also includes rules, reasoning, search, planning and knowledge representation.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -203,9 +190,7 @@
           "text": "The same thing as AGI"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Many LLMs also handle images and audio.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -236,9 +221,7 @@
           "text": "AI that matches humans in every task"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "General/strong AI would match humans broadly; narrow AI is task-specific.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -269,9 +252,7 @@
           "text": "No single AI system does all the capabilities equally well"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The slide states that no single AI system does all of these.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -302,9 +283,7 @@
           "text": "Win games against humans"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "A psychologist's definition, quoted in the lecture.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -335,9 +314,7 @@
           "text": "No"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The lecture states there is no single universally agreed definition.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -368,9 +345,7 @@
           "text": "Nobody really knows what intelligence is, especially for artificial systems different from humans"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The quote highlights the lack of an agreed definition.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -401,9 +376,7 @@
           "text": "Because it copies the human brain exactly"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "It does not need to work like the human brain.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -434,9 +407,7 @@
           "text": "No, it only needs to perform tasks that normally need human intelligence"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Artificial intelligence performs tasks associated with intelligence by its own methods.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -471,12 +442,7 @@
           "text": "Practical"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "B", "D", "E"],
       "explanation": "Analytical, creative, practical and emotional.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -507,9 +473,7 @@
           "text": "AI scored 81% versus humans' 56%"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Large language models were proficient at solving and creating EI tests.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -540,9 +504,7 @@
           "text": "There is no evidence that AI experiences emotions, even if it scores well on tests"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Recognition is not the same as feeling.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -573,10 +535,7 @@
           "text": "No - they are purely rule-based systems"
         }
       ],
-      "answer": [
-        "B",
-        "C"
-      ],
+      "answer": ["B", "C"],
       "explanation": "Both b) and c) were marked correct on the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -607,9 +566,7 @@
           "text": "Broad, adaptable and conscious"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Human/animal intelligence is biological and broad; AI is powerful but uneven.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -640,9 +597,7 @@
           "text": "Humans are fixed after school; AI learns all life long"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "AI needs much more data and does not keep learning by itself.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -673,9 +628,7 @@
           "text": "It can be confidently wrong and is weak on commonsense"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the capability table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -706,9 +659,7 @@
           "text": "It only works with sound"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the capability table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -739,9 +690,7 @@
           "text": "It always cites real sources"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the capability table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -772,9 +721,7 @@
           "text": "AI finds physical tasks easy"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "This is one reason AI ability is jagged.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -805,9 +752,7 @@
           "text": "They took millions of years of evolution, and we do them without noticing the difficulty"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Moravec's explanation.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -838,9 +783,7 @@
           "text": "Folding a shirt"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Moravec's paradox.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -871,9 +814,7 @@
           "text": "Consciousness"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "The lecture says it is one reason AI ability is jagged.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -904,9 +845,7 @@
           "text": "The same number"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Lake et al. (2017) is cited.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -937,9 +876,7 @@
           "text": "About 2 Watts"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Large AI models need large computing infrastructure.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -970,9 +907,7 @@
           "text": "They need large computing infrastructure"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Contrast with the brain's ~20 Watts.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1003,9 +938,7 @@
           "text": "Deleting old data"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Used in the cat recognition example.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1036,9 +969,7 @@
           "text": "They are copied from the internet"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "The model learns ears, tail, whiskers etc.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1069,9 +1000,7 @@
           "text": "Deep learning is always 100% accurate"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "'Like humans, AI can be wrong.'",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1102,9 +1031,7 @@
           "text": "No, AI always behaves correctly"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Slide quiz answer b).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1135,9 +1062,7 @@
           "text": "Only rule-based models do"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Humans learn continuously; AI learns mainly during training.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1168,9 +1093,7 @@
           "text": "Check and correct its own answer within one conversation, but this is not human-like self-reflection"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Reasoning models do this before they reply.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1201,9 +1124,7 @@
           "text": "training"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Self-correction is not self-awareness.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1234,11 +1155,7 @@
           "text": "Simply being asked the same question again"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "Without outside feedback its self-corrections are not always reliable.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1269,9 +1186,7 @@
           "text": "Having subjective experiences, like feeling pain or seeing red"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "AI can talk about feelings but that is not experiencing them.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1302,9 +1217,7 @@
           "text": "learning it"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "AI can talk about feelings.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1335,9 +1248,7 @@
           "text": "It is proven conscious in 2025"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Scientists still disagree on how to test consciousness.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1368,9 +1279,7 @@
           "text": "Can computers speak Chinese?"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The person follows a rulebook without understanding Chinese.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1401,9 +1310,7 @@
           "text": "Both mean data"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Following symbol rules may not give understanding.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1434,9 +1341,7 @@
           "text": "Understanding is impossible"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "So where does understanding live?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1467,9 +1372,7 @@
           "text": "Searle (1980)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Searle, 'Minds, brains, and programs'.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1500,9 +1403,7 @@
           "text": "AI becoming conscious next year"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "People may believe their AI friend is conscious.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1533,9 +1434,7 @@
           "text": "AI will refuse commands"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "There is no friend there, only mimicry.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1566,9 +1465,7 @@
           "text": "AI never scored above zero"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the University of Toronto-related study cited.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1599,9 +1496,7 @@
           "text": "Magnus Carlsen"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "A highly unusual move; AlphaGo went on to win.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1632,9 +1527,7 @@
           "text": "Just a bug"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Novelty + value versus intention + experience.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1665,9 +1558,7 @@
           "text": "Does novel output prove creativity?"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The Chinese Room asks whether successful output proves understanding.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1702,12 +1593,7 @@
           "text": "Lived experience"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "Humans excel at context, broad adaptation, lived experience and judgement.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1742,12 +1628,7 @@
           "text": "Lived experience"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "B", "D", "E"],
       "explanation": "Neither is simply more intelligent; strengths differ.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1778,9 +1659,7 @@
           "text": "Intelligence is a single number"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Human + AI used wisely.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1811,9 +1690,7 @@
           "text": "Excellent"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Humans are rated excellent.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1844,9 +1721,7 @@
           "text": "Excellent"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Humans are rated excellent.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1877,9 +1752,7 @@
           "text": "Absent"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Stanford AI Index 2026 is cited.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1910,9 +1783,7 @@
           "text": "From about 60% to near 100% in one year"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "AI capability is accelerating.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1943,9 +1814,7 @@
           "text": "88%"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Also 4 in 5 students use AI.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1980,12 +1849,7 @@
           "text": "New situations"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "E"
-      ],
+      "answer": ["A", "B", "C", "E"],
       "explanation": "Also transfer.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2016,9 +1880,7 @@
           "text": "Data leakage"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Real-world knowledge is missing.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2049,9 +1911,7 @@
           "text": "Overreliance on data: poor or unrepresentative training data"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "If the data is biased, incomplete or noisy, performance is limited.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2082,9 +1942,7 @@
           "text": "Humans are fooled by stickers"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Small changes can fool AI.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2115,9 +1973,7 @@
           "text": "Only humans can read signs"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Robustness matters.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2152,12 +2008,7 @@
           "text": "Maps"
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "C", "D", "E"],
       "explanation": "Per the lecture note.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2188,9 +2039,7 @@
           "text": "They need no training"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Older narrow models needed retraining.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2225,12 +2074,7 @@
           "text": "Unstated context"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "B", "D", "E"],
       "explanation": "Yet AI scored 81% vs humans' 56% on EI tests.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2261,9 +2105,7 @@
           "text": "It makes models smaller"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Good prediction ≠ understandable reasoning.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2294,9 +2136,7 @@
           "text": "understandable reasoning"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Explainability and interpretability.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2327,9 +2167,7 @@
           "text": "Ethical, Legal, Social and Environmental aspects (plus the algorithmic view discussed later)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The lecture says these return in Week 8.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2364,12 +2202,7 @@
           "text": "Checking"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "E"
-      ],
+      "answer": ["A", "B", "C", "E"],
       "explanation": "Data, goals, design, checking, decisions, accountability.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2400,9 +2233,7 @@
           "text": "Distrusting all AI"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "GPS and healthcare examples are given.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2433,9 +2264,7 @@
           "text": "The data is large"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Good practice: show confidence, ask for reasons, train users.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2466,9 +2295,7 @@
           "text": "AI never helped anywhere"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Inside the frontier they worked faster and better.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2499,9 +2326,7 @@
           "text": "A map of data centres"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Two similar-looking tasks can be inside or outside it.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2532,9 +2357,7 @@
           "text": "AI will become conscious soon"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Good AI use requires human judgement.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."

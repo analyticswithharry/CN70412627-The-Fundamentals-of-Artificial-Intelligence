@@ -22,9 +22,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. The data steps usually take most of the time. A great algorithm with bad data still gives a bad model.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -54,9 +52,7 @@
           "text": "Deploy and monitor"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Define the problem first: who uses it, what goes in, what comes out, what happens if it is wrong.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -79,9 +75,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. The pipeline is a loop: monitor, collect feedback, retrain. A model is never finished.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -111,9 +105,7 @@
           "text": "Clean the data"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "The test set is kept aside and never seen in training, so it can judge fairly.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -144,9 +136,7 @@
           "text": "Underfitting"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Data leakage: test information gets into training. The score looks excellent but fails in real use.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -177,12 +167,7 @@
           "text": "The same row appears twice"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four: missing, impossible, inconsistent and duplicate. Fix them and write down what you changed.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -205,9 +190,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. Options: remove the row (if few), fill in (e.g., median), correct it or ask an expert.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -237,9 +220,7 @@
           "text": "Python cannot read numbers"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Numbers have an order, cities do not. Use one-hot encoding.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -270,9 +251,7 @@
           "text": "One column per category, with 1 or 0"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Each category gets its own column, e.g. London = 1 0 0. No false order.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -295,9 +274,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. Scaling is for numbers on very different ranges (e.g., salary 30,000 and age 30) so one does not dominate.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -327,9 +304,7 @@
           "text": "Smoker: yes or no"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Heart rate is a number. The others are categories.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -360,12 +335,7 @@
           "text": "Raw sensor signal -> mean and variance"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four make better features from raw data.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -388,9 +358,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "False. An ID does not cause disease. Exclude IDs from model inputs (keep them separately to identify patients and prevent leakage).",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -420,9 +388,7 @@
           "text": "Images have no features"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "For images, deep learning finds its own features (lumps, edges, white spots).",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -445,9 +411,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. Study (train), practise test (validation), final exam (test). Never study the exam paper.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -477,9 +441,7 @@
           "text": "93.8%"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "(94+91+96+93+95) / 5 = 469 / 5 = 93.8%.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -510,9 +472,7 @@
           "text": "Overfitting"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Very high on train, much lower on test = memorised the training data.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -535,9 +495,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True, e.g., 65% train and 63% test. The model is too simple.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -567,9 +525,7 @@
           "text": "90%"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "990 / 1,000 = 99%, but it found 0 of the 10 sick people. Accuracy hides the problem on unbalanced classes.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -600,9 +556,7 @@
           "text": "Removing bad rows"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Validation is the practice test used to tune the model.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -633,9 +587,7 @@
           "text": "569"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "The label is the answer to predict. Radius and texture are features; 569 is the number of cases.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -658,9 +610,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. It is the real goal.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -690,12 +640,7 @@
           "text": "Filling missing values using the whole dataset before splitting"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four. Split first, split by person, keep the test set locked away.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -718,9 +663,7 @@
           "text": "False"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "True. This is why we monitor after deployment.",
       "origin": "your quiz file",
       "pdf": "4_AI_v1__1_.pdf"
@@ -750,9 +693,7 @@
           "text": "There were no patients"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Poor lighting and busy clinics meant over 1 in 5 photos were rejected. The real world was different. Test with real users in real places.",
       "origin": "your quiz file",
       "instruction": "Choose one, or all four may be correct.",
@@ -783,9 +724,7 @@
           "text": "Semi-supervised learning"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Supervised. The old emails have labels.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -816,9 +755,7 @@
           "text": "Semi-supervised learning"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Unsupervised. No labels, so the model finds the groups itself.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -849,9 +786,7 @@
           "text": "Semi-supervised learning"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Reinforcement learning: trial and reward.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -882,9 +817,7 @@
           "text": "Semi-supervised learning"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Semi-supervised: a few labels plus lots of unlabelled data.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -915,9 +848,7 @@
           "text": "Semi-supervised learning"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Self-supervised: the data makes its own labels; the hidden word is the answer.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -948,9 +879,7 @@
           "text": "Deploy the model"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Define the problem: who will use it, what goes in, what comes out.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -981,9 +910,7 @@
           "text": "Inconsistent label"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Impossible value. Correct it, ask an expert, or remove the row.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1014,9 +941,7 @@
           "text": "Features: none; label: price"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Features are the inputs; the label (price) is the answer.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1047,9 +972,7 @@
           "text": "Python does not allow it"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "If the model has seen the exam paper, the score is not fair.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1080,9 +1003,7 @@
           "text": "Regression"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Overfitting: it memorised the training data.",
       "origin": "your quiz file (short question converted to MCQ)",
       "instruction": "Choose one answer.",
@@ -1113,9 +1034,7 @@
           "text": "About 91 of 43"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Recall 0.91 means 39 of 43 found, so 4 were missed.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -1146,12 +1065,7 @@
           "text": "Test data not like the real world"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four are on the lecture checklist. Ask: tested on what, and on whom?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -1182,12 +1096,7 @@
           "text": "Cross-validation"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four are listed for overfitting. Underfitting fixes: better features, a more flexible model, train longer.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -1219,9 +1128,7 @@
           "text": "Data drift"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "A great cook with rotten tomatoes still makes a bad meal.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1252,9 +1159,7 @@
           "text": "Data leakage"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the cooking table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1285,9 +1190,7 @@
           "text": "Data leakage"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "From the cooking table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1318,9 +1221,7 @@
           "text": "Data drift"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the cooking table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1351,9 +1252,7 @@
           "text": "Misleading evaluation (one number such as accuracy hides problems)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the cooking table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1384,9 +1283,7 @@
           "text": "Data drift: the world changes after deployment, so monitor"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the cooking table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1417,11 +1314,7 @@
           "text": "Deploy and monitor"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "In real projects, much of the time goes into these.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1452,9 +1345,7 @@
           "text": "Collect better data (the pipeline is a loop)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "It is a loop, not a line.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1485,9 +1376,7 @@
           "text": "128,175"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Collected from the US and India.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1518,9 +1407,7 @@
           "text": "One doctor graded all"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Labels were agreed by majority vote.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1551,9 +1438,7 @@
           "text": "Doctors' notes"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Split step.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1584,9 +1469,7 @@
           "text": "About 50%"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Close to eye doctors.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1617,9 +1500,7 @@
           "text": "None"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Poor lighting and busy nurses.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1650,9 +1531,7 @@
           "text": "212"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "212 malignant and 357 benign.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1683,9 +1562,7 @@
           "text": "30 numbers measured from the cell image"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "E.g., radius, texture, smoothness.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1716,9 +1593,7 @@
           "text": "There is only one class"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Is the label balanced? Check.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1749,9 +1624,7 @@
           "text": "Clustering"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Predict malignant or benign from 30 features.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1782,9 +1655,7 @@
           "text": "A doctor, as a second opinion, not the patient alone"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Define who will use it.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1815,9 +1686,7 @@
           "text": "Nothing"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Missed cancer = very serious.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1852,12 +1721,7 @@
           "text": "Any missing or strange values?"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "E"
-      ],
+      "answer": ["A", "B", "C", "E"],
       "explanation": "Before any model, look at the data.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1888,9 +1752,7 @@
           "text": "Write down what you changed"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the data quality slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1921,9 +1783,7 @@
           "text": "They reduce the data"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Feature selection keeps useful features.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1954,9 +1814,7 @@
           "text": "Nobody"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From 'Who makes the features?'",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1987,9 +1845,7 @@
           "text": "Traditional ML: humans design features; deep learning learns features from raw data but needs more data and computing"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2020,9 +1876,7 @@
           "text": "Pixels"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Tabular; we choose the features.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2053,9 +1907,7 @@
           "text": "Classification"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "The answer is a number.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2086,9 +1938,7 @@
           "text": "About 15%"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Validation about 15%, test about 15%.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2119,9 +1969,7 @@
           "text": "When the dataset is huge"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Keep a final test set aside if you can.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2152,9 +2000,7 @@
           "text": "Once"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Every example is tested once.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2185,9 +2031,7 @@
           "text": "Start simple; a simple model you understand is often better than a complex one you cannot explain"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Model selection and training slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2218,9 +2062,7 @@
           "text": "Training 97.8%, test 94.7%: a small gap, good"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "A small gap suggests a good fit.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2251,9 +2093,7 @@
           "text": "Use the test set to tune"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the data leakage slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2284,9 +2124,7 @@
           "text": "It removes features"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Evaluation checklist.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2317,9 +2155,7 @@
           "text": "Check only accuracy"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Strong habit on the checklist.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2350,9 +2186,7 @@
           "text": "114 patients were malignant"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Reading the output slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2383,9 +2217,7 @@
           "text": "39 of 43 cancers were found; 4 were missed"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "0.91 × 43 ≈ 39.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2416,9 +2248,7 @@
           "text": "The number of test patients in each class"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."

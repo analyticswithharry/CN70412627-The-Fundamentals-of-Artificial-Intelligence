@@ -30,9 +30,7 @@
           "text": "Deepfake video call fraud"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Amazon's tool: bias. Cambridge Analytica: privacy. Uber: safety. A US hospital algorithm also showed racial bias.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -63,11 +61,7 @@
           "text": "It was published in Science"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "The lecture cites 'Dissecting racial bias in an algorithm used to manage the health of populations' (Science). Accurate is not enough: AI must also be fair.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -98,11 +92,7 @@
           "text": "Trust the voice if it sounds familiar"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "Seeing or hearing is no longer believing.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -133,12 +123,7 @@
           "text": "Ask"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "Pause, Trace, Outlet, Search, Ask, Compare. AI detectors give a hint, not a verdict.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -169,9 +154,7 @@
           "text": "0"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Only 5 were real; 10 did not exist. Fluent is not the same as true.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -202,9 +185,7 @@
           "text": "90%"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "45% had a significant issue; 31% had serious sourcing problems.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -235,11 +216,7 @@
           "text": "Always acts without human input"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "Humble AI knows its limits and asks a human when needed.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -270,12 +247,7 @@
           "text": "Minimal risk - spam filters"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "All four match the lecture. Higher risk, stricter rules: human oversight, documentation, testing.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -306,9 +278,7 @@
           "text": "Ethical, Local, Societal, Environmental, Automated"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Coursework asks for ELSA; adding Environmental (ELSEA) makes it stronger.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -339,9 +309,7 @@
           "text": "Rate, Fix, Describe, Ask, Human, Write"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Describe, ask, rate, fix, keep a human, write (Section 5 of your report).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one, or all four may be correct.",
@@ -373,9 +341,7 @@
           "text": "Accuracy is all that matters"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Responsible AI is not only about accuracy.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -406,9 +372,7 @@
           "text": "Amazon's CV tool"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Bias, privacy, safety, accountability: one case each.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -439,9 +403,7 @@
           "text": "Amazon's CV tool"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Engineering case, 2018.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -472,9 +434,7 @@
           "text": "Rejected all CVs"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Business case, 2018.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -505,9 +465,7 @@
           "text": "Had to be sicker than others to get the same extra care"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Published in Science.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -550,14 +508,7 @@
           "text": "Accountable"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D",
-        "E",
-        "F",
-        "G"
-      ],
+      "answer": ["A", "B", "D", "E", "F", "G"],
       "explanation": "Sources: OECD AI Principles.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -588,9 +539,7 @@
           "text": "Fastest possible"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the six words slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -621,9 +570,7 @@
           "text": "Open source only"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the six words slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -654,9 +601,7 @@
           "text": "Only the data it needs, with consent"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the six words slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -687,9 +632,7 @@
           "text": "The AI owns the decision"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the six words slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -720,9 +663,7 @@
           "text": "Tested, robust, hard to misuse"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the six words slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -753,9 +694,7 @@
           "text": "A secure file"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Fake video, cloned voice, fake photo.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -786,11 +725,7 @@
           "text": "Fake video"
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "C", "D"],
       "explanation": "Seeing, or hearing, is no longer believing.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -821,9 +756,7 @@
           "text": "A full book"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "From the cloned voice card.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -854,9 +787,7 @@
           "text": "A speech about sport"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Deepfakes beyond the news.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -887,9 +818,7 @@
           "text": "An Arup employee paying about US$25m after a deepfake video call"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The slide uses US$25m (Lecture 7 mentions about £20m).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -920,9 +849,7 @@
           "text": "Reply to the message"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Also agree a safe word.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -953,9 +880,7 @@
           "text": "Deepfakes are banned entirely"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -986,9 +911,7 @@
           "text": "It was a hoax by police"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "He later said 'We almost had serious disorder'.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1019,9 +942,7 @@
           "text": "Share it quickly"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "A leaked recording is a tip, not a story.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1052,9 +973,7 @@
           "text": "The House of the Spirits"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "10 of 15 books did not exist.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1085,9 +1004,7 @@
           "text": "It was the editor's fault"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Fluent is not the same as true.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1118,9 +1035,7 @@
           "text": "AI always cites real sources"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Language models predict likely words.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1151,9 +1066,7 @@
           "text": "10%"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "22 broadcasters, 18 countries, 14 languages.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1184,9 +1097,7 @@
           "text": "ChatGPT, Copilot, Gemini, Perplexity"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Oct. 2025.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1217,9 +1128,7 @@
           "text": "1%"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "48 markets.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1250,9 +1159,7 @@
           "text": "It is identical"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "AI answers can contain wrong or made-up facts.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1283,9 +1190,7 @@
           "text": "Press stop on video"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Emotion is the faker's tool.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1316,9 +1221,7 @@
           "text": "Draw it"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "From the 6 checks.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1349,9 +1252,7 @@
           "text": "Is it long?"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the 6 checks.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1382,9 +1283,7 @@
           "text": "Search for friends"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Google Lens, TinEye, InVID-WeVerify.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1415,9 +1314,7 @@
           "text": "Compare followers"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "From the 6 checks.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1448,9 +1345,7 @@
           "text": "Perfect accuracy"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1481,9 +1376,7 @@
           "text": "A cartoon"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Find the oldest copy with Google Lens or TinEye.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1514,9 +1407,7 @@
           "text": "Zoom in"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Don't share yet.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1547,9 +1438,7 @@
           "text": "AI designed to be modest and ethical and to respect its own limits and risks"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Knowles et al., CACM, Sep. 2023.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1588,13 +1477,7 @@
           "text": "Maximum speed"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "B", "C", "D", "E"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1625,9 +1508,7 @@
           "text": "We should be humble ourselves first"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Slide message.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1658,9 +1539,7 @@
           "text": "Sure and low risk: AI acts"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Moving an email to spam.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1691,9 +1570,7 @@
           "text": "Give a confident diagnosis"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Humble AI shows how sure it is.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1724,9 +1601,7 @@
           "text": "A random answer"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Never seen it before: say 'I don't know'.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1757,9 +1632,7 @@
           "text": "Know when to stop"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1790,9 +1663,7 @@
           "text": "Regulated Human AI Standard"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Human values are norms learned from people around us.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1823,9 +1694,7 @@
           "text": "Online content may become training data for AI"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "RHAIS slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1856,9 +1725,7 @@
           "text": "AI that acts, not just writes"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "AI agents act; humans give permission.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1893,12 +1760,7 @@
           "text": "A human approves"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "E"
-      ],
+      "answer": ["A", "B", "C", "E"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1929,9 +1791,7 @@
           "text": "Banned uses such as social scoring and manipulative AI"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Higher risk, stricter rules.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1962,9 +1822,7 @@
           "text": "Social scoring"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Strict rules: human oversight, documentation, testing.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1995,9 +1853,7 @@
           "text": "Openness: chatbots and deepfakes must be labelled"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Article 50 guide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2028,9 +1884,7 @@
           "text": "Medical AI"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Free to use.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2061,9 +1915,7 @@
           "text": "It is not in force"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Regulation (EU) 2024/1689.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2094,9 +1946,7 @@
           "text": "Only marketing"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Stricter rules.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2127,9 +1977,7 @@
           "text": "Trust"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Should a university use AI to give first feedback?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2160,9 +2008,7 @@
           "text": "Is it legal?"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "A is for Algorithmic.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2193,9 +2039,7 @@
           "text": "Worth the energy for every essay?"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the example.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2226,9 +2070,7 @@
           "text": "Ask AI"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Look from all 5 sides, then decide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2259,9 +2101,7 @@
           "text": "Low, medium or high risk for each side"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Describe, ask, rate, fix, human, write.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2292,9 +2132,7 @@
           "text": "One safeguard for each high risk"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Step 4.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2325,9 +2163,7 @@
           "text": "Section 5"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Step 6: Write.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2358,9 +2194,7 @@
           "text": "No consent"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "ELSEA example 1 (Topic 2).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2391,9 +2225,7 @@
           "text": "No explanation"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "ELSEA example 2 (Topic 5).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2424,9 +2256,7 @@
           "text": "The AI is final"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "ELSEA example 3 (Topic 8).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2457,9 +2287,7 @@
           "text": "Only technical speed"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Also: AI can reduce hard work so we can think and be creative.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2490,9 +2318,7 @@
           "text": "It is useless"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From '5 things to remember'.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2523,9 +2349,7 @@
           "text": "Never use AI"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Be humble, be curious, and do use it.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."

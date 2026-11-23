@@ -31,9 +31,7 @@
           "text": "The output"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Weights say how much each fact matters.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -64,9 +62,7 @@
           "text": "False; that is the weight. Bias is the starting point"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Slide quiz answer.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -97,9 +93,7 @@
           "text": "Light switch"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Also like a sales bonus that is never negative.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -130,9 +124,7 @@
           "text": "Many hidden layers; each layer builds on the one before"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Recap slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -163,9 +155,7 @@
           "text": "Search, plan, act"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "No magic, just many small corrections.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -200,12 +190,7 @@
           "text": "Repeat with more examples"
         }
       ],
-      "answer": [
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["B", "C", "D", "E"],
       "explanation": "Thousands of times.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -236,9 +221,7 @@
           "text": "Overfitting"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Small steps.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -269,9 +252,7 @@
           "text": "£0.2k"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Error = real − guess.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -302,9 +283,7 @@
           "text": "£2k too low"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "25 − 23.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -335,9 +314,7 @@
           "text": "Choose the activation"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "They tell which way and roughly how much.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -368,9 +345,7 @@
           "text": "The number of layers"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Position = the model parameters.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -401,9 +376,7 @@
           "text": "The bottom of the hill"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Gradient = slope; descent = going down.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -434,9 +407,7 @@
           "text": "Add layers"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Small steps downhill.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -467,9 +438,7 @@
           "text": "Epoch"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The sauce cook added salt, so he changes most.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -500,9 +469,7 @@
           "text": "The customer"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Everyone changes in proportion to blame.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -533,9 +500,7 @@
           "text": "No change"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Then each weight takes a small step.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -566,9 +531,7 @@
           "text": "It makes the prediction"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Back + propagate = spread back.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -599,9 +562,7 @@
           "text": "Backprop calculates each weight's contribution to the loss; the optimiser updates the weights"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the slide note.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -632,9 +593,7 @@
           "text": "One batch"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Like practising all 10 past questions once.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -665,9 +624,7 @@
           "text": "0.55, 0.45, 0.35, 0.25"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Gains level off after about 20 epochs.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -698,9 +655,7 @@
           "text": "The model and dataset"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "More rounds help at first, then level off.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -731,9 +686,7 @@
           "text": "2"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "One update per batch.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -764,9 +717,7 @@
           "text": "1 batch"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Then epoch 2, epoch 3.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -797,9 +748,7 @@
           "text": "Learns too little"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Like memorising past papers.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -830,9 +779,7 @@
           "text": "No score"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Training improves but validation stays poor or worsens.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -863,9 +810,7 @@
           "text": "Overfitting"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Remembered from Lecture 5.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -896,9 +841,7 @@
           "text": "Train longer on the same data"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Use a validation set to decide when to stop; keep the test set for final evaluation.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -929,9 +872,7 @@
           "text": "Never used images"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "It partly learned which hospital the X-ray came from.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -962,9 +903,7 @@
           "text": "The lungs were different"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Test across multiple environments before clinical use.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -995,9 +934,7 @@
           "text": "It starts knowing nothing, and more examples give more variety"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Pretrained networks can learn new tasks with less data.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1028,9 +965,7 @@
           "text": "1,000 photos in 12 classes"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Russakovsky et al. (2015).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1061,9 +996,7 @@
           "text": "3 trillion tokens"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Tokens are pieces of words.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1094,9 +1027,7 @@
           "text": "People: someone must say 'this is a cat'"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Labels often need people.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1127,9 +1058,7 @@
           "text": "They can learn new tasks using much less data"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Training from scratch needs many examples.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1160,9 +1089,7 @@
           "text": "They do thousands of small sums at the same time"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "1,000 helpers marking 1,000 scripts.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1193,9 +1120,7 @@
           "text": "600; 5 minutes"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Krizhevsky et al. (2012).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1226,9 +1151,7 @@
           "text": "175 billion"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Trained on large GPU clusters.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1259,11 +1182,7 @@
           "text": "Carbon"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "Cost: money, electricity and carbon.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1294,11 +1213,7 @@
           "text": "Smaller networks"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "Took off around 2012.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1329,9 +1244,7 @@
           "text": "A CNN slides a small window (filter) looking for one pattern at a time"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Many filters look for many patterns.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1362,9 +1275,7 @@
           "text": "Computed Neural Network"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "For images.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1395,9 +1306,7 @@
           "text": "Edges"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Then parts, then a whole face.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1428,9 +1337,7 @@
           "text": "Parts such as eyes, nose and mouth"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Edges → parts → objects.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1461,9 +1368,7 @@
           "text": "A bias"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Not every CNN uses softmax, and outputs may not be well calibrated.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1494,9 +1399,7 @@
           "text": "From rules only"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Learned hierarchy of features.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1527,9 +1430,7 @@
           "text": "A label"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "E.g., a 3 × 3 vertical-edge filter.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1560,9 +1461,7 @@
           "text": "The final answer"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "E.g., a map of vertical edges.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1593,9 +1492,7 @@
           "text": "Adds weights"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "4 × 4 → 2 × 2 using the maximum.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1626,9 +1523,7 @@
           "text": "A loss value"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Combines all features.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1663,12 +1558,7 @@
           "text": "Number-plate cameras"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "B", "D", "E"],
       "explanation": "Also farming and cars.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1699,9 +1589,7 @@
           "text": "False; it slides small filters over the photo"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Slide quiz.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1732,9 +1620,7 @@
           "text": "'Draw me a new cat'"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "A judge versus an artist.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1765,9 +1651,7 @@
           "text": "'Whose face is this?'"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "The artist.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1798,9 +1682,7 @@
           "text": "Write a polite email"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Face unlock recognises, so it is discriminative.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1835,12 +1717,7 @@
           "text": "Compose a new song"
         }
       ],
-      "answer": [
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["B", "C", "D", "E"],
       "explanation": "Creates new content.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1871,9 +1748,7 @@
           "text": "ChatGPT only"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Text: ChatGPT, Claude, Gemini; code: Copilot; video: Sora, Veo.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1904,9 +1779,7 @@
           "text": "It copies and pastes"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "But it can repeat what it saw often, including mistakes and biases.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1937,9 +1810,7 @@
           "text": "Only for images"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Slide quiz.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1970,9 +1841,7 @@
           "text": "A small rule system"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "A giant version of phone keyboard prediction.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2003,9 +1872,7 @@
           "text": "A word, part of a word, or symbol"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "LLMs generate responses token by token.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2036,9 +1903,7 @@
           "text": "GPT/Claude/Gemini/Llama are LLM families; ChatGPT is an assistant using language models"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "As stated on the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2069,9 +1934,7 @@
           "text": "It forgets the question"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Good for stories, risky for facts.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2102,9 +1965,7 @@
           "text": "They learned patterns from billions of sentences"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "This explains both amazing answers and mistakes.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2135,9 +1996,7 @@
           "text": "A fast answer"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "E.g., invented references.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2168,9 +2027,7 @@
           "text": "No cases"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Mata v. Avianca.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2201,9 +2058,7 @@
           "text": "Wrongly saying the James Webb telescope took the first photo of an exoplanet"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "A hallucination in a company ad.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2234,11 +2089,7 @@
           "text": "Open every reference yourself"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "AI tools may invent papers.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2269,9 +2120,7 @@
           "text": "True"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Slide quiz.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2302,9 +2151,7 @@
           "text": "A type of GPU"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Deep learning + fake.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2335,11 +2182,7 @@
           "text": "Dubbing films"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "There are good uses too.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2370,9 +2213,7 @@
           "text": "Visiting space"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "First intentionally used in the war.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2403,9 +2244,7 @@
           "text": "A data leak"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "About £20 million in the L7 slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2436,11 +2275,7 @@
           "text": "Call back on a number you already know"
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "C", "D"],
       "explanation": "But fakes keep improving.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2471,9 +2306,7 @@
           "text": "True for faces"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Seeing is no longer believing.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2504,9 +2337,7 @@
           "text": "30"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Start your literature table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."

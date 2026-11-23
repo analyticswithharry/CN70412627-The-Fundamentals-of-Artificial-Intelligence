@@ -29,10 +29,7 @@
           "text": "AI tasks can include learning, reasoning, perception and language."
         }
       ],
-      "answer": [
-        "A",
-        "D"
-      ],
+      "answer": ["A", "D"],
       "explanation": "A and D. This is the OECD / EU AI Act style definition. ChatGPT is one product; ML is one part of AI.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -62,9 +59,7 @@
           "text": "Only a supercomputer"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "B only. The software and models do the learning; the same model can run on a phone, laptop or cloud.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -94,11 +89,7 @@
           "text": "If the app uses a camera to read number plates automatically, that part is AI."
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "C", "D"],
       "explanation": "A, C, D. Digital is not the same as AI. Price = time x rate is a fixed rule; reading plates is image recognition (AI).",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -158,10 +149,7 @@
           "text": "Rule-based AI learns new rules by itself from experience."
         }
       ],
-      "answer": [
-        "B",
-        "C"
-      ],
+      "answer": ["B", "C"],
       "explanation": "B and C. Most IF-THEN code is ordinary software. Rule-based AI does not learn; humans add rules.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -191,9 +179,7 @@
           "text": "Deep Learning."
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "A only. Recital 12 excludes systems based on rules defined solely by natural persons.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -223,10 +209,7 @@
           "text": "It automatically becomes a Machine Learning system."
         }
       ],
-      "answer": [
-        "B",
-        "C"
-      ],
+      "answer": ["B", "C"],
       "explanation": "B and C. No rule means no answer or a wrong answer; only humans can update the rules.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -256,11 +239,7 @@
           "text": "ML is a major approach within AI."
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "C", "D"],
       "explanation": "A, C, D. Rule-based AI does not learn from data, so B is false.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -290,11 +269,7 @@
           "text": "Generative AI creates new content, such as text, images or code."
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "C", "D"],
       "explanation": "A, C, D. It is the other way round: DL is a subset of ML.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -324,11 +299,7 @@
           "text": "Language - a calculator adds two numbers"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "A, B, C. A calculator does not understand language and is not AI.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."

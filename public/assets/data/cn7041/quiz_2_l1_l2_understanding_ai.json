@@ -29,10 +29,7 @@
           "text": "It is useless because it is 'weak'."
         }
       ],
-      "answer": [
-        "A",
-        "C"
-      ],
+      "answer": ["A", "C"],
       "explanation": "A and C. 'Weak' means narrow scope, not poor quality; it cannot transfer skill to a new domain.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -62,9 +59,7 @@
           "text": "AGI means the same as superintelligence."
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "B only. AGI is not yet achieved; experts disagree on whether and when; superintelligence goes far beyond the best humans.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -94,11 +89,7 @@
           "text": "Every stage is still narrow AI."
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "A, B, D. It got better at translating, not at general tasks.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -128,10 +119,7 @@
           "text": "AI is always worse than humans."
         }
       ],
-      "answer": [
-        "B",
-        "C"
-      ],
+      "answer": ["B", "C"],
       "explanation": "B and C. Skills are uneven (Stanford AI Index 2026 example for the clock-reading figure).",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -161,10 +149,7 @@
           "text": "A simple timer plug"
         }
       ],
-      "answer": [
-        "B",
-        "C"
-      ],
+      "answer": ["B", "C"],
       "explanation": "B and C. A and D are rules or simple automation.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -194,10 +179,7 @@
           "text": "An AI 'machine' is always a physical device."
         }
       ],
-      "answer": [
-        "A",
-        "B"
-      ],
+      "answer": ["A", "B"],
       "explanation": "A and B. Fixed movements are not AI; perceiving and adapting is. AI is often software inside a device.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -227,11 +209,7 @@
           "text": "DeepMind's tool for eye (OCT) scans could match expert doctors."
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "A, B, D. AI supports doctors (e.g., trials such as NHS EDITH); it has not replaced them.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -291,11 +269,7 @@
           "text": "If an AI answer sounds confident, you do not need to check it."
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "A, B, C. Always check key answers against reliable sources.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."
@@ -325,11 +299,7 @@
           "text": "Experts disagree about the long-term risks of advanced AI."
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "A, B, D. A US NIST study of 189 algorithms showed accuracy differences across groups.",
       "origin": "quiz",
       "instruction": "Choose ALL correct answers. There may be none."

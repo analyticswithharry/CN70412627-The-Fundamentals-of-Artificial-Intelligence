@@ -31,9 +31,7 @@
           "text": "Writing every rule by hand"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "From the lecture definition.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -64,9 +62,7 @@
           "text": "ML never makes mistakes"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Learn from examples rather than relying only on rules.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -97,9 +93,7 @@
           "text": "Data and answers; the computer produces rules"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "ML reverses this: data + answers produce rules (the model).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -130,9 +124,7 @@
           "text": "Only the hardware"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "During training the algorithm adjusts a model.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -163,9 +155,7 @@
           "text": "The model asks for rules"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "New input → trained model → prediction.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -196,9 +186,7 @@
           "text": "No"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Stated on the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -229,9 +217,7 @@
           "text": "All three are labels"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Taught by examples, not rules.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -262,9 +248,7 @@
           "text": "Task, Experience, Performance measure"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Performance at tasks T, measured by P, improves with experience E.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -295,9 +279,7 @@
           "text": "The user's inbox size"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "E = labelled emails; P = % classified correctly.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -328,9 +310,7 @@
           "text": "Percentage correct"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the Mitchell table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -361,9 +341,7 @@
           "text": "% of emails classified correctly"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the Mitchell table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -394,9 +372,7 @@
           "text": "Only for deep learning"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The lecture adds this caveat.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -427,9 +403,7 @@
           "text": "No; a model learns useful patterns and applies them to new cases"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Learning patterns is not the same as understanding.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -460,9 +434,7 @@
           "text": "A database"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "It does not necessarily understand the world.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -493,9 +465,7 @@
           "text": "A branch of rule-based AI"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "AI ⊃ ML ⊃ DL.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -526,9 +496,7 @@
           "text": "AI that generates content such as text, images, audio or video"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the family list.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -559,9 +527,7 @@
           "text": "Generative AI"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "But AI ≠ ML.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -596,12 +562,7 @@
           "text": "Train the model"
         }
       ],
-      "answer": [
-        "A",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["A", "C", "D", "E"],
       "explanation": "Also choose features/method and use/monitor the model.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -632,9 +593,7 @@
           "text": "To increase the training score"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Evaluation uses data not used for training.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -669,12 +628,7 @@
           "text": "Images"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "E"
-      ],
+      "answer": ["A", "B", "C", "E"],
       "explanation": "Also video and sensor signals.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -705,9 +659,7 @@
           "text": "A table of numbers"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Data may be structured or unstructured.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -738,9 +690,7 @@
           "text": "Data does not matter"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Data is the foundation of ML.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -771,9 +721,7 @@
           "text": "Colour, weight, length and skin"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The Fruit column is the label.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -804,9 +752,7 @@
           "text": "Skin"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "The final column contains the label.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -837,9 +783,7 @@
           "text": "Apple"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "A prediction is not guaranteed to be correct.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -870,9 +814,7 @@
           "text": "The test set"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Label = target or answer.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -903,9 +845,7 @@
           "text": "A model parameter"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Also called target or answer.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -936,9 +876,7 @@
           "text": "Creating, selecting or transforming useful input variables from existing data"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -969,9 +907,7 @@
           "text": "Location"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Features: location, bedrooms, size.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1002,11 +938,7 @@
           "text": "Sender"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "D"
-      ],
+      "answer": ["A", "B", "D"],
       "explanation": "Spam / not spam is the label.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1037,9 +969,7 @@
           "text": "No; unsupervised learning can work with unlabelled data"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Stated on the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1070,9 +1000,7 @@
           "text": "Data where each example has the answer"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "E.g., photo + 'cat'.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1103,9 +1031,7 @@
           "text": "It has no features"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Unlabelled data is cheap and plentiful.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1136,9 +1062,7 @@
           "text": "Labelling every activity (walking, sitting, falling)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Collecting is easy; labelling is hard.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1173,12 +1097,7 @@
           "text": "Rule-based"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "answer": ["A", "B", "C", "D"],
       "explanation": "Self-supervised is also discussed.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1209,9 +1128,7 @@
           "text": "Self-study without answers"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Learns input → correct answer.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1242,10 +1159,7 @@
           "text": "Regression"
         }
       ],
-      "answer": [
-        "B",
-        "D"
-      ],
+      "answer": ["B", "D"],
       "explanation": "Classification predicts a category; regression predicts a number.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1276,9 +1190,7 @@
           "text": "Classification"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "The answer is a number.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1309,9 +1221,7 @@
           "text": "Classification"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "The answer is a category.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1342,9 +1252,7 @@
           "text": "Supervised learning"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Labelled examples.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1375,9 +1283,7 @@
           "text": "Rule-based"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Stated on the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1408,9 +1314,7 @@
           "text": "Uses only rules"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "E.g., clustering and anomaly detection.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1441,10 +1345,7 @@
           "text": "Anomaly detection"
         }
       ],
-      "answer": [
-        "A",
-        "D"
-      ],
+      "answer": ["A", "D"],
       "explanation": "Customer groups; unusual card payments.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1475,9 +1376,7 @@
           "text": "The dataset"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "The model only finds groups.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1508,9 +1407,7 @@
           "text": "Only rules"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "E.g., 200 labelled X-rays + 20,000 unlabelled.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1541,9 +1438,7 @@
           "text": "Rules are applied"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "How LLMs are pre-trained.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1574,9 +1469,7 @@
           "text": "Trial and error with rewards"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Like training a pet.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1607,9 +1500,7 @@
           "text": "House price prediction"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Starting only from the rules.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1640,9 +1531,7 @@
           "text": "Make chatbots more helpful (people rate answers)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Ouyang et al. (2022).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1673,9 +1562,7 @@
           "text": "Supervised classification"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Slide quiz item 6.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1706,9 +1593,7 @@
           "text": "Semi-supervised"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Slide quiz item 4.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1739,9 +1624,7 @@
           "text": "Supervised"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Slide quiz item 5.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1772,9 +1655,7 @@
           "text": "Supervised"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Slide quiz item 2.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1805,9 +1686,7 @@
           "text": "Cheating"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Also practice vs the actual match.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1838,9 +1717,7 @@
           "text": "To save time"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Overfitting.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1871,9 +1748,7 @@
           "text": "Has 100% training accuracy only"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Generalisation is the real goal.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1904,11 +1779,7 @@
           "text": "A rule"
         }
       ],
-      "answer": [
-        "A",
-        "B",
-        "C"
-      ],
+      "answer": ["A", "B", "C"],
       "explanation": "E.g., 'Spam', £250,000, 92% likely spam.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -1939,9 +1810,7 @@
           "text": "A proven fact"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Slide statement.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -1972,9 +1841,7 @@
           "text": "1 in 100 wrong"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Ask who is harmed when the model is wrong.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2005,9 +1872,7 @@
           "text": "Graph In, Graph Out"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Bad data leads to bad predictions.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2042,12 +1907,7 @@
           "text": "Missing values and duplicates"
         }
       ],
-      "answer": [
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
+      "answer": ["B", "C", "D", "E"],
       "explanation": "The model learns bad data faithfully.",
       "origin": "generated from lecture slides",
       "instruction": "Choose ALL correct answers."
@@ -2078,9 +1938,7 @@
           "text": "Random"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Representative = covers the people and situations where AI will be used.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2111,9 +1969,7 @@
           "text": "Need no testing"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Not representative.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2144,9 +2000,7 @@
           "text": "Work equally well for all"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Not representative.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2177,9 +2031,7 @@
           "text": "Less data"
         }
       ],
-      "answer": [
-        "B"
-      ],
+      "answer": ["B"],
       "explanation": "Quantity.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2210,9 +2062,7 @@
           "text": "Only recent data"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "From the slide.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2243,9 +2093,7 @@
           "text": "10% for all groups"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Buolamwini and Gebru (2018).",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2276,9 +2124,7 @@
           "text": "It used no data"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "AI learns patterns in data, including unfair ones.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2309,9 +2155,7 @@
           "text": "Who is missing (age, gender, skin tone, country, disability)?"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Also: are the labels correct, who labelled them?",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2342,9 +2186,7 @@
           "text": "Facial expressions of pain differ across cultures and ages"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "Data coverage matters.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2375,9 +2217,7 @@
           "text": "Supervised (regression)"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the 'ML in your day' table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2408,9 +2248,7 @@
           "text": "Supervised + unsupervised"
         }
       ],
-      "answer": [
-        "D"
-      ],
+      "answer": ["D"],
       "explanation": "From the table.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2441,9 +2279,7 @@
           "text": "Self-supervised"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Camera image → unlock or not.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2474,9 +2310,7 @@
           "text": "Supervised"
         }
       ],
-      "answer": [
-        "C"
-      ],
+      "answer": ["C"],
       "explanation": "Learns your normal spending.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
@@ -2507,9 +2341,7 @@
           "text": "More rules give better AI"
         }
       ],
-      "answer": [
-        "A"
-      ],
+      "answer": ["A"],
       "explanation": "Also: train on some data, test on unseen data; goal is generalisation.",
       "origin": "generated from lecture slides",
       "instruction": "Choose one answer."
