@@ -1,129 +1,147 @@
 import "./lib/theme.js";
-import {
-  esc,
-  asset,
-  isCorrect,
-  sameSet,
-  shuffle,
-  store,
-  answerText,
-} from "./lib/util.js";
+import { normalizeQuiz } from "./lib/normalize.js";
+import { esc, asset, isCorrect, isMulti, fmtTime, shuffle, store, answerText } from "./lib/util.js";
 
 const DATA = "/assets/data/cn7041/";
 const $ = (id) => document.getElementById(id);
+const SETTINGS = ["interactive-feedback", "show-explanation", "shuffle-q", "shuffle-a"];
 const ORIGIN = {
-  "converted from short question": ["Converted short question", ""],
   "generated from lecture slides": ["Generated from slides", "gen"],
+  "converted from short question": ["Converted short question", ""],
+  "your quiz file (short question converted to MCQ)": ["Converted short question", ""],
 };
+const OK = '<i class="fas fa-check"></i>', NO = '<i class="fas fa-xmark"></i>';
 
-let quizzes = [],
-  list = [],
-  idx = 0,
-  answers = {},
-  correct = 0,
-  title = "";
-let picked = new Set(),
-  none = false,
-  locked = false;
+let quizzes = [], selected = null;
+let list = [], idx = 0, answers = {}, title = "", quizKey = "", lengthVal = "0";
+let picked = new Set(), none = false, finished = false;
+let startedAt = 0, timerId = null;
 
-/* ---------- setup screen ---------- */
-async function loadQuizList() {
-  try {
-    quizzes = await (await fetch(DATA + "quizzes.json")).json();
-  } catch (e) {
-    $("quiz-info").textContent =
-      "Could not load the quiz list. Run the site from a web server, not by double-clicking.";
-    return;
-  }
-  const sel = $("quiz-select");
-  const total = quizzes.reduce((n, q) => n + (q.count || 0), 0);
-  const mixed = document.createElement("optgroup");
-  mixed.label = "Mixed practice";
-  mixed.appendChild(
-    new Option(`All questions from every quiz (${total})`, "__all__"),
-  );
-  sel.appendChild(mixed);
-  const groups = new Map();
-  quizzes.forEach((q) => {
-    const g = q.group || "Quizzes";
-    if (!groups.has(g)) {
-      const og = document.createElement("optgroup");
-      og.label = g;
-      groups.set(g, og);
-      sel.appendChild(og);
-    }
-    groups
-      .get(g)
-      .appendChild(new Option(`${q.name} (${q.count || "?"})`, q.file));
-  });
+const feedbackOn = () => $("interactive-feedback").checked;
+const scoreNow = () => list.filter((q) => isCorrect(q, answers[q.id])).length;
+const display = (e) => (e.chip ? `${e.chip} \u00b7 ${e.name}` : e.name);
+
+/* ================= setup screen ================= */
+function loadSettings() {
+  const s = store.get("cn7041_settings") || {};
+  SETTINGS.forEach((id) => { if (typeof s[id] === "boolean") $(id).checked = s[id]; });
+  const r = document.querySelector(`input[name="length"][value="${s.length ?? "0"}"]`);
+  if (r) r.checked = true;
+}
+function saveSettings() {
+  const s = { length: document.querySelector('input[name="length"]:checked').value };
+  SETTINGS.forEach((id) => { s[id] = $(id).checked; });
+  store.set("cn7041_settings", s);
+}
+document.querySelector(".opts").addEventListener("change", () => { saveSettings(); updateSummary(); });
+
+const hueOf = (chip) => { const n = (String(chip).match(/\d+/) || [0])[0]; return (Number(n) * 47 + 160) % 360; };
+
+function cardHtml(c) {
+  return `<button type="button" class="qcard" data-key="${esc(c.key)}" aria-pressed="false" style="--hue:${c.hue}">
+    <span class="qc-top"><span class="qc-chip">${c.chip ? esc(c.chip) : `<i class="fas ${c.icon || "fa-file-lines"}"></i>`}</span>${c.best != null ? `<span class="qc-best"><i class="fas fa-trophy"></i> Best ${c.best}%</span>` : ""}</span>
+    <span class="qc-title">${esc(c.name)}</span><span class="qc-desc">${esc(c.desc || "")}</span>
+    <span class="qc-foot"><span><i class="fas fa-list-check"></i> ${c.count} questions</span><i class="fas fa-arrow-right qc-go"></i></span></button>`;
 }
 
-$("quiz-select").addEventListener("change", () => {
-  const v = $("quiz-select").value,
-    q = quizzes.find((x) => x.file === v);
-  $("start-quiz-btn").disabled = !v;
-  $("quiz-info").textContent =
-    v === "__all__"
-      ? "Every question from every quiz, mixed together."
-      : q
-        ? q.description || ""
-        : "";
-});
+function renderGrid() {
+  const best = store.get("cn7041_best") || {};
+  const total = quizzes.reduce((n, q) => n + (q.count || 0), 0);
+  let html = `<h3 class="group-title">Mixed practice</h3><div class="cards">${cardHtml({ key: "__all__", name: "All questions", desc: "Every question from every quiz, shuffled together.", count: total, hue: 178, icon: "fa-shuffle", best: best.__all__ })}</div>`;
+  const groups = new Map();
+  quizzes.forEach((q) => { const g = q.group || "Quizzes"; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(q); });
+  groups.forEach((items, g) => {
+    html += `<h3 class="group-title">${esc(g)}</h3><div class="cards">${items.map((q) => cardHtml({ key: q.file, chip: q.chip, name: q.name, desc: q.description, count: q.count, hue: hueOf(q.chip), best: best[q.file] })).join("")}</div>`;
+  });
+  $("quiz-grid").innerHTML = html;
+}
 
-const loadFile = async (file) => {
+async function loadQuizList() {
+  try { quizzes = await (await fetch(DATA + "quizzes.json")).json(); }
+  catch (e) { $("quiz-grid").innerHTML = '<p class="muted">Could not load the quiz list. Run the site from a web server, not by double-clicking.</p>'; return; }
+  if (!quizzes.length) { $("quiz-grid").innerHTML = '<p class="muted">No quizzes found yet. Add a .json file to public/assets/data/cn7041/.</p>'; return; }
+  renderGrid();
+}
+
+function select(key) {
+  selected = key;
+  document.querySelectorAll(".qcard").forEach((c) => { const on = c.dataset.key === key; c.classList.toggle("on", on); c.setAttribute("aria-pressed", String(on)); });
+  $("start-quiz-btn").disabled = !key;
+  updateSummary();
+}
+function updateSummary() {
+  if (!selected) { $("selection").textContent = "Pick a quiz to begin"; return; }
+  const e = quizzes.find((x) => x.file === selected);
+  const count = selected === "__all__" ? quizzes.reduce((n, q) => n + q.count, 0) : e.count;
+  const n = parseInt(document.querySelector('input[name="length"]:checked').value, 10);
+  const shown = n && n < count ? `${n} random of ${count}` : `${count}`;
+  $("selection").innerHTML = `${esc(selected === "__all__" ? "All questions" : display(e))}<small>${shown} questions</small>`;
+}
+$("quiz-grid").addEventListener("click", (ev) => { const c = ev.target.closest(".qcard"); if (c) select(c.dataset.key); });
+$("quiz-grid").addEventListener("dblclick", (ev) => { if (ev.target.closest(".qcard") && selected) $("start-quiz-btn").click(); });
+
+// Reads a quiz file in any supported format and returns clean questions.
+async function loadFile(file) {
   const res = await fetch(DATA + file);
   if (!res.ok) throw new Error(`${file} not found`);
-  return res.json();
-};
+  const parsed = normalizeQuiz(await res.json(), file);
+  if (parsed.error) throw new Error(`${file}: ${parsed.error}`);
+  return parsed.questions;
+}
 
-$("start-quiz-btn").addEventListener("click", async () => {
-  const v = $("quiz-select").value;
-  let qs = [];
+async function startQuiz(key, len) {
+  let qs = [], name = "";
   try {
-    if (v === "__all__") {
-      qs = (await Promise.all(quizzes.map((q) => loadFile(q.file)))).flat();
-      title = "All questions";
+    if (key === "__all__") {
+      qs = (await Promise.all(quizzes.map((q) => loadFile(q.file).then((items) => items.map((it) => ({ ...it, __file: q.file })))))).flat();
+      const seen = new Set();
+      qs.forEach((q) => { if (seen.has(q.id)) q.id = `${q.__file}:${q.id}`; seen.add(q.id); });
+      name = "All questions";
     } else {
-      qs = await loadFile(v);
-      title = quizzes.find((x) => x.file === v).name;
+      const e = quizzes.find((x) => x.file === key);
+      qs = await loadFile(key); name = display(e);
     }
-  } catch (e) {
-    return alert("Could not start the quiz: " + e.message);
-  }
-  qs = qs.filter(
-    (q) =>
-      q.id && q.question && Array.isArray(q.options) && Array.isArray(q.answer),
-  );
-  const n = parseInt($("length").value, 10);
-  if (n && n < qs.length) {
-    qs = shuffle(qs).slice(0, n);
-    title += ` (${n} random)`;
-  } else if ($("shuffle-q").checked) qs = shuffle(qs);
+  } catch (e) { return alert("Could not start the quiz: " + e.message); }
+  const n = parseInt(len, 10);
+  if (n && n < qs.length) { qs = shuffle(qs).slice(0, n); name += ` (${n} random)`; }
+  else if ($("shuffle-q").checked) qs = shuffle(qs);
   if (!qs.length) return alert("This quiz has no questions yet.");
-  begin(qs, title);
-});
+  store.set("cn7041_last", { key, length: String(len) });
+  begin(qs, name, key, String(len));
+}
+$("start-quiz-btn").addEventListener("click", () => selected && startQuiz(selected, document.querySelector('input[name="length"]:checked').value));
 
-function begin(qs, name) {
-  list = qs;
-  title = name;
-  idx = 0;
-  answers = {};
-  correct = 0;
-  $("setup").hidden = true;
-  $("quiz").hidden = false;
+function begin(qs, name, key, len) {
+  list = qs; title = name; quizKey = key; lengthVal = len || "0"; idx = 0; answers = {};
+  $("setup").hidden = true; $("quiz").hidden = false;
+  $("quiz-name").textContent = name;
+  startedAt = Date.now();
+  clearInterval(timerId);
+  timerId = setInterval(() => { $("timer").innerHTML = `<i class="far fa-clock"></i> ${fmtTime((Date.now() - startedAt) / 1000)}`; }, 1000);
+  window.scrollTo({ top: 0 });
   render();
 }
 
-/* ---------- one question ---------- */
+/* ================= one question ================= */
+function updateScore() { $("live-score").innerHTML = feedbackOn() ? `<i class="fas fa-circle-check"></i> ${scoreNow()}` : ""; }
+
+function setHint() {
+  const q = list[idx], multi = isMulti(q);
+  const parts = [q.instruction];
+  if (multi && feedbackOn() && !finished) parts.push("Pick your answers, then press Check answer.");
+  let text = parts.filter(Boolean).join(" ");
+  if (multi && !finished && picked.size) text += ` \u00b7 ${picked.size} selected`;
+  $("q-hint").textContent = text; $("q-hint").hidden = !text;
+}
+
 function render() {
-  const q = list[idx];
-  locked = false;
-  picked = new Set();
-  none = false;
+  const q = list[idx], multi = isMulti(q);
+  finished = false; picked = new Set(); none = false;
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
   $("counter").textContent = `Question ${idx + 1} of ${list.length}`;
-  $("live-score").innerHTML =
-    `<i class="fas fa-check-circle"></i> ${correct} correct`;
+  $("pct").textContent = `${Math.round((idx / list.length) * 100)}% done`;
   $("bar-fill").style.width = `${(idx / list.length) * 100}%`;
+  updateScore();
   $("q-text").textContent = q.question;
 
   const tags = [];
@@ -137,53 +155,44 @@ function render() {
   fig.hidden = !q.image;
   if (q.image) {
     const img = $("q-img");
-    img.onerror = () => {
-      $("q-cap").textContent = "Image not found: " + q.image;
-    };
-    img.src = asset(q.image);
-    img.alt = q.imageAlt || "";
-    $("q-cap").textContent = q.imageCaption || "";
+    img.onerror = () => { $("q-cap").textContent = "Image not found: " + q.image; };
+    img.src = asset(q.image); img.alt = q.imageAlt || ""; $("q-cap").textContent = q.imageCaption || "";
   }
 
-  const multi = q.type === "multiple";
-  $("q-hint").textContent = q.instruction || "";
-  $("q-hint").hidden = !q.instruction;
   const box = $("options");
   box.setAttribute("role", multi ? "group" : "radiogroup");
-  const opts = $("shuffle-a").checked ? shuffle(q.options) : q.options;
   box.innerHTML = "";
-  opts.forEach((opt) => {
+  (($("shuffle-a").checked ? shuffle(q.options) : q.options)).forEach((opt) => {
     const b = document.createElement("button");
-    b.type = "button";
-    b.className = "option" + (multi ? " multi" : "");
-    b.dataset.id = opt.id;
-    b.setAttribute("role", multi ? "checkbox" : "radio");
-    b.setAttribute("aria-checked", "false");
+    b.type = "button"; b.className = "option" + (multi ? " multi" : ""); b.dataset.id = opt.id;
+    b.setAttribute("role", multi ? "checkbox" : "radio"); b.setAttribute("aria-checked", "false");
     b.innerHTML = `<span class="key">${esc(opt.id)}</span><span class="label">${esc(opt.text)}</span><span class="mark"></span>`;
     b.addEventListener("click", () => pick(opt.id));
     box.appendChild(b);
   });
   if (multi && /none/i.test(q.instruction || "")) {
     const b = document.createElement("button");
-    b.type = "button";
-    b.className = "option multi none";
-    b.dataset.none = "1";
-    b.setAttribute("role", "checkbox");
-    b.setAttribute("aria-checked", "false");
+    b.type = "button"; b.className = "option multi none"; b.dataset.none = "1";
+    b.setAttribute("role", "checkbox"); b.setAttribute("aria-checked", "false");
     b.innerHTML = `<span class="key">&ndash;</span><span class="label">None of these are correct</span><span class="mark"></span>`;
     b.addEventListener("click", pickNone);
     box.appendChild(b);
   }
-
   $("explain").hidden = true;
-  $("check-btn").hidden = !multi;
-  $("check-btn").disabled = true;
-  const next = $("next-btn");
-  next.disabled = true;
-  next.innerHTML =
-    idx === list.length - 1
-      ? 'See results <i class="fas fa-flag-checkered"></i>'
-      : 'Next <i class="fas fa-arrow-right"></i>';
+  $("card").style.animation = "none"; void $("card").offsetWidth; $("card").style.animation = "";
+  setHint(); updateAction();
+}
+
+// Multi-answer: select, then "Check answer". Single-answer: instant, so the button stays out of the way.
+function updateAction() {
+  const b = $("action-btn"), q = list[idx], last = idx === list.length - 1;
+  const next = last ? 'See results <i class="fas fa-flag-checkered"></i>' : 'Next <i class="fas fa-arrow-right"></i>';
+  $("skip-btn").hidden = feedbackOn() && finished;
+  if (feedbackOn()) {
+    if (finished) { b.hidden = false; b.disabled = false; b.innerHTML = next; }
+    else if (isMulti(q)) { b.hidden = false; b.disabled = !(picked.size || none); b.innerHTML = '<i class="fas fa-circle-check"></i> Check answer'; }
+    else b.hidden = true;
+  } else { b.hidden = false; b.disabled = !(picked.size || none); b.innerHTML = next; }
 }
 
 function paintPicks() {
@@ -192,136 +201,106 @@ function paintPicks() {
     b.classList.toggle("picked", on);
     b.setAttribute("aria-checked", on ? "true" : "false");
   });
-  $("check-btn").disabled = !(picked.size || none);
 }
 
 function pick(id) {
-  if (locked) return;
-  const q = list[idx];
-  if (q.type === "multiple") {
-    none = false;
-    picked.has(id) ? picked.delete(id) : picked.add(id);
-    paintPicks();
-  } else {
-    picked = new Set([id]);
-    submit();
+  if (finished) return;
+  if (isMulti(list[idx])) {
+    none = false; picked.has(id) ? picked.delete(id) : picked.add(id);
+    paintPicks(); setHint(); updateAction(); return;
   }
+  picked = new Set([id]);
+  if (feedbackOn()) return settle();   // single answer: instant
+  paintPicks(); updateAction();
 }
 
 function pickNone() {
-  if (locked) return;
-  picked.clear();
-  none = !none;
-  paintPicks();
+  if (finished) return;
+  picked.clear(); none = !none;
+  paintPicks(); setHint(); updateAction();
 }
 
-function submit() {
-  if (locked) return;
-  const q = list[idx],
-    chosen = [...picked].sort();
-  locked = true;
-  answers[q.id] = chosen;
-  const ok = sameSet(chosen, q.answer);
-  if (ok) correct++;
-  $("live-score").innerHTML =
-    `<i class="fas fa-check-circle"></i> ${correct} correct`;
+function mark(b, kind, text) {
+  b.classList.remove("picked"); b.classList.add(kind);
+  b.querySelector(".mark").innerHTML = text ?? "";
+}
+
+// Locks the question, records the answer, shows what was right and why.
+function settle() {
+  if (finished) return;
+  finished = true;
+  const q = list[idx], multi = isMulti(q), chosen = [...picked].sort();
+  const skipped = !picked.size && !none;
+  if (!skipped) answers[q.id] = chosen;           // an explicit "none" is saved as []
+  const ok = !skipped && isCorrect(q, chosen);
 
   document.querySelectorAll(".option").forEach((b) => {
     b.disabled = true;
-    if (!$("interactive-feedback").checked) return;
-    const mark = b.querySelector(".mark");
     if (b.dataset.none) {
-      if (q.answer.length === 0) {
-        b.classList.add(none ? "correct" : "missed");
-        mark.innerHTML = none ? '<i class="fas fa-check"></i>' : "Correct";
-      } else if (none) {
-        b.classList.add("wrong");
-        mark.innerHTML = '<i class="fas fa-xmark"></i>';
-      }
+      if (q.answer.length === 0) mark(b, none ? "correct" : "missed", none ? OK : "Correct");
+      else if (none) mark(b, "wrong", NO); else b.classList.add("dim");
       return;
     }
-    const isAnswer = q.answer.includes(b.dataset.id),
-      isPicked = picked.has(b.dataset.id);
-    if (isAnswer && isPicked) {
-      b.classList.add("correct");
-      mark.innerHTML = '<i class="fas fa-check"></i>';
-    } else if (isAnswer && q.type === "multiple") {
-      b.classList.add("missed");
-      mark.textContent = "Missed";
-    } else if (isAnswer) {
-      b.classList.add("correct");
-      mark.innerHTML = '<i class="fas fa-check"></i>';
-    } else if (isPicked) {
-      b.classList.add("wrong");
-      mark.innerHTML = '<i class="fas fa-xmark"></i>';
-    }
+    const isAns = q.answer.includes(b.dataset.id), isPick = picked.has(b.dataset.id);
+    if (isAns && isPick) mark(b, "correct", OK);
+    else if (isAns) mark(b, multi ? "missed" : "correct", multi ? "Missed" : OK);
+    else if (isPick) mark(b, "wrong", NO);
+    else b.classList.add("dim");
   });
 
-  if ($("interactive-feedback").checked) {
-    const e = $("explain");
-    e.className = "explain " + (ok ? "good" : "bad");
-    const right = answerText(q, q.answer);
-    e.innerHTML =
-      `<strong>${ok ? "Correct." : "Not quite."}</strong>` +
-      (ok ? "" : ` <span class="right">Correct answer: ${esc(right)}</span>`) +
-      ($("show-explanation").checked && q.explanation
-        ? `<p>${esc(q.explanation)}</p>`
-        : "");
-    e.hidden = false;
-  }
-  $("check-btn").disabled = true;
-  $("next-btn").disabled = false;
-  $("next-btn").focus();
+  const e = $("explain");
+  e.className = "explain " + (ok ? "good" : "bad");
+  e.innerHTML = `<strong>${ok ? "Correct!" : skipped ? "Skipped." : "Not quite."}</strong>` +
+    (ok ? "" : ` <span class="right">Correct answer: ${esc(answerText(q, q.answer))}</span>`) +
+    ($("show-explanation").checked && q.explanation ? `<p>${esc(q.explanation)}</p>` : "");
+  e.hidden = false;
+  setHint(); updateScore(); updateAction();
+  $("action-btn").focus({ preventScroll: true });
 }
 
-/* ---------- navigation ---------- */
-function finish() {
-  store.set("cn7041_result", {
-    title,
-    finishedAt: new Date().toISOString(),
-    questions: list,
-    answers,
-  });
+/* ================= navigation ================= */
+function leave() {
+  clearInterval(timerId);
+  store.set("cn7041_result", { title, quizKey, length: lengthVal, finishedAt: new Date().toISOString(), elapsed: Math.round((Date.now() - startedAt) / 1000), questions: list, answers });
   window.location.href = "results.html";
 }
-$("check-btn").addEventListener("click", submit);
-$("next-btn").addEventListener("click", () =>
-  idx < list.length - 1 ? (idx++, render()) : finish(),
-);
-$("skip-btn").addEventListener("click", finish);
+function record() { // feedback off: the selection is saved when you move on
+  const q = list[idx];
+  if (picked.size || none) answers[q.id] = [...picked].sort();
+}
+const advance = () => (idx < list.length - 1 ? (idx++, render()) : leave());
+
+$("action-btn").addEventListener("click", () => {
+  if (feedbackOn() && !finished) { if (isMulti(list[idx])) settle(); return; }
+  if (!feedbackOn()) record();
+  advance();
+});
+$("skip-btn").addEventListener("click", advance);                       // no answer recorded
+$("finish-btn").addEventListener("click", () => { if (!feedbackOn() && !finished) record(); leave(); });
 
 document.addEventListener("keydown", (e) => {
   if ($("quiz").hidden || e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key.toLowerCase();
-  if (k === "enter") {
-    if (!$("check-btn").hidden && !$("check-btn").disabled) {
-      e.preventDefault();
-      $("check-btn").click();
-    } else if (
-      !$("next-btn").disabled &&
-      document.activeElement !== $("next-btn")
-    ) {
-      e.preventDefault();
-      $("next-btn").click();
-    }
-    return;
-  }
-  if (k === "n") {
-    const b = document.querySelector(".option.none");
-    if (b) b.click();
-    return;
-  }
-  const b = [...document.querySelectorAll(".option")].find(
-    (x) => x.dataset.id && x.dataset.id.toLowerCase() === k,
-  );
-  if (b) b.click();
+  if (k === "enter") { e.preventDefault(); const b = $("action-btn"); if (!b.hidden && !b.disabled) b.click(); return; }
+  if (k === "s") { const b = $("skip-btn"); if (!b.hidden) b.click(); return; }
+  if (k === "n") { const b = document.querySelector(".option.none"); if (b && !b.disabled) b.click(); return; }
+  const b = [...document.querySelectorAll(".option")].find((x) => x.dataset.id && x.dataset.id.toLowerCase() === k);
+  if (b && !b.disabled) b.click();
 });
 
-/* ---------- start ---------- */
+/* ================= start ================= */
+loadSettings();
 loadQuizList().then(() => {
-  if (new URLSearchParams(location.search).get("retry")) {
+  const params = new URLSearchParams(location.search);
+  if (params.get("retry")) {
     const r = store.get("cn7041_retry");
-    if (r && r.questions && r.questions.length)
-      begin(r.questions, r.title || "Retry");
+    if (r && r.questions && r.questions.length) begin(r.questions, r.title || "Retry", "retry", "0");
+  } else if (params.get("retake")) {
+    const last = store.get("cn7041_last");
+    if (last && (last.key === "__all__" || quizzes.some((q) => q.file === last.key))) {
+      select(last.key);
+      const r = document.querySelector(`input[name="length"][value="${last.length}"]`); if (r) r.checked = true;
+      startQuiz(last.key, last.length);
+    }
   }
 });

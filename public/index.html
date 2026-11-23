@@ -1,119 +1,59 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="assets/css/styles.css" />
-    <title>CN7041 AI Fundamentals Quiz</title>
-  </head>
-  <body>
-    <main class="app">
-      <header class="top">
-        <div>
-          <h1>CN7041 AI Fundamentals Quiz</h1>
-          <p class="sub">
-            Analytics with Harry &middot; The Fundamentals of Artificial
-            Intelligence
-          </p>
-        </div>
-        <button id="theme-btn" class="icon-btn" aria-label="Toggle dark mode">
-          <i class="fas fa-moon"></i>
-        </button>
-      </header>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+<link rel="stylesheet" href="assets/css/styles.css" /><title>CN7041 AI Fundamentals Quiz</title></head>
+<body><main class="app">
+<header class="top">
+  <div class="brand"><span class="logo"><i class="fas fa-brain"></i></span>
+    <div><h1>CN7041 AI Fundamentals</h1><p class="sub">Analytics with Harry &middot; Quiz practice</p></div></div>
+  <button id="theme-btn" class="icon-btn" aria-label="Toggle dark mode" title="Light / dark"><i class="fas fa-moon"></i></button>
+</header>
 
-      <section id="setup" class="panel">
-        <div class="field">
-          <label for="quiz-select">Pick a quiz</label>
-          <select id="quiz-select">
-            <option value="">Select a quiz</option>
-          </select>
-          <p id="quiz-info" class="muted info" aria-live="polite"></p>
-        </div>
-        <div class="field">
-          <label for="length">Number of questions</label>
-          <select id="length">
-            <option value="0">All questions in the quiz</option>
-            <option value="10">10 random questions</option>
-            <option value="20">20 random questions</option>
-            <option value="30">30 random questions</option>
-            <option value="50">50 random questions</option>
-          </select>
-        </div>
-        <fieldset class="settings">
-          <legend>Quiz settings</legend>
-          <label class="toggle"
-            ><input type="checkbox" id="interactive-feedback" checked /> Instant
-            feedback (green correct, red wrong)</label
-          >
-          <label class="toggle"
-            ><input type="checkbox" id="show-explanation" checked /> Show
-            explanation after each answer</label
-          >
-          <label class="toggle"
-            ><input type="checkbox" id="shuffle-q" /> Shuffle question
-            order</label
-          >
-          <label class="toggle"
-            ><input type="checkbox" id="shuffle-a" /> Shuffle answer order
-            (letters stay with their answers)</label
-          >
-        </fieldset>
-        <p class="notice">
-          <i class="fas fa-circle-info"></i> Questions marked “Generated from
-          slides” were written from the lecture slides, not taken from the quiz
-          files. Check them against the slides.
-        </p>
-        <button id="start-quiz-btn" class="btn primary" disabled>
-          <i class="fas fa-play"></i> Start quiz
-        </button>
-      </section>
+<section id="setup">
+  <div class="intro"><h2>Choose a quiz</h2><p class="muted">Pick a lecture to practise, or mix everything together.</p></div>
+  <div id="quiz-grid" class="quiz-grid" aria-live="polite"><p class="muted">Loading quizzes&hellip;</p></div>
 
-      <section id="quiz" class="panel" hidden>
-        <div class="meter">
-          <div class="meter-row">
-            <span id="counter">Question 1 of 1</span
-            ><span id="live-score"
-              ><i class="fas fa-check-circle"></i> 0 correct</span
-            >
-          </div>
-          <div class="bar" role="progressbar" aria-label="Progress">
-            <div id="bar-fill"></div>
-          </div>
-        </div>
-        <article id="card">
-          <div id="tags" class="tags"></div>
-          <h2 id="q-text"></h2>
-          <figure id="q-figure" hidden>
-            <img id="q-img" alt="" />
-            <figcaption id="q-cap"></figcaption>
-          </figure>
-          <p id="q-hint" class="hint"></p>
-          <div id="options" class="options"></div>
-          <div id="explain" class="explain" hidden></div>
-        </article>
-        <div class="actions">
-          <button id="skip-btn" class="btn ghost">Finish now</button>
-          <div class="action-right">
-            <button id="check-btn" class="btn primary" hidden disabled>
-              <i class="fas fa-circle-check"></i> Check answer
-            </button>
-            <button id="next-btn" class="btn primary" disabled>
-              Next <i class="fas fa-arrow-right"></i>
-            </button>
-          </div>
-        </div>
-      </section>
-    </main>
-    <script type="module" src="assets/js/quiz.js"></script>
-  </body>
-</html>
+  <div class="panel opts">
+    <div class="opt-row"><span class="opt-label" id="len-label">How many questions?</span>
+      <div class="seg" role="radiogroup" aria-labelledby="len-label" id="length-seg">
+        <label><input type="radio" name="length" value="0" checked /><span>All</span></label>
+        <label><input type="radio" name="length" value="10" /><span>10</span></label>
+        <label><input type="radio" name="length" value="20" /><span>20</span></label>
+        <label><input type="radio" name="length" value="30" /><span>30</span></label>
+        <label><input type="radio" name="length" value="50" /><span>50</span></label>
+      </div></div>
+    <div class="switch-grid">
+      <label class="switch"><input type="checkbox" id="interactive-feedback" checked /><span class="track"></span><span class="sw-text"><b>Instant feedback</b><small>Green for right, red for wrong</small></span></label>
+      <label class="switch"><input type="checkbox" id="show-explanation" checked /><span class="track"></span><span class="sw-text"><b>Explanations</b><small>Show why after each answer</small></span></label>
+      <label class="switch"><input type="checkbox" id="shuffle-q"  /><span class="track"></span><span class="sw-text"><b>Shuffle questions</b><small>Random order each time</small></span></label>
+      <label class="switch"><input type="checkbox" id="shuffle-a"  /><span class="track"></span><span class="sw-text"><b>Shuffle answers</b><small>Letters stay with their answers</small></span></label>
+    </div>
+  </div>
+  <p class="notice"><i class="fas fa-circle-info"></i> Questions tagged <b>Generated from slides</b> were written from the lecture slides, not taken from your quiz files. Check them against the slides.</p>
+  <div class="start-bar"><div id="selection" class="sel-summary">Pick a quiz to begin</div>
+    <button id="start-quiz-btn" class="btn primary big" disabled><i class="fas fa-play"></i> Start quiz</button></div>
+</section>
+
+<section id="quiz" class="panel quiz" hidden>
+  <div class="q-top"><div id="quiz-name" class="q-title"></div>
+    <div class="q-meta"><span id="timer"><i class="far fa-clock"></i> 0:00</span><span id="live-score"></span></div></div>
+  <div class="meter"><div class="meter-row"><span id="counter">Question 1 of 1</span><span id="pct" class="muted"></span></div>
+    <div class="bar" role="progressbar" aria-label="Progress"><div id="bar-fill"></div></div></div>
+  <article id="card">
+    <div id="tags" class="tags"></div>
+    <h2 id="q-text"></h2>
+    <figure id="q-figure" hidden><img id="q-img" alt="" /><figcaption id="q-cap"></figcaption></figure>
+    <p id="q-hint" class="hint"></p>
+    <div id="options" class="options"></div>
+    <div id="explain" class="explain" hidden aria-live="polite"></div>
+  </article>
+  <div class="actions">
+    <div class="action-left"><button id="skip-btn" class="btn ghost"><i class="fas fa-forward"></i> Skip</button><button id="finish-btn" class="btn ghost"><i class="fas fa-flag"></i> Finish now</button></div>
+    <button id="action-btn" class="btn primary big" hidden></button>
+  </div>
+  <p class="kbd-hint"><kbd>A</kbd>&ndash;<kbd>D</kbd> answer &nbsp;&middot;&nbsp; <kbd>Enter</kbd> continue &nbsp;&middot;&nbsp; <kbd>S</kbd> skip</p>
+</section>
+</main>
+<script type="module" src="assets/js/quiz.js"></script></body></html>

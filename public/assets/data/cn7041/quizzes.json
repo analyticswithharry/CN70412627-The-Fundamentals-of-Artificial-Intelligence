@@ -1,65 +1,92 @@
 [
   {
-    "name": "Quiz 1 - Defining AI (L1)",
+    "name": "AI vs Human Intelligence",
+    "file": "L2_L2_AI_75mcq.json",
+    "group": "Lectures",
+    "description": "Based on L2_AI.pdf",
+    "count": 75,
+    "chip": "L2",
+    "order": 102
+  },
+  {
+    "name": "Machine Learning: How Machines Learn from Data",
+    "file": "L3_L3_AI_v1_75mcq.json",
+    "group": "Lectures",
+    "description": "Based on L3_AI_v1.pdf",
+    "count": 75,
+    "chip": "L3",
+    "order": 103
+  },
+  {
+    "name": "From Raw Data to a Reliable Model",
+    "file": "L4_4_AI_v1__1__75mcq.json",
+    "group": "Lectures",
+    "description": "Based on 4_AI_v1__1_.pdf",
+    "count": 75,
+    "chip": "L4",
+    "order": 104
+  },
+  {
+    "name": "Core ML Models: Regression, Classification, Clustering",
+    "file": "L5_5_AI26_75mcq.json",
+    "group": "Lectures",
+    "description": "Based on 5_AI26.pdf",
+    "count": 75,
+    "chip": "L5",
+    "order": 105
+  },
+  {
+    "name": "Neural Networks and Deep Learning",
+    "file": "L6_L6_AI26_75mcq.json",
+    "group": "Lectures",
+    "description": "Based on L6_AI26.pdf",
+    "count": 75,
+    "chip": "L6",
+    "order": 106
+  },
+  {
+    "name": "Deep Learning and Generative AI",
+    "file": "L7_7_AI26_75mcq.json",
+    "group": "Lectures",
+    "description": "Based on 7_AI26.pdf",
+    "count": 75,
+    "chip": "L7",
+    "order": 107
+  },
+  {
+    "name": "Responsible AI, Humble AI",
+    "file": "L8_8_AI_ResponsibleDeepfakesHumbleAI_75mcq.json",
+    "group": "Lectures",
+    "description": "Based on 8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+    "count": 75,
+    "chip": "L8",
+    "order": 108
+  },
+  {
+    "name": "Quiz 1 - Defining AI",
     "file": "quiz_1_l1_defining_ai.json",
-    "group": "Quiz 1",
+    "group": "Earlier practice",
     "description": "AI vs ML, rule-based AI, expert systems and the EU AI Act definition.",
-    "count": 10
+    "count": 10,
+    "chip": "L1",
+    "order": 200
   },
   {
-    "name": "Understanding AI (L1-L2)",
+    "name": "Understanding AI",
     "file": "quiz_2_l1_l2_understanding_ai.json",
-    "group": "Quiz 2 practice",
+    "group": "Earlier practice",
     "description": "AGI, narrow AI, myths, hallucinations, bias and everyday AI.",
-    "count": 10
+    "count": 10,
+    "chip": "L1-L2",
+    "order": 210
   },
   {
-    "name": "L4 - Data and the ML pipeline",
-    "file": "quiz_2_l4_data_and_ml_pipeline.json",
-    "group": "Quiz 2 practice",
-    "description": "Features, data quality, scaling, train/validate/test, overfitting and drift.",
-    "count": 25
-  },
-  {
-    "name": "L5 - Models and learning",
-    "file": "quiz_2_l5_models_and_learning.json",
-    "group": "Quiz 2 practice",
-    "description": "Regression, classification, k-NN, k-means, Naive Bayes and hyperparameters.",
-    "count": 25
-  },
-  {
-    "name": "L4 short questions (single answer)",
-    "file": "quiz_2_short_l4.json",
-    "group": "Short questions as MCQ",
-    "description": "Short questions from L4 turned into one-answer MCQs.",
-    "count": 10
-  },
-  {
-    "name": "L5 short questions (single answer)",
-    "file": "quiz_2_short_l5.json",
-    "group": "Short questions as MCQ",
-    "description": "Short questions from L5 turned into one-answer MCQs.",
-    "count": 10
-  },
-  {
-    "name": "L4 evaluation (generated)",
-    "file": "generated_l4_evaluation.json",
-    "group": "Generated from slides",
-    "description": "Extra practice written from the L4 slides.",
-    "count": 3
-  },
-  {
-    "name": "L8 - Responsible AI (generated)",
-    "file": "generated_l8_responsible_ai.json",
-    "group": "Generated from slides",
-    "description": "Extra practice written from the L8 slides: deepfakes, verification, EU AI Act, ELSEA.",
-    "count": 10
-  },
-  {
-    "name": "Literature review guide (generated)",
+    "name": "Literature review guide",
     "file": "generated_lit_review_guide.json",
-    "group": "Generated from slides",
+    "group": "Earlier practice",
     "description": "Extra practice on sources, searching, writing and plagiarism.",
-    "count": 6
+    "count": 6,
+    "chip": "Guide",
+    "order": 220
   }
 ]

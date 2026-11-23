@@ -1,0 +1,2505 @@
+{
+  "course": "CN7041 The Fundamentals of Artificial Intelligence",
+  "lecture": "L6",
+  "pdf": "L6_AI26.pdf",
+  "title": "Neural Networks and Deep Learning",
+  "total": 75,
+  "questions": [
+    {
+      "id": "l6-01",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "What is Deep Learning, as defined in Lecture 6?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A type of regression only"
+        },
+        {
+          "id": "B",
+          "text": "Machine Learning with many-layer neural networks"
+        },
+        {
+          "id": "C",
+          "text": "Rule-based AI with many rules"
+        },
+        {
+          "id": "D",
+          "text": "A database of images"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "They learn increasingly complex patterns from simple pieces to whole ideas.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-02",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "How does a computer see a photo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "As shapes it understands"
+        },
+        {
+          "id": "B",
+          "text": "As words"
+        },
+        {
+          "id": "C",
+          "text": "As sound"
+        },
+        {
+          "id": "D",
+          "text": "As a grid of numbers (pixels)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "A 12-megapixel photo = 12 million pixels × 3 colours.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-03",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "In the digits dataset used in the lecture, what do pixel values 0 and 16 mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0 = blank paper, 16 = darkest ink"
+        },
+        {
+          "id": "B",
+          "text": "0 = darkest, 16 = blank"
+        },
+        {
+          "id": "C",
+          "text": "Both are labels"
+        },
+        {
+          "id": "D",
+          "text": "Both are colours"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "In normal 8-bit photos, 0 = black and 255 = white per colour channel.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-04",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "Why do fixed rules fail for handwritten digits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rules are too fast"
+        },
+        {
+          "id": "B",
+          "text": "Digits are all identical"
+        },
+        {
+          "id": "C",
+          "text": "Computers cannot read numbers"
+        },
+        {
+          "id": "D",
+          "text": "Digits vary in thickness, slant and shape, so thousands of rules still make mistakes"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Better: learn patterns from many labelled examples.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-05",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "In classic ML, who designs the features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The network"
+        },
+        {
+          "id": "B",
+          "text": "The label"
+        },
+        {
+          "id": "C",
+          "text": "The GPU"
+        },
+        {
+          "id": "D",
+          "text": "A human"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Deep learning learns useful features automatically.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-06",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "In deep learning, features are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not used"
+        },
+        {
+          "id": "B",
+          "text": "Copied from labels"
+        },
+        {
+          "id": "C",
+          "text": "Learned automatically from raw data, reducing the need to design them by hand"
+        },
+        {
+          "id": "D",
+          "text": "Always hand-designed"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Raw data → network learns features and the answer.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-07",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "Which data suits deep learning best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two-column tables"
+        },
+        {
+          "id": "B",
+          "text": "A 400-row spreadsheet"
+        },
+        {
+          "id": "C",
+          "text": "Small tables"
+        },
+        {
+          "id": "D",
+          "text": "Images, sound and text"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Classic ML is usually better for tables and small data.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-08",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "multiple",
+      "question": "Which are everyday uses of deep learning listed in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A calculator"
+        },
+        {
+          "id": "B",
+          "text": "Smartwatch fall detection"
+        },
+        {
+          "id": "C",
+          "text": "Voice assistants"
+        },
+        {
+          "id": "D",
+          "text": "Face unlock"
+        },
+        {
+          "id": "E",
+          "text": "Google Translate (neural since 2016)"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Also medical images and chatbots.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l6-09",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "On the graduate jobs table (400 rows), the tree scored 0.75 and the neural network:",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.99"
+        },
+        {
+          "id": "B",
+          "text": "0.98"
+        },
+        {
+          "id": "C",
+          "text": "0.50"
+        },
+        {
+          "id": "D",
+          "text": "0.80"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "A small gain; the tree is easier to explain.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-10",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "On handwritten digits, the decision tree scored 0.82 and the neural network:",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.80"
+        },
+        {
+          "id": "B",
+          "text": "0.50"
+        },
+        {
+          "id": "C",
+          "text": "0.98"
+        },
+        {
+          "id": "D",
+          "text": "0.75"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Images are where neural networks shine.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-11",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Why deep learning",
+      "type": "single",
+      "question": "What do the two tests show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trees always win"
+        },
+        {
+          "id": "B",
+          "text": "Neural networks need no data"
+        },
+        {
+          "id": "C",
+          "text": "The best model depends on the data, task, resources and evaluation"
+        },
+        {
+          "id": "D",
+          "text": "Deep learning always wins"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Does Deep Learning always win? No.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-12",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "Which statement about an artificial neuron is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It stores memories like a brain"
+        },
+        {
+          "id": "B",
+          "text": "It is just maths: inputs × weights + bias, then an activation"
+        },
+        {
+          "id": "C",
+          "text": "It has 86 billion connections"
+        },
+        {
+          "id": "D",
+          "text": "It works exactly like a brain neuron"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Inspired by the brain, not a copy.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-13",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "In the brain–neuron analogy, 'synapse strength' corresponds to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Output"
+        },
+        {
+          "id": "B",
+          "text": "Weights"
+        },
+        {
+          "id": "C",
+          "text": "Inputs"
+        },
+        {
+          "id": "D",
+          "text": "Bias"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "A strong synapse has more effect: the idea behind a weight.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-14",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "In the analogy, 'cell body combines' corresponds to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Activation function"
+        },
+        {
+          "id": "B",
+          "text": "Output"
+        },
+        {
+          "id": "C",
+          "text": "Weighted sum + bias"
+        },
+        {
+          "id": "D",
+          "text": "Input"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Then the activation decides the output.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-15",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "An input is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One number the neuron receives (a feature, a pixel or another neuron's output)"
+        },
+        {
+          "id": "B",
+          "text": "The loss"
+        },
+        {
+          "id": "C",
+          "text": "The bias"
+        },
+        {
+          "id": "D",
+          "text": "The answer"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "What is an input?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-16",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "A weight shows:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The starting point"
+        },
+        {
+          "id": "B",
+          "text": "The error"
+        },
+        {
+          "id": "C",
+          "text": "How important an input is; negative pushes the answer down"
+        },
+        {
+          "id": "D",
+          "text": "The learning rate"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Weights are learned from data.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-17",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "The bias is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "An input from the data"
+        },
+        {
+          "id": "B",
+          "text": "The loss"
+        },
+        {
+          "id": "C",
+          "text": "The neuron's general tendency or starting point, learned like c in y = mx + c"
+        },
+        {
+          "id": "D",
+          "text": "A fixed constant set by humans"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Without bias, all-zero inputs would force output 0.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-18",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "In the taxi-meter example, the £3 before moving and the £2 per mile are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both weights"
+        },
+        {
+          "id": "B",
+          "text": "Bias and weight"
+        },
+        {
+          "id": "C",
+          "text": "Both biases"
+        },
+        {
+          "id": "D",
+          "text": "Weight and bias"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Fare = 2 × miles + 3.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-19",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "In the party example, 'friend goes' (+3), 'raining' (−1), 'deadline' (−4), bias −1. With friend going, raining, no deadline, z =",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 (so: go)"
+        },
+        {
+          "id": "B",
+          "text": "−1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "z = 3 − 1 + 0 − 1 = 1.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-20",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "Same party weights; friend not going, no rain, no deadline. z =",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "−1 (stay home; the bias decided)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "z = 0 + 0 + 0 − 1.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-21",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "Sam (bias +2) and Umar (bias −2) get the same inputs and weights. What differs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nothing"
+        },
+        {
+          "id": "B",
+          "text": "The weights"
+        },
+        {
+          "id": "C",
+          "text": "The inputs"
+        },
+        {
+          "id": "D",
+          "text": "The decision: same weights, different bias, different outcome"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The bias shifts the whole sum.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-22",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "The neuron equation is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "z = b ÷ w"
+        },
+        {
+          "id": "B",
+          "text": "output = z²"
+        },
+        {
+          "id": "C",
+          "text": "z = w₁x₁ + w₂x₂ + … + b, then output = f(z)"
+        },
+        {
+          "id": "D",
+          "text": "z = x + y"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "f is the activation function.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-23",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "Graduate example: scores 0.7 and 0.8, weights 2 and 3, bias −3. z =",
+      "options": [
+        {
+          "id": "A",
+          "text": "5.0"
+        },
+        {
+          "id": "B",
+          "text": "0.8"
+        },
+        {
+          "id": "C",
+          "text": "−3"
+        },
+        {
+          "id": "D",
+          "text": "2.4"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "1.4 + 2.4 − 3 = 0.8; sigmoid gives about 0.69.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-24",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "Inputs 1 and 0, weights 2 and 5, bias −1. z =",
+      "options": [
+        {
+          "id": "A",
+          "text": "−1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "1×2 + 0×5 − 1 = 1.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-25",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Artificial neuron",
+      "type": "single",
+      "question": "Inputs 2 and 1, weights 3 and −1, bias 0.5. z =",
+      "options": [
+        {
+          "id": "A",
+          "text": "4.5"
+        },
+        {
+          "id": "B",
+          "text": "6.5"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "5.5"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "2×3 + 1×(−1) + 0.5.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-26",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "Why do we need activation functions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To make training slower"
+        },
+        {
+          "id": "B",
+          "text": "Without them, stacked neurons collapse into one straight-line rule; activations let networks learn curves"
+        },
+        {
+          "id": "C",
+          "text": "To reduce inputs"
+        },
+        {
+          "id": "D",
+          "text": "To remove the bias"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Activation = non-linearity.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-27",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "ReLU does what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Makes everything positive"
+        },
+        {
+          "id": "B",
+          "text": "Sets negative values to 0 and keeps positive values"
+        },
+        {
+          "id": "C",
+          "text": "Outputs probabilities summing to 1"
+        },
+        {
+          "id": "D",
+          "text": "Squashes values into 0 to 1"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "3 → 3, −2 → 0.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-28",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "ReLU(−5) =",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "−5"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Negative becomes 0.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-29",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "Why is ReLU popular in hidden layers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is very fast and keeps the learning signal strong in deep networks"
+        },
+        {
+          "id": "B",
+          "text": "It is the oldest function"
+        },
+        {
+          "id": "C",
+          "text": "It needs no weights"
+        },
+        {
+          "id": "D",
+          "text": "It outputs probabilities"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Used in most modern networks.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-30",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "Sigmoid squashes any number into:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any number"
+        },
+        {
+          "id": "B",
+          "text": "0 to 100"
+        },
+        {
+          "id": "C",
+          "text": "−1 to 0"
+        },
+        {
+          "id": "D",
+          "text": "0 to 1"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "E.g., 0.8 → 0.69.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-31",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "Which activation suits a yes/no output like 'offer: 69%'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ReLU"
+        },
+        {
+          "id": "B",
+          "text": "Linear"
+        },
+        {
+          "id": "C",
+          "text": "Softmax"
+        },
+        {
+          "id": "D",
+          "text": "Sigmoid"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "It gives a probability.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-32",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "Why do deep sigmoid networks learn slowly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The steep middle is too steep"
+        },
+        {
+          "id": "B",
+          "text": "Sigmoid outputs negatives"
+        },
+        {
+          "id": "C",
+          "text": "The flat ends give a tiny learning signal"
+        },
+        {
+          "id": "D",
+          "text": "Sigmoid has no weights"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "One reason ReLU is used inside.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-33",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "Softmax raw scores 2.0, 1.0, 0.1 become probabilities such as 0.66, 0.24, 0.10. These:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Are negative"
+        },
+        {
+          "id": "B",
+          "text": "Add up to 3"
+        },
+        {
+          "id": "C",
+          "text": "Are all 0.33"
+        },
+        {
+          "id": "D",
+          "text": "Add up to 1; the answer is walking (66%)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Used for 3+ classes.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-34",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Activation functions",
+      "type": "single",
+      "question": "Which activation is used at the output for a number such as salary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Softmax"
+        },
+        {
+          "id": "B",
+          "text": "Sigmoid"
+        },
+        {
+          "id": "C",
+          "text": "Step"
+        },
+        {
+          "id": "D",
+          "text": "Linear"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Output £38,670.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-35",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "Which are the three kinds of layer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data, test, train"
+        },
+        {
+          "id": "B",
+          "text": "Input, hidden and output"
+        },
+        {
+          "id": "C",
+          "text": "Input and output only"
+        },
+        {
+          "id": "D",
+          "text": "Start, middle, end only"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Hidden layers find patterns.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-36",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "Why are hidden layers called 'hidden'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are deleted"
+        },
+        {
+          "id": "B",
+          "text": "They are encrypted"
+        },
+        {
+          "id": "C",
+          "text": "They are neither inputs nor outputs; we do not tell them what to learn"
+        },
+        {
+          "id": "D",
+          "text": "They are secret"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Not secret, just not given by us.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-37",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "What does forward propagation mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One pass through the network from input to prediction, left to right"
+        },
+        {
+          "id": "B",
+          "text": "Updating weights"
+        },
+        {
+          "id": "C",
+          "text": "Sending error backwards"
+        },
+        {
+          "id": "D",
+          "text": "Deleting layers"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "prediction = f₃(f₂(f₁(x))).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-38",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "In a network, how many weights and biases do we count?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No biases"
+        },
+        {
+          "id": "B",
+          "text": "One weight per connection and one bias per neuron (not inputs)"
+        },
+        {
+          "id": "C",
+          "text": "Biases for inputs"
+        },
+        {
+          "id": "D",
+          "text": "One weight per neuron"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Counting parameters rule.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-39",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "A 2 → 8 → 8 → 1 network has how many parameters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "105"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "88"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Weights 88 + biases 17.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-40",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "A 64 → 32 → 10 digits network has how many parameters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,048"
+        },
+        {
+          "id": "B",
+          "text": "320"
+        },
+        {
+          "id": "C",
+          "text": "64"
+        },
+        {
+          "id": "D",
+          "text": "2,410"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "64×32 + 32×10 + 32 + 10.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-41",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "A 3 → 4 → 1 network has how many parameters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "3×4 + 4×1 + 4 + 1.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-42",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "A 4 → 5 → 2 network has how many parameters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Weights 30 + biases 7.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-43",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "What does 'deep' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slow training"
+        },
+        {
+          "id": "B",
+          "text": "Many hidden layers, each building on the one before (simple → parts → whole)"
+        },
+        {
+          "id": "C",
+          "text": "Many inputs"
+        },
+        {
+          "id": "D",
+          "text": "Very large data"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Edges → eyes/nose → face.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-44",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "What problem do very deep networks have, and how did ResNet (2015) help?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The learning signal fades through many layers; skip connections let it jump over layers"
+        },
+        {
+          "id": "B",
+          "text": "They need no data; ResNet adds labels"
+        },
+        {
+          "id": "C",
+          "text": "They overfit; ResNet removes layers"
+        },
+        {
+          "id": "D",
+          "text": "They are too small; ResNet adds data"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "ResNet-152 still learns.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-45",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "Layers and parameters",
+      "type": "single",
+      "question": "Which statement about depth is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deeper is not automatically better; it needs more data, computing and care"
+        },
+        {
+          "id": "B",
+          "text": "Depth does not matter"
+        },
+        {
+          "id": "C",
+          "text": "Deeper is always better"
+        },
+        {
+          "id": "D",
+          "text": "Shallow networks never work"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The jobs data needed only a small network.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-46",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "multiple",
+      "question": "Which are the four steps of the learning loop?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Backpropagation"
+        },
+        {
+          "id": "B",
+          "text": "Forward pass"
+        },
+        {
+          "id": "C",
+          "text": "Delete weights"
+        },
+        {
+          "id": "D",
+          "text": "Update (gradient descent)"
+        },
+        {
+          "id": "E",
+          "text": "Loss"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "Repeat many times.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l6-47",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Prediction £8k, real £10k. What is the error and the squared error?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Error 4; squared 2"
+        },
+        {
+          "id": "B",
+          "text": "Error 8; squared 64"
+        },
+        {
+          "id": "C",
+          "text": "Error 10; squared 100"
+        },
+        {
+          "id": "D",
+          "text": "Error 2; squared error 4"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Actual − prediction = 2; 2² = 4.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-48",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "MSE is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The average of predictions"
+        },
+        {
+          "id": "B",
+          "text": "The average of (actual − prediction)²"
+        },
+        {
+          "id": "C",
+          "text": "The sum of predictions"
+        },
+        {
+          "id": "D",
+          "text": "The maximum error"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Lower loss = better.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-49",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "For errors 2, −1, 0, what is MSE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.67"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "0.5"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "(4 + 1 + 0) ÷ 3.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-50",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Gradient descent is like:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memorising data"
+        },
+        {
+          "id": "B",
+          "text": "Walking down a foggy hill by feeling the slope and taking small steps"
+        },
+        {
+          "id": "C",
+          "text": "Jumping to the top"
+        },
+        {
+          "id": "D",
+          "text": "Reading a map"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Bottom = best weights; step size = learning rate.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-51",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "With w = 2.00, slope 0.50 and learning rate 0.1, the new w is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.50"
+        },
+        {
+          "id": "B",
+          "text": "2.05"
+        },
+        {
+          "id": "C",
+          "text": "1.50"
+        },
+        {
+          "id": "D",
+          "text": "1.95"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "w_new = w_old − η × slope.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-52",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "What does the learning rate control?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The amount of data"
+        },
+        {
+          "id": "B",
+          "text": "The number of layers"
+        },
+        {
+          "id": "C",
+          "text": "The number of epochs"
+        },
+        {
+          "id": "D",
+          "text": "The size of each step when the weights are updated"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "It is a hyperparameter.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-53",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "What happens with learning rate 1.0 in the lecture test?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It always overfits"
+        },
+        {
+          "id": "B",
+          "text": "It never moves"
+        },
+        {
+          "id": "C",
+          "text": "It jumps around and ends worse"
+        },
+        {
+          "id": "D",
+          "text": "It learns fastest and best"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Validation accuracy 0.67; 0.01 gave 0.83.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-54",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "What happens with learning rate 0.0001 in the test?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is still learning after 200 epochs (too slow)"
+        },
+        {
+          "id": "B",
+          "text": "It stops immediately"
+        },
+        {
+          "id": "C",
+          "text": "It overshoots"
+        },
+        {
+          "id": "D",
+          "text": "It is perfect"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Validation accuracy 0.60.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-55",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Backpropagation does what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Updates weights"
+        },
+        {
+          "id": "B",
+          "text": "Calculates each weight's slope (share of blame), sending the error backwards"
+        },
+        {
+          "id": "C",
+          "text": "Chooses the learning rate"
+        },
+        {
+          "id": "D",
+          "text": "Splits the data"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Backprop finds the direction.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-56",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Gradient descent does what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uses the slopes to update the weights"
+        },
+        {
+          "id": "B",
+          "text": "Labels data"
+        },
+        {
+          "id": "C",
+          "text": "Calculates the slopes"
+        },
+        {
+          "id": "D",
+          "text": "Computes the loss"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Backprop finds the direction; GD takes the step.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-57",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "An epoch is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One full pass through all the training data"
+        },
+        {
+          "id": "B",
+          "text": "One weight update"
+        },
+        {
+          "id": "C",
+          "text": "One layer"
+        },
+        {
+          "id": "D",
+          "text": "One example"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The number of epochs is a hyperparameter.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-58",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "240 examples with batches of 40 give how many iterations per epoch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "240"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "240 ÷ 40.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-59",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "240 examples, batches of 40, 300 epochs: how many updates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "300"
+        },
+        {
+          "id": "B",
+          "text": "240"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "1,800"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "6 × 300.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-60",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Training loss falls but validation loss rises. What is happening?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A good fit"
+        },
+        {
+          "id": "B",
+          "text": "Data drift"
+        },
+        {
+          "id": "C",
+          "text": "Underfitting"
+        },
+        {
+          "id": "D",
+          "text": "Overfitting; stop early, use more data or a smaller network"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Validation loss was best at epoch 27 in the digits example.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-61",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "A CNN filter is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A data table"
+        },
+        {
+          "id": "B",
+          "text": "A small grid of learned weights that slides over an image"
+        },
+        {
+          "id": "C",
+          "text": "A loss function"
+        },
+        {
+          "id": "D",
+          "text": "A fixed edge detector chosen by hand"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "It finds the same pattern everywhere.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-62",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "In the convolution worked example, a vertical-edge filter on the left window gives:",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "−9"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "27 (an edge found)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Three rows of 9 added.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-63",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "What does pooling do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Removes the filter"
+        },
+        {
+          "id": "B",
+          "text": "Adds more pixels"
+        },
+        {
+          "id": "C",
+          "text": "Adds labels"
+        },
+        {
+          "id": "D",
+          "text": "Shrinks the feature map, keeping the strongest signals"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "E.g., 4 × 4 → 2 × 2 using the maximum.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-64",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "Why does word order matter for language?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only spelling matters"
+        },
+        {
+          "id": "B",
+          "text": "Order never matters"
+        },
+        {
+          "id": "C",
+          "text": "'Dog bites man' differs from 'man bites dog'; sequence models use the order"
+        },
+        {
+          "id": "D",
+          "text": "Order matters only for images"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "A table row has no order.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-65",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "What is an RNN?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A rule system"
+        },
+        {
+          "id": "B",
+          "text": "A network without weights"
+        },
+        {
+          "id": "C",
+          "text": "A network for images only"
+        },
+        {
+          "id": "D",
+          "text": "A network with memory that repeats the same step for each word or time point"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Problem: memory fades over long sequences.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-66",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "What does an LSTM add?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gates that decide what to keep, forget and pass on"
+        },
+        {
+          "id": "B",
+          "text": "A bigger learning rate"
+        },
+        {
+          "id": "C",
+          "text": "Fewer weights"
+        },
+        {
+          "id": "D",
+          "text": "More pixels"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Longer memory than a plain RNN.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-67",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "What are transformers and attention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Learned weights saying which words matter for each word, looking at all words at once"
+        },
+        {
+          "id": "B",
+          "text": "Rules for edges"
+        },
+        {
+          "id": "C",
+          "text": "Filters for images"
+        },
+        {
+          "id": "D",
+          "text": "A type of clustering"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "They power LLMs like ChatGPT.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-68",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "Which network suits images and video?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CNN"
+        },
+        {
+          "id": "B",
+          "text": "K-means"
+        },
+        {
+          "id": "C",
+          "text": "RNN only"
+        },
+        {
+          "id": "D",
+          "text": "Linear regression"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Which network for which data?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-69",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "Which data often needs only classic ML?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Speech"
+        },
+        {
+          "id": "B",
+          "text": "Faces"
+        },
+        {
+          "id": "C",
+          "text": "X-rays"
+        },
+        {
+          "id": "D",
+          "text": "Tables such as graduate jobs or patient records"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Try a baseline first.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-70",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "Why did deep learning take off around 2012?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Big data, GPUs and better methods (e.g., ReLU)"
+        },
+        {
+          "id": "B",
+          "text": "Memory shrank"
+        },
+        {
+          "id": "C",
+          "text": "Nobody used it"
+        },
+        {
+          "id": "D",
+          "text": "Rules improved"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "AlexNet won with ~15% top-5 error vs 26% for the next best entry.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-71",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "ImageNet has about:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,000 photos"
+        },
+        {
+          "id": "B",
+          "text": "120 million photos"
+        },
+        {
+          "id": "C",
+          "text": "12,000 photos"
+        },
+        {
+          "id": "D",
+          "text": "1.2 million labelled training photos in 1,000 categories"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Russakovsky et al. (2015).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-72",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "The 2024 Nobel Prize in Physics went to Hopfield and Hinton for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Work on neural networks"
+        },
+        {
+          "id": "B",
+          "text": "Rocket science"
+        },
+        {
+          "id": "C",
+          "text": "Rule-based AI"
+        },
+        {
+          "id": "D",
+          "text": "Quantum computing"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Mentioned in Lecture 1.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-73",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "multiple",
+      "question": "Which are limits of deep learning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Needs lots of data, computing and energy"
+        },
+        {
+          "id": "B",
+          "text": "Learns biases in the data"
+        },
+        {
+          "id": "C",
+          "text": "Can be fooled by small changes"
+        },
+        {
+          "id": "D",
+          "text": "Black box: hard to explain"
+        },
+        {
+          "id": "E",
+          "text": "Never needs data"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Also may not generalise to new settings; often overkill for small tables.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l6-74",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "A hospital has 2,000 patient records and wants heart-disease risk. What does the lecture advise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use K-means"
+        },
+        {
+          "id": "B",
+          "text": "Avoid ML"
+        },
+        {
+          "id": "C",
+          "text": "Use a deep network immediately"
+        },
+        {
+          "id": "D",
+          "text": "Start with a simple baseline such as logistic regression or a decision tree; try a neural network only if clearly better"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Doctors need to explain each risk score.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l6-75",
+      "set": "Lecture 6 (Neural Networks and Deep Learning)",
+      "lecture": "L6",
+      "pdf": "L6_AI26.pdf",
+      "topic": "CNNs, sequences and when to use DL",
+      "type": "single",
+      "question": "A chest X-ray CNN works at Hospital A but drops at Hospital B. This is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data leakage only"
+        },
+        {
+          "id": "B",
+          "text": "Overfitting to labels only"
+        },
+        {
+          "id": "C",
+          "text": "Domain shift; test at each new site, retrain with local data, keep monitoring"
+        },
+        {
+          "id": "D",
+          "text": "A rule failure"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Same lesson as Thailand clinics.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    }
+  ]
+}

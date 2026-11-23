@@ -1,0 +1,2427 @@
+{
+  "course": "CN7041 The Fundamentals of Artificial Intelligence",
+  "lecture": "L4",
+  "pdf": "4_AI_v1__1_.pdf",
+  "title": "From Raw Data to a Reliable Model",
+  "total": 75,
+  "questions": [
+    {
+      "id": "l4-01",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "ML pipeline",
+      "type": "true_false",
+      "question": "In real ML projects, much of the time goes into the data steps: collecting, cleaning and preparing data.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. The data steps usually take most of the time. A great algorithm with bad data still gives a bad model.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-02",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "ML pipeline",
+      "type": "multiple",
+      "question": "Which is the first step of the ML pipeline?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collect data"
+        },
+        {
+          "id": "B",
+          "text": "Define the problem"
+        },
+        {
+          "id": "C",
+          "text": "Choose and train a model"
+        },
+        {
+          "id": "D",
+          "text": "Deploy and monitor"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Define the problem first: who uses it, what goes in, what comes out, what happens if it is wrong.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-03",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "ML pipeline",
+      "type": "true_false",
+      "question": "Once a model is deployed, it is finished. The pipeline is a straight line.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. The pipeline is a loop: monitor, collect feedback, retrain. A model is never finished.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-04",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Cooking analogy",
+      "type": "multiple",
+      "question": "In the cooking analogy, 'keep a portion aside so a new guest can taste it' matches which ML step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Define the problem"
+        },
+        {
+          "id": "B",
+          "text": "Split, then test on unseen data"
+        },
+        {
+          "id": "C",
+          "text": "Deploy and monitor"
+        },
+        {
+          "id": "D",
+          "text": "Clean the data"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "The test set is kept aside and never seen in training, so it can judge fairly.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-05",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Data leakage",
+      "type": "multiple",
+      "question": "'The taster watched you cook and knew the answer.' In ML, this is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Overfitting"
+        },
+        {
+          "id": "B",
+          "text": "Data bias"
+        },
+        {
+          "id": "C",
+          "text": "Data leakage"
+        },
+        {
+          "id": "D",
+          "text": "Underfitting"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Data leakage: test information gets into training. The score looks excellent but fails in real use.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-06",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Data quality",
+      "type": "multiple",
+      "question": "Which of these are data quality problems?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An age is missing"
+        },
+        {
+          "id": "B",
+          "text": "An age of 250"
+        },
+        {
+          "id": "C",
+          "text": "'Yes', 'Y' and 'no' in the same column"
+        },
+        {
+          "id": "D",
+          "text": "The same row appears twice"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four: missing, impossible, inconsistent and duplicate. Fix them and write down what you changed.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-07",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Data quality",
+      "type": "true_false",
+      "question": "Filling a missing value with the median is one way to handle missing data.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. Options: remove the row (if few), fill in (e.g., median), correct it or ask an expert.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-08",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Categorical data",
+      "type": "multiple",
+      "question": "Why should we not code cities as London = 1, Delhi = 2, Kathmandu = 3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The model may think Kathmandu is 'bigger' than London"
+        },
+        {
+          "id": "B",
+          "text": "It uses too much memory"
+        },
+        {
+          "id": "C",
+          "text": "Cities can never be features"
+        },
+        {
+          "id": "D",
+          "text": "Python cannot read numbers"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Numbers have an order, cities do not. Use one-hot encoding.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-09",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "One-hot encoding",
+      "type": "multiple",
+      "question": "One-hot encoding means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deleting all categories"
+        },
+        {
+          "id": "B",
+          "text": "Scaling numbers to 0 to 1"
+        },
+        {
+          "id": "C",
+          "text": "Giving each category a random number"
+        },
+        {
+          "id": "D",
+          "text": "One column per category, with 1 or 0"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Each category gets its own column, e.g. London = 1 0 0. No false order.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-10",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Scaling",
+      "type": "true_false",
+      "question": "Scaling is only needed for text data.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. Scaling is for numbers on very different ranges (e.g., salary 30,000 and age 30) so one does not dominate.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-11",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Numerical vs categorical",
+      "type": "multiple",
+      "question": "Which of these is numerical data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blood group"
+        },
+        {
+          "id": "B",
+          "text": "City"
+        },
+        {
+          "id": "C",
+          "text": "Heart rate"
+        },
+        {
+          "id": "D",
+          "text": "Smoker: yes or no"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Heart rate is a number. The others are categories.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-12",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Feature engineering",
+      "type": "multiple",
+      "question": "Which of these are examples of feature engineering?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Date of birth -> age"
+        },
+        {
+          "id": "B",
+          "text": "Height and weight -> BMI"
+        },
+        {
+          "id": "C",
+          "text": "Time stamp -> hour of day"
+        },
+        {
+          "id": "D",
+          "text": "Raw sensor signal -> mean and variance"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four make better features from raw data.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-13",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Feature selection",
+      "type": "true_false",
+      "question": "A patient's ID number is a useful feature for predicting disease.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. An ID does not cause disease. Exclude IDs from model inputs (keep them separately to identify patients and prevent leakage).",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-14",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Who makes features",
+      "type": "multiple",
+      "question": "For mammogram images, who mostly makes the features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient"
+        },
+        {
+          "id": "B",
+          "text": "We type them in by hand"
+        },
+        {
+          "id": "C",
+          "text": "Deep learning learns them from the pixels"
+        },
+        {
+          "id": "D",
+          "text": "Images have no features"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "For images, deep learning finds its own features (lumps, edges, white spots).",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-15",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Train/validate/test",
+      "type": "true_false",
+      "question": "The test set should be used only at the end, after the model is chosen.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. Study (train), practise test (validation), final exam (test). Never study the exam paper.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-16",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Cross-validation",
+      "type": "multiple",
+      "question": "5-fold cross-validation gives 94%, 91%, 96%, 93% and 95%. What is the average?",
+      "options": [
+        {
+          "id": "A",
+          "text": "94%"
+        },
+        {
+          "id": "B",
+          "text": "96%"
+        },
+        {
+          "id": "C",
+          "text": "91%"
+        },
+        {
+          "id": "D",
+          "text": "93.8%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "(94+91+96+93+95) / 5 = 469 / 5 = 93.8%.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-17",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Overfitting",
+      "type": "multiple",
+      "question": "A model scores 100% on training data and 80% on test data. This is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data drift"
+        },
+        {
+          "id": "B",
+          "text": "Underfitting"
+        },
+        {
+          "id": "C",
+          "text": "A good fit"
+        },
+        {
+          "id": "D",
+          "text": "Overfitting"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Very high on train, much lower on test = memorised the training data.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-18",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Underfitting",
+      "type": "true_false",
+      "question": "Underfitting means low scores on both training and test data.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True, e.g., 65% train and 63% test. The model is too simple.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-19",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Accuracy",
+      "type": "multiple",
+      "question": "1,000 people are tested. 10 are sick. A 'lazy' model says 'healthy' to everyone. What is its accuracy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "99%"
+        },
+        {
+          "id": "B",
+          "text": "10%"
+        },
+        {
+          "id": "C",
+          "text": "1%"
+        },
+        {
+          "id": "D",
+          "text": "90%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "990 / 1,000 = 99%, but it found 0 of the 10 sick people. Accuracy hides the problem on unbalanced classes.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-20",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Validation set",
+      "type": "multiple",
+      "question": "Data is split into about 70% training, 15% validation and 15% test. What is the validation set for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The final exam on unseen data"
+        },
+        {
+          "id": "B",
+          "text": "A practise test, to tune the model"
+        },
+        {
+          "id": "C",
+          "text": "Training the model"
+        },
+        {
+          "id": "D",
+          "text": "Removing bad rows"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Validation is the practice test used to tune the model.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-21",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Features vs label",
+      "type": "multiple",
+      "question": "In the breast cancer dataset, what is the label?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cell radius"
+        },
+        {
+          "id": "B",
+          "text": "Texture"
+        },
+        {
+          "id": "C",
+          "text": "Malignant or benign"
+        },
+        {
+          "id": "D",
+          "text": "569"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "The label is the answer to predict. Radius and texture are features; 569 is the number of cases.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-22",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Generalisation",
+      "type": "true_false",
+      "question": "Generalisation means a model works well on new, unseen data, not just on the training data.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. It is the real goal.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-23",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Data leakage",
+      "type": "multiple",
+      "question": "Which of these are examples of data leakage?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The same patient in both training and test data"
+        },
+        {
+          "id": "B",
+          "text": "Scaling with the whole dataset before splitting"
+        },
+        {
+          "id": "C",
+          "text": "Using 'chemotherapy given' to predict cancer"
+        },
+        {
+          "id": "D",
+          "text": "Filling missing values using the whole dataset before splitting"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four. Split first, split by person, keep the test set locked away.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-24",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Data drift",
+      "type": "true_false",
+      "question": "Data drift means the real world changes after deployment, e.g., new users, new devices, new behaviour.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. This is why we monitor after deployment.",
+      "origin": "your quiz file",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-25",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Deployment",
+      "type": "multiple",
+      "question": "Google's eye-screening model did very well in the lab, but had problems in Thai clinics. Why?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The model was badly trained"
+        },
+        {
+          "id": "B",
+          "text": "Real photos and settings were different from the lab"
+        },
+        {
+          "id": "C",
+          "text": "The doctors refused to use it"
+        },
+        {
+          "id": "D",
+          "text": "There were no patients"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Poor lighting and busy clinics meant over 1 in 5 photos were rejected. The real world was different. Test with real users in real places.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-26",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Types of learning",
+      "type": "single",
+      "question": "An app learns from 10,000 old emails, each marked 'spam' or 'not spam'. Then it sorts new emails. Which type of learning is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised learning"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised learning"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "D",
+          "text": "Semi-supervised learning"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Supervised. The old emails have labels.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-27",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Types of learning",
+      "type": "single",
+      "question": "A shop has data on 5,000 customers, but no labels. It wants to find groups of similar shoppers. Which type of learning is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised learning"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised learning"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "D",
+          "text": "Semi-supervised learning"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Unsupervised. No labels, so the model finds the groups itself.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-28",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Types of learning",
+      "type": "single",
+      "question": "A robot learns to walk. It tries, falls, tries again, and gets a reward when it stays up. Which type of learning is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised learning"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised learning"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "D",
+          "text": "Semi-supervised learning"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Reinforcement learning: trial and reward.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-29",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Types of learning",
+      "type": "single",
+      "question": "A hospital has 100,000 X-rays, but doctors labelled only 1,000 of them. The model learns from all of them. Which type of learning is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised learning"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised learning"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "D",
+          "text": "Semi-supervised learning"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Semi-supervised: a few labels plus lots of unlabelled data.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-30",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Types of learning",
+      "type": "single",
+      "question": "A model hides one word in a sentence ('I drink a cup of ___') and learns to guess it. No human gives any labels. Which type of learning is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised learning"
+        },
+        {
+          "id": "B",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "C",
+          "text": "Self-supervised learning"
+        },
+        {
+          "id": "D",
+          "text": "Semi-supervised learning"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Self-supervised: the data makes its own labels; the hidden word is the answer.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-31",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "ML pipeline",
+      "type": "single",
+      "question": "Your group wants to build an AI model. What is the very first step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collect data"
+        },
+        {
+          "id": "B",
+          "text": "Train a model"
+        },
+        {
+          "id": "C",
+          "text": "Define the problem"
+        },
+        {
+          "id": "D",
+          "text": "Deploy the model"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Define the problem: who will use it, what goes in, what comes out.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-32",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Data quality",
+      "type": "single",
+      "question": "In a patient table, one person's age is 250. What kind of data problem is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Missing value"
+        },
+        {
+          "id": "B",
+          "text": "Impossible (wrong) value, probably a typo"
+        },
+        {
+          "id": "C",
+          "text": "Duplicate row"
+        },
+        {
+          "id": "D",
+          "text": "Inconsistent label"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Impossible value. Correct it, ask an expert, or remove the row.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-33",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Features vs label",
+      "type": "single",
+      "question": "You want to predict a house price from its size, number of bedrooms and area. What are the features and the label?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Features: price; label: size, bedrooms, area"
+        },
+        {
+          "id": "B",
+          "text": "Features: size, bedrooms, area; label: price"
+        },
+        {
+          "id": "C",
+          "text": "Features: size; label: bedrooms"
+        },
+        {
+          "id": "D",
+          "text": "Features: none; label: price"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Features are the inputs; the label (price) is the answer.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-34",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Test set",
+      "type": "single",
+      "question": "Why do we not use the test set in training?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It makes training slower"
+        },
+        {
+          "id": "B",
+          "text": "To check the model on unseen data, like a final exam"
+        },
+        {
+          "id": "C",
+          "text": "The test set is always wrong"
+        },
+        {
+          "id": "D",
+          "text": "Python does not allow it"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "If the model has seen the exam paper, the score is not fair.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-35",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Overfitting",
+      "type": "single",
+      "question": "A model scores 100% on its training data, but only 70% on new data. What is this problem called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Underfitting"
+        },
+        {
+          "id": "B",
+          "text": "Data drift"
+        },
+        {
+          "id": "C",
+          "text": "Overfitting"
+        },
+        {
+          "id": "D",
+          "text": "Regression"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Overfitting: it memorised the training data.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-36",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Evaluation",
+      "type": "multiple",
+      "question": "A malignant class has 43 test patients and recall 0.91. Roughly how many cancers were found?",
+      "options": [
+        {
+          "id": "A",
+          "text": "About 39 of 43"
+        },
+        {
+          "id": "B",
+          "text": "About 43 of 43"
+        },
+        {
+          "id": "C",
+          "text": "About 4 of 43"
+        },
+        {
+          "id": "D",
+          "text": "About 91 of 43"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Recall 0.91 means 39 of 43 found, so 4 were missed.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-37",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Evaluation",
+      "type": "multiple",
+      "question": "Which are reasons evaluation can mislead?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unbalanced classes"
+        },
+        {
+          "id": "B",
+          "text": "Leakage between training and test data"
+        },
+        {
+          "id": "C",
+          "text": "A test set that is too small"
+        },
+        {
+          "id": "D",
+          "text": "Test data not like the real world"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four are on the lecture checklist. Ask: tested on what, and on whom?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-38",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "topic": "Overfitting",
+      "type": "multiple",
+      "question": "Which are fixes for overfitting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "More data"
+        },
+        {
+          "id": "B",
+          "text": "A simpler model"
+        },
+        {
+          "id": "C",
+          "text": "Fewer features"
+        },
+        {
+          "id": "D",
+          "text": "Cross-validation"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four are listed for overfitting. Underfitting fixes: better features, a more flexible model, train longer.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "4_AI_v1__1_.pdf"
+    },
+    {
+      "id": "l4-39",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "single",
+      "question": "In the cooking analogy, rotten or missing ingredients correspond to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wrong or missing values (Garbage In, Garbage Out)"
+        },
+        {
+          "id": "B",
+          "text": "Underfitting"
+        },
+        {
+          "id": "C",
+          "text": "Overfitting"
+        },
+        {
+          "id": "D",
+          "text": "Data drift"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "A great cook with rotten tomatoes still makes a bad meal.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-40",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "single",
+      "question": "'Only bought spices one guest likes' corresponds to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Underfitting"
+        },
+        {
+          "id": "B",
+          "text": "Data drift"
+        },
+        {
+          "id": "C",
+          "text": "Data bias (data from only one group of people)"
+        },
+        {
+          "id": "D",
+          "text": "Data leakage"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the cooking table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-41",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "single",
+      "question": "'Too little salt and spice, tasteless' corresponds to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data bias"
+        },
+        {
+          "id": "B",
+          "text": "Underfitting (model too simple, learns too little)"
+        },
+        {
+          "id": "C",
+          "text": "Overfitting"
+        },
+        {
+          "id": "D",
+          "text": "Data leakage"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "From the cooking table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-42",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "single",
+      "question": "'Cooked only for your own taste' corresponds to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Overfitting (fits training data, fails on new data)"
+        },
+        {
+          "id": "B",
+          "text": "Misleading evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Underfitting"
+        },
+        {
+          "id": "D",
+          "text": "Data drift"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the cooking table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-43",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "single",
+      "question": "'Judge the meal only by plate is empty' corresponds to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data drift"
+        },
+        {
+          "id": "B",
+          "text": "Data bias"
+        },
+        {
+          "id": "C",
+          "text": "Underfitting"
+        },
+        {
+          "id": "D",
+          "text": "Misleading evaluation (one number such as accuracy hides problems)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the cooking table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-44",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "single",
+      "question": "'Guests change, but the menu never does' corresponds to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Overfitting"
+        },
+        {
+          "id": "B",
+          "text": "Data leakage"
+        },
+        {
+          "id": "C",
+          "text": "Underfitting"
+        },
+        {
+          "id": "D",
+          "text": "Data drift: the world changes after deployment, so monitor"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the cooking table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-45",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "multiple",
+      "question": "Which pipeline steps are the green 'data' steps?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Understand and clean"
+        },
+        {
+          "id": "B",
+          "text": "Prepare features"
+        },
+        {
+          "id": "C",
+          "text": "Collect data"
+        },
+        {
+          "id": "D",
+          "text": "Deploy and monitor"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "In real projects, much of the time goes into these.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l4-46",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Cooking analogy",
+      "type": "single",
+      "question": "Monitoring after deployment often sends us back to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skip evaluation"
+        },
+        {
+          "id": "B",
+          "text": "Stop the project"
+        },
+        {
+          "id": "C",
+          "text": "Delete the model"
+        },
+        {
+          "id": "D",
+          "text": "Collect better data (the pipeline is a loop)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "It is a loop, not a line.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-47",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Eye-disease screening case",
+      "type": "single",
+      "question": "How many retinal photos were collected in Gulshan et al. (2016)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,281,750"
+        },
+        {
+          "id": "B",
+          "text": "12,817"
+        },
+        {
+          "id": "C",
+          "text": "1,281"
+        },
+        {
+          "id": "D",
+          "text": "128,175"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Collected from the US and India.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-48",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Eye-disease screening case",
+      "type": "single",
+      "question": "How were the photos labelled?",
+      "options": [
+        {
+          "id": "A",
+          "text": "54 eye doctors graded them, each photo 3 to 7 times"
+        },
+        {
+          "id": "B",
+          "text": "Patients graded them"
+        },
+        {
+          "id": "C",
+          "text": "The model labelled them"
+        },
+        {
+          "id": "D",
+          "text": "One doctor graded all"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Labels were agreed by majority vote.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-49",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Eye-disease screening case",
+      "type": "single",
+      "question": "What did the study use to test the model?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only 10 photos"
+        },
+        {
+          "id": "B",
+          "text": "2 separate sets the model never saw (9,963 and 1,748 photos)"
+        },
+        {
+          "id": "C",
+          "text": "The training photos"
+        },
+        {
+          "id": "D",
+          "text": "Doctors' notes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Split step.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-50",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Eye-disease screening case",
+      "type": "single",
+      "question": "What recall did the model reach in the lab?",
+      "options": [
+        {
+          "id": "A",
+          "text": "About 100%"
+        },
+        {
+          "id": "B",
+          "text": "About 96% to 97% of real cases"
+        },
+        {
+          "id": "C",
+          "text": "About 70%"
+        },
+        {
+          "id": "D",
+          "text": "About 50%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Close to eye doctors.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-51",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Eye-disease screening case",
+      "type": "single",
+      "question": "In the 11 Thai clinics, what share of photos was rejected as not clear enough?",
+      "options": [
+        {
+          "id": "A",
+          "text": "About 1 in 50"
+        },
+        {
+          "id": "B",
+          "text": "More than 1 in 5"
+        },
+        {
+          "id": "C",
+          "text": "About 1 in 100"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Poor lighting and busy nurses.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-52",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Breast cancer dataset",
+      "type": "single",
+      "question": "How many cases are in the Wisconsin Diagnostic Breast Cancer dataset used in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "569"
+        },
+        {
+          "id": "C",
+          "text": "357"
+        },
+        {
+          "id": "D",
+          "text": "212"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "212 malignant and 357 benign.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-53",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Breast cancer dataset",
+      "type": "single",
+      "question": "How many features does the dataset have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "569"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "30 numbers measured from the cell image"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "E.g., radius, texture, smoothness.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-54",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Breast cancer dataset",
+      "type": "single",
+      "question": "Which class is larger in the dataset?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Malignant is larger"
+        },
+        {
+          "id": "B",
+          "text": "They are equal"
+        },
+        {
+          "id": "C",
+          "text": "Benign (357) is larger than malignant (212)"
+        },
+        {
+          "id": "D",
+          "text": "There is only one class"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Is the label balanced? Check.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-55",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Breast cancer dataset",
+      "type": "single",
+      "question": "The breast cancer task is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised binary classification"
+        },
+        {
+          "id": "B",
+          "text": "Regression"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "D",
+          "text": "Clustering"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Predict malignant or benign from 30 features.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-56",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Breast cancer dataset",
+      "type": "single",
+      "question": "In Step 1 (define the problem), who is the intended user?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The patient alone"
+        },
+        {
+          "id": "B",
+          "text": "The hospital manager"
+        },
+        {
+          "id": "C",
+          "text": "The insurance company"
+        },
+        {
+          "id": "D",
+          "text": "A doctor, as a second opinion, not the patient alone"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Define who will use it.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-57",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Breast cancer dataset",
+      "type": "single",
+      "question": "In this problem, what happens if the model misses a cancer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Very serious; a false alarm only means stress and more tests"
+        },
+        {
+          "id": "B",
+          "text": "Only extra cost"
+        },
+        {
+          "id": "C",
+          "text": "The patient is cured"
+        },
+        {
+          "id": "D",
+          "text": "Nothing"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Missed cancer = very serious.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-58",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Understanding and preparing data",
+      "type": "multiple",
+      "question": "Which checks belong to 'Look before you learn'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "What does each column mean (units)?"
+        },
+        {
+          "id": "B",
+          "text": "Is the label balanced?"
+        },
+        {
+          "id": "C",
+          "text": "How many rows and columns?"
+        },
+        {
+          "id": "D",
+          "text": "Which GPU to buy?"
+        },
+        {
+          "id": "E",
+          "text": "Any missing or strange values?"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Before any model, look at the data.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l4-59",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Understanding and preparing data",
+      "type": "single",
+      "question": "What should you always do when you clean data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delete the original"
+        },
+        {
+          "id": "B",
+          "text": "Hide the changes"
+        },
+        {
+          "id": "C",
+          "text": "Avoid changing data"
+        },
+        {
+          "id": "D",
+          "text": "Write down what you changed"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the data quality slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-60",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Understanding and preparing data",
+      "type": "single",
+      "question": "Why can too many weak features hurt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They can confuse a model with little data"
+        },
+        {
+          "id": "B",
+          "text": "They always improve accuracy"
+        },
+        {
+          "id": "C",
+          "text": "They make labels wrong"
+        },
+        {
+          "id": "D",
+          "text": "They reduce the data"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Feature selection keeps useful features.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-61",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Understanding and preparing data",
+      "type": "single",
+      "question": "For smartwatch signals, who usually makes the features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are already there"
+        },
+        {
+          "id": "B",
+          "text": "The patient"
+        },
+        {
+          "id": "C",
+          "text": "We engineer them (mean, variance, steps per minute), or deep learning learns them"
+        },
+        {
+          "id": "D",
+          "text": "Nobody"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From 'Who makes the features?'",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-62",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Understanding and preparing data",
+      "type": "single",
+      "question": "What is the difference between traditional ML and deep learning regarding features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traditional ML learns features itself"
+        },
+        {
+          "id": "B",
+          "text": "Both use only hand-made features"
+        },
+        {
+          "id": "C",
+          "text": "Deep learning needs fewer data"
+        },
+        {
+          "id": "D",
+          "text": "Traditional ML: humans design features; deep learning learns features from raw data but needs more data and computing"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-63",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Understanding and preparing data",
+      "type": "single",
+      "question": "For breast cancer, a patient record could provide which features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nothing"
+        },
+        {
+          "id": "B",
+          "text": "Cell radius only"
+        },
+        {
+          "id": "C",
+          "text": "Age, family history, breast density, past biopsy"
+        },
+        {
+          "id": "D",
+          "text": "Pixels"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Tabular; we choose the features.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-64",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Understanding and preparing data",
+      "type": "single",
+      "question": "Predicting a city's electricity use tomorrow (kWh) is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "B",
+          "text": "Clustering"
+        },
+        {
+          "id": "C",
+          "text": "Regression"
+        },
+        {
+          "id": "D",
+          "text": "Classification"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "The answer is a number.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-65",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "What share of the data is the training set in the suggested split?",
+      "options": [
+        {
+          "id": "A",
+          "text": "About 100%"
+        },
+        {
+          "id": "B",
+          "text": "About 70%"
+        },
+        {
+          "id": "C",
+          "text": "About 50%"
+        },
+        {
+          "id": "D",
+          "text": "About 15%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Validation about 15%, test about 15%.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-66",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "When is cross-validation most useful?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When the dataset is small"
+        },
+        {
+          "id": "B",
+          "text": "When there is no data"
+        },
+        {
+          "id": "C",
+          "text": "When labels are missing"
+        },
+        {
+          "id": "D",
+          "text": "When the dataset is huge"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Keep a final test set aside if you can.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-67",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "In 5-fold cross-validation, how often is each example tested?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Twice"
+        },
+        {
+          "id": "B",
+          "text": "Five times"
+        },
+        {
+          "id": "C",
+          "text": "Never"
+        },
+        {
+          "id": "D",
+          "text": "Once"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Every example is tested once.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-68",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "What does the lecture advise about model choice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Never try simple models"
+        },
+        {
+          "id": "B",
+          "text": "Always use the most complex model"
+        },
+        {
+          "id": "C",
+          "text": "Choose randomly"
+        },
+        {
+          "id": "D",
+          "text": "Start simple; a simple model you understand is often better than a complex one you cannot explain"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Model selection and training slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-69",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "In the overfitting table, our breast cancer tree scored:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Training 80%, test 99%"
+        },
+        {
+          "id": "B",
+          "text": "Training 100%, test 50%"
+        },
+        {
+          "id": "C",
+          "text": "Training 65%, test 63%"
+        },
+        {
+          "id": "D",
+          "text": "Training 97.8%, test 94.7%: a small gap, good"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "A small gap suggests a good fit.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-70",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "How can data leakage be avoided?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Split first, split by person, keep the test set locked away until the end"
+        },
+        {
+          "id": "B",
+          "text": "Put the same patient in both sets"
+        },
+        {
+          "id": "C",
+          "text": "Scale first, then split"
+        },
+        {
+          "id": "D",
+          "text": "Use the test set to tune"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the data leakage slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-71",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "Why is a very small test set a problem?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It improves reliability"
+        },
+        {
+          "id": "B",
+          "text": "It makes training fail"
+        },
+        {
+          "id": "C",
+          "text": "10 lucky examples prove little"
+        },
+        {
+          "id": "D",
+          "text": "It removes features"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Evaluation checklist.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-72",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Validation, models, evaluation",
+      "type": "single",
+      "question": "What habit does the lecture recommend when judging model results?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trust one number"
+        },
+        {
+          "id": "B",
+          "text": "Ask 'tested on what, and on whom?'"
+        },
+        {
+          "id": "C",
+          "text": "Skip the test"
+        },
+        {
+          "id": "D",
+          "text": "Check only accuracy"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Strong habit on the checklist.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-73",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Colab output",
+      "type": "single",
+      "question": "In the Colab output, accuracy 0.947 on 114 test patients means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "94.7% of the 114 test patients were classified correctly"
+        },
+        {
+          "id": "B",
+          "text": "Only 47% correct"
+        },
+        {
+          "id": "C",
+          "text": "94.7 patients were wrong"
+        },
+        {
+          "id": "D",
+          "text": "114 patients were malignant"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Reading the output slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-74",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Colab output",
+      "type": "single",
+      "question": "Malignant recall 0.91 with support 43 means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "43 of 39 found"
+        },
+        {
+          "id": "B",
+          "text": "91 cancers found"
+        },
+        {
+          "id": "C",
+          "text": "All cancers found"
+        },
+        {
+          "id": "D",
+          "text": "39 of 43 cancers were found; 4 were missed"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "0.91 × 43 ≈ 39.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l4-75",
+      "set": "Lecture 4 (From Raw Data to a Reliable Model)",
+      "lecture": "L4",
+      "pdf": "4_AI_v1__1_.pdf",
+      "topic": "Colab output",
+      "type": "single",
+      "question": "In the classification report, 'support' is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The number of features"
+        },
+        {
+          "id": "B",
+          "text": "The accuracy"
+        },
+        {
+          "id": "C",
+          "text": "The training time"
+        },
+        {
+          "id": "D",
+          "text": "The number of test patients in each class"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    }
+  ]
+}

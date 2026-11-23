@@ -1,0 +1,2421 @@
+{
+  "course": "CN7041 The Fundamentals of Artificial Intelligence",
+  "lecture": "L5",
+  "pdf": "5_AI26.pdf",
+  "title": "Core ML Models: Regression, Classification, Clustering",
+  "total": 75,
+  "questions": [
+    {
+      "id": "l5-01",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Regression",
+      "type": "multiple",
+      "question": "Predicting a graduate's starting salary in pounds is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression"
+        },
+        {
+          "id": "B",
+          "text": "Classification"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "None of these"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The answer is a number, so it is regression.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-02",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Classification",
+      "type": "multiple",
+      "question": "'Walking, sitting or running?' from smartwatch data is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression"
+        },
+        {
+          "id": "B",
+          "text": "Clustering"
+        },
+        {
+          "id": "C",
+          "text": "Multiclass classification"
+        },
+        {
+          "id": "D",
+          "text": "Binary classification"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "One of 3 categories = multiclass classification.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-03",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "ML model",
+      "type": "true_false",
+      "question": "Once trained, a deterministic model normally gives the same prediction for the same input.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. A model is a learned function: same input, same output.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-04",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Linear regression",
+      "type": "multiple",
+      "question": "In y = m x + c, which are the learned parameters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "m and c"
+        },
+        {
+          "id": "B",
+          "text": "Only y"
+        },
+        {
+          "id": "C",
+          "text": "None, we set them all"
+        },
+        {
+          "id": "D",
+          "text": "x and y"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "m (slope) and c (intercept) are learned. x is the input, y the prediction.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-05",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Linear regression",
+      "type": "multiple",
+      "question": "The salary model is y = 1,829 x + 35,015 (x = years of experience). Predict for 2 years.",
+      "options": [
+        {
+          "id": "A",
+          "text": "About 36,844"
+        },
+        {
+          "id": "B",
+          "text": "35,015"
+        },
+        {
+          "id": "C",
+          "text": "42,330"
+        },
+        {
+          "id": "D",
+          "text": "About 38,670"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "1,829 x 2 + 35,015 = 38,673, about 38,670.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-06",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Linear regression",
+      "type": "true_false",
+      "question": "If m = 0, the line is flat: experience does not change the predicted salary.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. m is the slope; m = 0 adds nothing per extra year.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-07",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "MAE",
+      "type": "multiple",
+      "question": "MAE (Mean Absolute Error) tells us:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The accuracy in %"
+        },
+        {
+          "id": "B",
+          "text": "The biggest mistake"
+        },
+        {
+          "id": "C",
+          "text": "The average size of the mistakes"
+        },
+        {
+          "id": "D",
+          "text": "How many predictions were wrong"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "MAE = (|e1| + ... + |en|) / n. The lecture model's MAE was 1,391 (about 1,400 off on average).",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-08",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Features",
+      "type": "true_false",
+      "question": "Using 5 features gave a much better MAE than using 1 feature.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. 5 features: MAE 1,417; 1 feature: 1,391. More features is not always better; always test.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-09",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Decision boundary",
+      "type": "multiple",
+      "question": "A decision boundary is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The edge of the dataset"
+        },
+        {
+          "id": "B",
+          "text": "The biggest error"
+        },
+        {
+          "id": "C",
+          "text": "The test set"
+        },
+        {
+          "id": "D",
+          "text": "The line or curve where the model's answer changes"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "One side 'yes', the other side 'no'.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-10",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Decision boundary",
+      "type": "true_false",
+      "question": "Decision trees and k-NN can draw curvy (non-straight) boundaries.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "True. Trees draw boxy boundaries, k-NN wavy ones.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-11",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "k-NN",
+      "type": "multiple",
+      "question": "k-NN with k = 3: the 3 nearest neighbours say 'no offer', 'no offer' and 'offer'. What is the prediction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer"
+        },
+        {
+          "id": "B",
+          "text": "It asks 3 more"
+        },
+        {
+          "id": "C",
+          "text": "No answer"
+        },
+        {
+          "id": "D",
+          "text": "No offer"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Majority vote: 2 'no offer' vs 1 'offer'.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-12",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Distance",
+      "type": "multiple",
+      "question": "What is the distance between students (65, 70) and (60, 74)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "41"
+        },
+        {
+          "id": "B",
+          "text": "About 6.4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "sqrt((65-60)^2 + (70-74)^2) = sqrt(25+16) = sqrt(41) = about 6.4.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-13",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "k-NN",
+      "type": "true_false",
+      "question": "Standard k-NN learns an equation during training.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. k-NN stores the training examples and uses distances to predict.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-14",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "k-NN overfitting",
+      "type": "multiple",
+      "question": "k-NN with k = 1 gets 99% on training but 75% on test. What should we try?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Test on the training data"
+        },
+        {
+          "id": "B",
+          "text": "Delete the test set"
+        },
+        {
+          "id": "C",
+          "text": "A bigger k, e.g., 15"
+        },
+        {
+          "id": "D",
+          "text": "k = 0"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "k = 1 copies the nearest student and overfits. k = 15 is smoother (78% on test).",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-15",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Naive Bayes",
+      "type": "multiple",
+      "question": "Why is Naive Bayes called 'naive'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It never makes mistakes"
+        },
+        {
+          "id": "B",
+          "text": "It assumes features are independent given the class"
+        },
+        {
+          "id": "C",
+          "text": "It only works on small data"
+        },
+        {
+          "id": "D",
+          "text": "It is a very old method"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "It treats each clue as independent given the class.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-16",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Naive Bayes",
+      "type": "multiple",
+      "question": "Which tasks suit Naive Bayes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spam filter"
+        },
+        {
+          "id": "B",
+          "text": "Review sentiment (positive or negative)"
+        },
+        {
+          "id": "C",
+          "text": "News topic"
+        },
+        {
+          "id": "D",
+          "text": "Symptom check"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four are in the lecture. Fast, works with little data, great for text.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-17",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Naive Bayes",
+      "type": "multiple",
+      "question": "An email has the words 'free' and 'winner'. A Naive Bayes spam filter sees them. Which class do these words point to?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spam"
+        },
+        {
+          "id": "B",
+          "text": "Normal email"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "Regression"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Common in spam, rare in normal emails: strong spam clues.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-18",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "K-means",
+      "type": "multiple",
+      "question": "K-means (not k-NN) is used to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Find groups in data without labels"
+        },
+        {
+          "id": "B",
+          "text": "Ask neighbours to vote"
+        },
+        {
+          "id": "C",
+          "text": "Predict a number"
+        },
+        {
+          "id": "D",
+          "text": "Classify with labels"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "K-means is clustering (unsupervised). k-NN is a supervised classifier.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-19",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "K-means",
+      "type": "multiple",
+      "question": "Which are steps of K-means?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Place k centres"
+        },
+        {
+          "id": "B",
+          "text": "Each point joins its nearest centre"
+        },
+        {
+          "id": "C",
+          "text": "Move each centre to the average of its group"
+        },
+        {
+          "id": "D",
+          "text": "Repeat until nothing changes"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four, in this order.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-20",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "K-means",
+      "type": "true_false",
+      "question": "After K-means finds 3 groups, the model gives each group a meaningful name.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. It only gives group numbers; a human decides what they mean.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-21",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Hyperparameters",
+      "type": "multiple",
+      "question": "Which of these is a hyperparameter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k in k-NN"
+        },
+        {
+          "id": "B",
+          "text": "c in y = m x + c"
+        },
+        {
+          "id": "C",
+          "text": "m in y = m x + c"
+        },
+        {
+          "id": "D",
+          "text": "The K-means centres"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Hyperparameters are set before training (k, tree depth). m, c and centres are learned.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-22",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Parameters",
+      "type": "multiple",
+      "question": "Which of these are learned parameters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "m and c in linear regression"
+        },
+        {
+          "id": "B",
+          "text": "A decision tree's thresholds"
+        },
+        {
+          "id": "C",
+          "text": "K-means centres"
+        },
+        {
+          "id": "D",
+          "text": "Naive Bayes clue probabilities"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four are learned from training data.",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-23",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Hyperparameters",
+      "type": "true_false",
+      "question": "We should choose a hyperparameter (e.g., k) using the test set.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. Use validation data or cross-validation; keep the test set unseen until the end.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-24",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Model comparison",
+      "type": "multiple",
+      "question": "On the breast cancer data, which model missed the fewest cancers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decision tree (depth 3)"
+        },
+        {
+          "id": "B",
+          "text": "Naive Bayes"
+        },
+        {
+          "id": "C",
+          "text": "k-NN (k = 5, scaled)"
+        },
+        {
+          "id": "D",
+          "text": "All missed the same"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "k-NN missed 3 of 42 (recall 0.929); tree and Naive Bayes each missed 4 (recall 0.905).",
+      "origin": "your quiz file",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-25",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Unsupervised learning",
+      "type": "true_false",
+      "question": "Clustering is the only type of unsupervised learning.",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "False. Unsupervised learning also includes dimensionality reduction and others.",
+      "origin": "your quiz file",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-26",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "ML model",
+      "type": "single",
+      "question": "Input: a student's coding and communication scores. Output: 'Offer: yes (80%)'. What is the model, in simple words?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A hand-written list of every student"
+        },
+        {
+          "id": "B",
+          "text": "A learned function that turns the input into an output"
+        },
+        {
+          "id": "C",
+          "text": "A database of past offers"
+        },
+        {
+          "id": "D",
+          "text": "A spreadsheet"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "A learned function, learned from examples, not written by hand.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-27",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Task types",
+      "type": "single",
+      "question": "A bank wants to predict how much money a customer will spend next month. Regression, classification or clustering?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression"
+        },
+        {
+          "id": "B",
+          "text": "Classification"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The answer is a number, so regression.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-28",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Task types",
+      "type": "single",
+      "question": "The same bank wants to predict: will this customer leave the bank, yes or no?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression"
+        },
+        {
+          "id": "B",
+          "text": "Binary classification"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "One of 2 categories = binary classification.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-29",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Task types",
+      "type": "single",
+      "question": "The same bank wants to group its customers by spending habits. There are no labels.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression"
+        },
+        {
+          "id": "B",
+          "text": "Classification"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "No labels, so the model finds the groups: clustering.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-30",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "ML vs classification",
+      "type": "single",
+      "question": "Your friend says: 'Machine Learning and classification are two different things.' Is that right?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, they are unrelated"
+        },
+        {
+          "id": "B",
+          "text": "Not quite: classification is one task inside ML (supervised learning)"
+        },
+        {
+          "id": "C",
+          "text": "Yes, classification is not ML"
+        },
+        {
+          "id": "D",
+          "text": "No, ML is only classification"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "ML is the umbrella; regression, classification and clustering are all types of ML.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-31",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Linear regression",
+      "type": "single",
+      "question": "The salary model is y = 1,829 x + 35,015. What are x and y?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = predicted salary; y = years of experience"
+        },
+        {
+          "id": "B",
+          "text": "x = years of experience (input); y = predicted salary (output)"
+        },
+        {
+          "id": "C",
+          "text": "x and y are both parameters"
+        },
+        {
+          "id": "D",
+          "text": "x = 1,829; y = 35,015"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "x is the input; y is the output.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-32",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Decision tree",
+      "type": "single",
+      "question": "The tree asks: 'Coding > 42?' If yes: 'Communication > 59?' If yes: Offer. A student has coding 70 and communication 65. What does the tree predict?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer"
+        },
+        {
+          "id": "B",
+          "text": "No offer"
+        },
+        {
+          "id": "C",
+          "text": "Cannot decide"
+        },
+        {
+          "id": "D",
+          "text": "It asks another question"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "70 > 42 (yes), then 65 > 59 (yes): Offer.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-33",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "k-NN",
+      "type": "single",
+      "question": "k-NN with k = 5. The 5 nearest neighbours say: walking, walking, walking, walking, running. What is the prediction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Running"
+        },
+        {
+          "id": "B",
+          "text": "Walking"
+        },
+        {
+          "id": "C",
+          "text": "Sitting"
+        },
+        {
+          "id": "D",
+          "text": "No answer"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Majority vote: 4 of 5 say walking.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-34",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "K-means vs k-NN",
+      "type": "single",
+      "question": "Two names look alike: K-means and k-NN. Are they the same thing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, same algorithm"
+        },
+        {
+          "id": "B",
+          "text": "No: K-means is unsupervised clustering; k-NN is supervised classification"
+        },
+        {
+          "id": "C",
+          "text": "No: both are clustering"
+        },
+        {
+          "id": "D",
+          "text": "No: both are regression"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "K-means finds groups with no labels; k-NN predicts a label from the nearest neighbours.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-35",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "topic": "Hyperparameters",
+      "type": "single",
+      "question": "You build a decision tree and set max depth = 3 before training. Is max depth a parameter or a hyperparameter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parameter, learned from data"
+        },
+        {
+          "id": "B",
+          "text": "Hyperparameter, chosen before training"
+        },
+        {
+          "id": "C",
+          "text": "Neither"
+        },
+        {
+          "id": "D",
+          "text": "Both"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Hyperparameter: you choose it. Parameters (e.g., thresholds) are learned.",
+      "origin": "your quiz file (short question converted to MCQ)",
+      "instruction": "Choose one answer.",
+      "pdf": "5_AI26.pdf"
+    },
+    {
+      "id": "l5-36",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Three kinds of question",
+      "type": "single",
+      "question": "You have labels and the answer is a number. Which model type?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dimensionality reduction only"
+        },
+        {
+          "id": "B",
+          "text": "Classification"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "Regression"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Three questions, three models.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-37",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Three kinds of question",
+      "type": "single",
+      "question": "You have labels and the answer is a category. Which model type?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Classification"
+        },
+        {
+          "id": "B",
+          "text": "Clustering"
+        },
+        {
+          "id": "C",
+          "text": "Anomaly detection only"
+        },
+        {
+          "id": "D",
+          "text": "Regression"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "E.g., offer yes or no.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-38",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Three kinds of question",
+      "type": "single",
+      "question": "You have no labels and want to find groups. Which model type?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Classification"
+        },
+        {
+          "id": "B",
+          "text": "Supervised learning"
+        },
+        {
+          "id": "C",
+          "text": "Regression"
+        },
+        {
+          "id": "D",
+          "text": "Clustering"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "E.g., what kinds of graduates are there?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-39",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Three kinds of question",
+      "type": "single",
+      "question": "'How hot tomorrow?' → 29°C versus 'Hot or cold tomorrow?' → Hot. These are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression and classification respectively"
+        },
+        {
+          "id": "B",
+          "text": "Both classification"
+        },
+        {
+          "id": "C",
+          "text": "Both regression"
+        },
+        {
+          "id": "D",
+          "text": "Clustering and regression"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Same data, different question, different model.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-40",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Three kinds of question",
+      "type": "single",
+      "question": "'Does this chest X-ray show pneumonia?' is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Multiclass classification"
+        },
+        {
+          "id": "B",
+          "text": "Binary classification"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "Regression"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "2 classes: yes or no.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-41",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "In graduate_jobs.csv, when is starting_salary_gbp filled in?",
+      "options": [
+        {
+          "id": "A",
+          "text": "For every graduate"
+        },
+        {
+          "id": "B",
+          "text": "Only when the offer is Yes"
+        },
+        {
+          "id": "C",
+          "text": "Only when the offer is No"
+        },
+        {
+          "id": "D",
+          "text": "Never"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "175 graduates had offers.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-42",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "How was the 175 with salaries split for regression?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90/10"
+        },
+        {
+          "id": "B",
+          "text": "All used for training"
+        },
+        {
+          "id": "C",
+          "text": "50/50"
+        },
+        {
+          "id": "D",
+          "text": "75% training (131) and 25% test (44)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "test_size=0.25.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-43",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "Why does the file have 402 rows but only 400 real graduates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 rows are deliberate duplicates"
+        },
+        {
+          "id": "B",
+          "text": "2 rows are missing"
+        },
+        {
+          "id": "C",
+          "text": "2 rows are headers"
+        },
+        {
+          "id": "D",
+          "text": "2 rows are test rows"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Deliberate data quality issues.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-44",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "Linear regression picks the line that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Is always flat"
+        },
+        {
+          "id": "B",
+          "text": "Makes the sum of squared errors as small as possible"
+        },
+        {
+          "id": "C",
+          "text": "Passes through every point"
+        },
+        {
+          "id": "D",
+          "text": "Makes the largest error biggest"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Least squares.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-45",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "Why are errors squared?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It speeds up Python"
+        },
+        {
+          "id": "B",
+          "text": "It removes outliers"
+        },
+        {
+          "id": "C",
+          "text": "It makes every error positive and punishes big errors more"
+        },
+        {
+          "id": "D",
+          "text": "It makes errors smaller"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the self-study slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-46",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "The least-squares line always passes through:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The origin"
+        },
+        {
+          "id": "B",
+          "text": "The point (x̄, ȳ), the average x and average y"
+        },
+        {
+          "id": "C",
+          "text": "The largest point"
+        },
+        {
+          "id": "D",
+          "text": "The first data point"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "c = ȳ − m × x̄.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-47",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "The slope formula in the lecture is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "m = ȳ − x̄"
+        },
+        {
+          "id": "B",
+          "text": "m = c ÷ x"
+        },
+        {
+          "id": "C",
+          "text": "m = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)²"
+        },
+        {
+          "id": "D",
+          "text": "m = Σx ÷ Σy"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Self-study slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-48",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "With Σ(x−x̄)(y−ȳ) = 685,487 and Σ(x−x̄)² = 374.84, the slope is about:",
+      "options": [
+        {
+          "id": "A",
+          "text": "£685 per year"
+        },
+        {
+          "id": "B",
+          "text": "£35,015 per year"
+        },
+        {
+          "id": "C",
+          "text": "£374 per year"
+        },
+        {
+          "id": "D",
+          "text": "£1,829 per year"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "685,487 ÷ 374.84 ≈ 1,828.7.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-49",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "The test MAE is computed as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "£35,015 ÷ 44"
+        },
+        {
+          "id": "B",
+          "text": "£61,199 × 44"
+        },
+        {
+          "id": "C",
+          "text": "£61,199 ÷ 44 = £1,391"
+        },
+        {
+          "id": "D",
+          "text": "£44 ÷ 61,199"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Total absolute error divided by the 44 test graduates.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-50",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "If m is negative, the line:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Goes down: more x, less y"
+        },
+        {
+          "id": "B",
+          "text": "Is flat"
+        },
+        {
+          "id": "C",
+          "text": "Disappears"
+        },
+        {
+          "id": "D",
+          "text": "Goes up"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "What if m or c changes?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-51",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "Data where y rises then falls (e.g., energy across the day). What is true?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A straight line fits perfectly"
+        },
+        {
+          "id": "B",
+          "text": "No model can fit it"
+        },
+        {
+          "id": "C",
+          "text": "Clustering must be used"
+        },
+        {
+          "id": "D",
+          "text": "A straight line fits poorly; a more flexible model or curve is needed"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Straight line or curve?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-52",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "graduate_jobs.csv and linear regression",
+      "type": "single",
+      "question": "How can linear regression model curves?",
+      "options": [
+        {
+          "id": "A",
+          "text": "By transforming or adding suitable features such as x²"
+        },
+        {
+          "id": "B",
+          "text": "By removing features"
+        },
+        {
+          "id": "C",
+          "text": "By using fewer data"
+        },
+        {
+          "id": "D",
+          "text": "It cannot"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-53",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "Handwritten digits 0 to 9 are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clustering"
+        },
+        {
+          "id": "B",
+          "text": "Binary classification"
+        },
+        {
+          "id": "C",
+          "text": "Multiclass classification"
+        },
+        {
+          "id": "D",
+          "text": "Regression"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "3 or more classes.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-54",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "Problem B (green in the middle, red all around) needs:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A curvy decision boundary; trees and k-NN can draw one"
+        },
+        {
+          "id": "B",
+          "text": "A straight line"
+        },
+        {
+          "id": "C",
+          "text": "No boundary"
+        },
+        {
+          "id": "D",
+          "text": "A flat boundary only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "No straight line separates them.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-55",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "In the simplified tree, a student with coding 30 gets:",
+      "options": [
+        {
+          "id": "A",
+          "text": "It asks about communication"
+        },
+        {
+          "id": "B",
+          "text": "Offer"
+        },
+        {
+          "id": "C",
+          "text": "Cannot decide"
+        },
+        {
+          "id": "D",
+          "text": "No offer (the first question 'Coding > 42?' is No)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The tree was learned from data (test accuracy about 74%).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-56",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "In the tree-depth experiment, best test score occurred at:",
+      "options": [
+        {
+          "id": "A",
+          "text": "No limit"
+        },
+        {
+          "id": "B",
+          "text": "Depth 5 (0.79)"
+        },
+        {
+          "id": "C",
+          "text": "Depth 1"
+        },
+        {
+          "id": "D",
+          "text": "Depth 20"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Choose this depth.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-57",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "With no depth limit, the tree scored 0.99 train and 0.73 test. This shows:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data drift"
+        },
+        {
+          "id": "B",
+          "text": "Underfitting"
+        },
+        {
+          "id": "C",
+          "text": "A good fit"
+        },
+        {
+          "id": "D",
+          "text": "Overfitting"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The gap = overfitting.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-58",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "What is a decision tree's strength and risk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Needs no data"
+        },
+        {
+          "id": "B",
+          "text": "Only works for numbers"
+        },
+        {
+          "id": "C",
+          "text": "Easy to explain, but a very deep tree memorises (overfits)"
+        },
+        {
+          "id": "D",
+          "text": "Hard to explain and never overfits"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the examples slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-59",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "What is k-NN's weakness with huge data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It cannot use features"
+        },
+        {
+          "id": "B",
+          "text": "It cannot vote"
+        },
+        {
+          "id": "C",
+          "text": "It overfits less"
+        },
+        {
+          "id": "D",
+          "text": "It is slow because it compares with every example"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Simple and powerful but slow.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-60",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "With k = 151, k-NN:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Copies the nearest student"
+        },
+        {
+          "id": "B",
+          "text": "Is very smooth and starts to underfit"
+        },
+        {
+          "id": "C",
+          "text": "Becomes K-means"
+        },
+        {
+          "id": "D",
+          "text": "Overfits heavily"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "k = 1 wiggly overfit; k = 15 smoother.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-61",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "For an email with 'free winner', the spam score is 0.4 × 0.40 × 0.25. What is it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.04"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "0.004"
+        },
+        {
+          "id": "D",
+          "text": "0.4"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Compare with normal 0.00012.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-62",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "For 'free winner' the normal score is 0.6 × 0.02 × 0.01. What is it and who wins?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.00012; normal wins"
+        },
+        {
+          "id": "B",
+          "text": "0.0012; normal wins"
+        },
+        {
+          "id": "C",
+          "text": "0.00012; spam wins"
+        },
+        {
+          "id": "D",
+          "text": "0.12; normal wins"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Spam score 0.04 is bigger.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-63",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Classification, trees, k-NN, Naive Bayes",
+      "type": "single",
+      "question": "Naive Bayes is good at:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Predicting prices from lines"
+        },
+        {
+          "id": "B",
+          "text": "Grouping customers"
+        },
+        {
+          "id": "C",
+          "text": "Text and little data; it is fast"
+        },
+        {
+          "id": "D",
+          "text": "Huge images"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Spam filters, sentiment, topics.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-64",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Clustering and hyperparameters",
+      "type": "single",
+      "question": "If k is too small in K-means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Different people are mixed in one group"
+        },
+        {
+          "id": "B",
+          "text": "Nothing changes"
+        },
+        {
+          "id": "C",
+          "text": "One real group is split"
+        },
+        {
+          "id": "D",
+          "text": "Labels appear"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "k too big splits a real group.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-65",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Clustering and hyperparameters",
+      "type": "single",
+      "question": "The elbow method suggests choosing k where:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The error is zero"
+        },
+        {
+          "id": "B",
+          "text": "Adding more groups only gives small drops (the bend)"
+        },
+        {
+          "id": "C",
+          "text": "The curve is highest"
+        },
+        {
+          "id": "D",
+          "text": "k = 1"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Here k = 3.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-66",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Clustering and hyperparameters",
+      "type": "single",
+      "question": "Why is it called 'hyper'parameter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Greek for 'above': it sits above learning and controls how parameters are learned"
+        },
+        {
+          "id": "B",
+          "text": "It is very large"
+        },
+        {
+          "id": "C",
+          "text": "It is learned fast"
+        },
+        {
+          "id": "D",
+          "text": "It is hyperactive"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Set by you before training.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-67",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Clustering and hyperparameters",
+      "type": "single",
+      "question": "The exam analogy: number of past papers practised is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A feature"
+        },
+        {
+          "id": "B",
+          "text": "A label"
+        },
+        {
+          "id": "C",
+          "text": "A parameter"
+        },
+        {
+          "id": "D",
+          "text": "A hyperparameter; the knowledge acquired is what is learned (parameters)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From 'Not only for deep learning'.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-68",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Clustering and hyperparameters",
+      "type": "single",
+      "question": "How do we choose a hyperparameter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Choose using the test set"
+        },
+        {
+          "id": "B",
+          "text": "Try several values and compare on validation data or cross-validation, then test once"
+        },
+        {
+          "id": "C",
+          "text": "Pick the largest value"
+        },
+        {
+          "id": "D",
+          "text": "Use the training score only"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Never use the test set.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-69",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Clustering and hyperparameters",
+      "type": "single",
+      "question": "Which measure suits clustering?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recall"
+        },
+        {
+          "id": "B",
+          "text": "Accuracy"
+        },
+        {
+          "id": "C",
+          "text": "Elbow and a human check: do the groups make sense?"
+        },
+        {
+          "id": "D",
+          "text": "MAE"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Choosing the evaluation measure table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-70",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Clustering and hyperparameters",
+      "type": "single",
+      "question": "Which measures suit classification?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elbow only"
+        },
+        {
+          "id": "B",
+          "text": "Accuracy, precision, recall, F1"
+        },
+        {
+          "id": "C",
+          "text": "Learning rate"
+        },
+        {
+          "id": "D",
+          "text": "MAE only"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Which mistake costs more?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-71",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Model cheat sheet and breast cancer",
+      "type": "single",
+      "question": "On the breast cancer data, the decision tree and Naive Bayes both had accuracy 0.939 and missed 4 of 42 cancers. What did k-NN (k=5, scaled) get?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accuracy 1.00"
+        },
+        {
+          "id": "B",
+          "text": "Accuracy 0.956, missing 3 of 42"
+        },
+        {
+          "id": "C",
+          "text": "Accuracy 0.939, missing 5"
+        },
+        {
+          "id": "D",
+          "text": "Accuracy 0.80"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Recall for malignant cases is particularly important.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-72",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Model cheat sheet and breast cancer",
+      "type": "single",
+      "question": "Why is recall for malignant cases particularly important?",
+      "options": [
+        {
+          "id": "A",
+          "text": "False alarms are worse"
+        },
+        {
+          "id": "B",
+          "text": "False negatives (missed cancers) can have serious consequences"
+        },
+        {
+          "id": "C",
+          "text": "It is easier to compute"
+        },
+        {
+          "id": "D",
+          "text": "It improves accuracy"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Compare recall, precision and other measures.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-73",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Model cheat sheet and breast cancer",
+      "type": "single",
+      "question": "The lecture warns that the classroom breast cancer models are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Better than doctors"
+        },
+        {
+          "id": "B",
+          "text": "Legally approved"
+        },
+        {
+          "id": "C",
+          "text": "Not validated for clinical diagnosis"
+        },
+        {
+          "id": "D",
+          "text": "Ready for hospitals"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "They are teaching examples.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-74",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Model cheat sheet and breast cancer",
+      "type": "single",
+      "question": "In scikit-learn, model.score(X_test, y_test) for a classifier returns:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accuracy by default"
+        },
+        {
+          "id": "B",
+          "text": "MAE"
+        },
+        {
+          "id": "C",
+          "text": "The loss"
+        },
+        {
+          "id": "D",
+          "text": "Recall"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "For regression models the default score is R².",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l5-75",
+      "set": "Lecture 5 (Core ML Models: Regression, Classification, Clustering)",
+      "lecture": "L5",
+      "pdf": "5_AI26.pdf",
+      "topic": "Model cheat sheet and breast cancer",
+      "type": "single",
+      "question": "What does the lecture advise about starting a project?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Start with a simple baseline and compare models using validation data"
+        },
+        {
+          "id": "B",
+          "text": "Start with the most complex model"
+        },
+        {
+          "id": "C",
+          "text": "Never compare models"
+        },
+        {
+          "id": "D",
+          "text": "Use only the test set"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Consider consequences of errors, interpretability and cost.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    }
+  ]
+}

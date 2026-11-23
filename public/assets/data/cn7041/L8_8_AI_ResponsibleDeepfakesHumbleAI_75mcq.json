@@ -1,0 +1,2534 @@
+{
+  "course": "CN7041 The Fundamentals of Artificial Intelligence",
+  "lecture": "L8",
+  "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+  "title": "Responsible AI, Humble AI",
+  "total": 75,
+  "questions": [
+    {
+      "id": "l8-01",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "Responsible AI cases",
+      "type": "multiple",
+      "question": "Which real case is the lecture example of BIAS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Amazon's CV-screening tool penalising 'women's'"
+        },
+        {
+          "id": "B",
+          "text": "Cambridge Analytica profiling"
+        },
+        {
+          "id": "C",
+          "text": "An Uber self-driving test car crash"
+        },
+        {
+          "id": "D",
+          "text": "Deepfake video call fraud"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Amazon's tool: bias. Cambridge Analytica: privacy. Uber: safety. A US hospital algorithm also showed racial bias.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-02",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "Responsible AI cases",
+      "type": "multiple",
+      "question": "Which statements about the 2018 US health-care algorithm case are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Black patients had to be sicker to get the same extra care"
+        },
+        {
+          "id": "B",
+          "text": "It showed the algorithm was biased"
+        },
+        {
+          "id": "C",
+          "text": "It was only about accuracy"
+        },
+        {
+          "id": "D",
+          "text": "It was published in Science"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "The lecture cites 'Dissecting racial bias in an algorithm used to manage the health of populations' (Science). Accurate is not enough: AI must also be fair.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-03",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "Deepfakes",
+      "type": "multiple",
+      "question": "Which are simple defences against deepfake money-request scams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Call back on a number you already know"
+        },
+        {
+          "id": "B",
+          "text": "Agree a family or team safe word"
+        },
+        {
+          "id": "C",
+          "text": "Pause when you feel strong emotion"
+        },
+        {
+          "id": "D",
+          "text": "Trust the voice if it sounds familiar"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Seeing or hearing is no longer believing.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-04",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "Verification",
+      "type": "multiple",
+      "question": "Which are among the '6 checks before you share or report'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pause"
+        },
+        {
+          "id": "B",
+          "text": "Trace"
+        },
+        {
+          "id": "C",
+          "text": "Search (reverse-search images)"
+        },
+        {
+          "id": "D",
+          "text": "Ask"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Pause, Trace, Outlet, Search, Ask, Compare. AI detectors give a hint, not a verdict.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-05",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "Hallucinations",
+      "type": "multiple",
+      "question": "In the May 2025 Chicago Sun-Times summer reading list case, how many of the 15 books were real?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Only 5 were real; 10 did not exist. Fluent is not the same as true.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-06",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "AI and news",
+      "type": "multiple",
+      "question": "In the EBU/BBC study (Oct. 2025), what share of AI answers had at least one significant issue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "31%"
+        },
+        {
+          "id": "C",
+          "text": "45%"
+        },
+        {
+          "id": "D",
+          "text": "90%"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "45% had a significant issue; 31% had serious sourcing problems.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-07",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "Humble AI",
+      "type": "multiple",
+      "question": "Which behaviours match Humble AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Shows how sure it is"
+        },
+        {
+          "id": "B",
+          "text": "Hands over to a human when unsure or high risk"
+        },
+        {
+          "id": "C",
+          "text": "Says 'I don't know' for something it has never seen"
+        },
+        {
+          "id": "D",
+          "text": "Always acts without human input"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Humble AI knows its limits and asks a human when needed.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-08",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "EU AI Act",
+      "type": "multiple",
+      "question": "Which is the correct matching of EU AI Act risk level and lecture example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unacceptable - social scoring"
+        },
+        {
+          "id": "B",
+          "text": "High risk - CV screening"
+        },
+        {
+          "id": "C",
+          "text": "Limited risk - chatbots and deepfakes must be labelled"
+        },
+        {
+          "id": "D",
+          "text": "Minimal risk - spam filters"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four match the lecture. Higher risk, stricter rules: human oversight, documentation, testing.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-09",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "ELSEA",
+      "type": "multiple",
+      "question": "What does ELSEA stand for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethical, Legal, Societal, Environmental, Algorithmic"
+        },
+        {
+          "id": "B",
+          "text": "Ethical, Legal, Social, Economic, Applied"
+        },
+        {
+          "id": "C",
+          "text": "Energy, Law, Safety, Ethics, Accuracy"
+        },
+        {
+          "id": "D",
+          "text": "Ethical, Local, Societal, Environmental, Automated"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Coursework asks for ELSA; adding Environmental (ELSEA) makes it stronger.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-10",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "topic": "ELSEA",
+      "type": "multiple",
+      "question": "Which is the correct order of the ELSEA step-by-step method?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Describe, Ask, Rate, Fix, Human, Write"
+        },
+        {
+          "id": "B",
+          "text": "Ask, Describe, Fix, Rate, Write, Human"
+        },
+        {
+          "id": "C",
+          "text": "Write, Describe, Ask, Rate, Fix, Human"
+        },
+        {
+          "id": "D",
+          "text": "Rate, Fix, Describe, Ask, Human, Write"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Describe, ask, rate, fix, keep a human, write (Section 5 of your report).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct.",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf"
+    },
+    {
+      "id": "l8-11",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Why responsible AI matters",
+      "type": "single",
+      "question": "The lecture's key message about accuracy is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accurate is not enough: AI must also be fair, private, safe and accountable"
+        },
+        {
+          "id": "B",
+          "text": "Fairness is optional"
+        },
+        {
+          "id": "C",
+          "text": "Only speed matters"
+        },
+        {
+          "id": "D",
+          "text": "Accuracy is all that matters"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Responsible AI is not only about accuracy.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-12",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Why responsible AI matters",
+      "type": "single",
+      "question": "Which real case illustrates PRIVACY in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The US hospital algorithm"
+        },
+        {
+          "id": "B",
+          "text": "Cambridge Analytica: data of up to 87 million Facebook users used for profiling (2018)"
+        },
+        {
+          "id": "C",
+          "text": "The Uber crash"
+        },
+        {
+          "id": "D",
+          "text": "Amazon's CV tool"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Bias, privacy, safety, accountability: one case each.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-13",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Why responsible AI matters",
+      "type": "single",
+      "question": "Which real case illustrates SAFETY and ACCOUNTABILITY?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An Uber self-driving test car killed a pedestrian; the safety driver was not watching (2018)"
+        },
+        {
+          "id": "B",
+          "text": "Cambridge Analytica"
+        },
+        {
+          "id": "C",
+          "text": "Deepfake call"
+        },
+        {
+          "id": "D",
+          "text": "Amazon's CV tool"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Engineering case, 2018.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-14",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Why responsible AI matters",
+      "type": "single",
+      "question": "What did Amazon's CV-screening tool do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penalised CVs containing the word 'women's'"
+        },
+        {
+          "id": "B",
+          "text": "Approved all CVs"
+        },
+        {
+          "id": "C",
+          "text": "Ignored gender"
+        },
+        {
+          "id": "D",
+          "text": "Rejected all CVs"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Business case, 2018.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-15",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Why responsible AI matters",
+      "type": "single",
+      "question": "In the 2019 US hospital algorithm case, Black patients:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Were not in the data"
+        },
+        {
+          "id": "B",
+          "text": "Got more care"
+        },
+        {
+          "id": "C",
+          "text": "Got faster care"
+        },
+        {
+          "id": "D",
+          "text": "Had to be sicker than others to get the same extra care"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Published in Science.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-16",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Responsible AI in 6 words",
+      "type": "multiple",
+      "question": "Which are the six words of Responsible AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Private"
+        },
+        {
+          "id": "B",
+          "text": "Humble"
+        },
+        {
+          "id": "C",
+          "text": "Fast"
+        },
+        {
+          "id": "D",
+          "text": "Safe"
+        },
+        {
+          "id": "E",
+          "text": "Transparent"
+        },
+        {
+          "id": "F",
+          "text": "Fair"
+        },
+        {
+          "id": "G",
+          "text": "Accountable"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "explanation": "Sources: OECD AI Principles.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l8-17",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Responsible AI in 6 words",
+      "type": "single",
+      "question": "'Fair' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cheapest"
+        },
+        {
+          "id": "B",
+          "text": "Most accurate overall"
+        },
+        {
+          "id": "C",
+          "text": "Same quality for every group"
+        },
+        {
+          "id": "D",
+          "text": "Fastest possible"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the six words slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-18",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Responsible AI in 6 words",
+      "type": "single",
+      "question": "'Transparent' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Can explain why, e.g., why a loan was refused"
+        },
+        {
+          "id": "B",
+          "text": "Visible on screen"
+        },
+        {
+          "id": "C",
+          "text": "Free to use"
+        },
+        {
+          "id": "D",
+          "text": "Open source only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the six words slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-19",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Responsible AI in 6 words",
+      "type": "single",
+      "question": "'Private' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "All the data possible"
+        },
+        {
+          "id": "B",
+          "text": "Secret models"
+        },
+        {
+          "id": "C",
+          "text": "No data at all"
+        },
+        {
+          "id": "D",
+          "text": "Only the data it needs, with consent"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the six words slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-20",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Responsible AI in 6 words",
+      "type": "single",
+      "question": "'Accountable' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A named person owns each decision"
+        },
+        {
+          "id": "B",
+          "text": "The user owns it"
+        },
+        {
+          "id": "C",
+          "text": "Nobody owns it"
+        },
+        {
+          "id": "D",
+          "text": "The AI owns the decision"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the six words slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-21",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Responsible AI in 6 words",
+      "type": "single",
+      "question": "'Safe' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fast and cheap"
+        },
+        {
+          "id": "B",
+          "text": "Always online"
+        },
+        {
+          "id": "C",
+          "text": "Never updated"
+        },
+        {
+          "id": "D",
+          "text": "Tested, robust, hard to misuse"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the six words slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-22",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "What is a deepfake?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A type of encryption"
+        },
+        {
+          "id": "B",
+          "text": "Deep learning + fake: AI-made media of events or people that never happened"
+        },
+        {
+          "id": "C",
+          "text": "A slow video"
+        },
+        {
+          "id": "D",
+          "text": "A secure file"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Fake video, cloned voice, fake photo.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-23",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "multiple",
+      "question": "Which three forms of deepfake does the lecture show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fake photo"
+        },
+        {
+          "id": "B",
+          "text": "Fake keyboard"
+        },
+        {
+          "id": "C",
+          "text": "Cloned voice"
+        },
+        {
+          "id": "D",
+          "text": "Fake video"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Seeing, or hearing, is no longer believing.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l8-24",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "How much audio can be enough to clone a voice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hours of recordings"
+        },
+        {
+          "id": "B",
+          "text": "A short recording"
+        },
+        {
+          "id": "C",
+          "text": "A video call"
+        },
+        {
+          "id": "D",
+          "text": "A full book"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "From the cloned voice card.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-25",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "The 2022 Ukraine deepfake showed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "President Zelensky asking soldiers to surrender"
+        },
+        {
+          "id": "B",
+          "text": "A football match"
+        },
+        {
+          "id": "C",
+          "text": "A cooking show"
+        },
+        {
+          "id": "D",
+          "text": "A speech about sport"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Deepfakes beyond the news.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-26",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "The 2024 Hong Kong case involved:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A stolen phone"
+        },
+        {
+          "id": "B",
+          "text": "A bank robbery"
+        },
+        {
+          "id": "C",
+          "text": "A data leak"
+        },
+        {
+          "id": "D",
+          "text": "An Arup employee paying about US$25m after a deepfake video call"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The slide uses US$25m (Lecture 7 mentions about £20m).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-27",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "The simple defence for a 'Mum, I lost my phone' voice-clone scam is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Post it online"
+        },
+        {
+          "id": "B",
+          "text": "Call back on a number you already know"
+        },
+        {
+          "id": "C",
+          "text": "Send money quickly"
+        },
+        {
+          "id": "D",
+          "text": "Reply to the message"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Also agree a safe word.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-28",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "What does the 2026 UK law item in the lecture say?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Creating sexual deepfakes without consent is a crime"
+        },
+        {
+          "id": "B",
+          "text": "Only videos are covered"
+        },
+        {
+          "id": "C",
+          "text": "All deepfakes are legal"
+        },
+        {
+          "id": "D",
+          "text": "Deepfakes are banned entirely"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-29",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "In the Sadiq Khan audio case (Nov. 2023), what did the Met say?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It was not a criminal offence"
+        },
+        {
+          "id": "B",
+          "text": "It was real"
+        },
+        {
+          "id": "C",
+          "text": "It was a crime"
+        },
+        {
+          "id": "D",
+          "text": "It was a hoax by police"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "He later said 'We almost had serious disorder'.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-30",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Deepfakes and misuse",
+      "type": "single",
+      "question": "The lesson from the cloned mayor's voice is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A leaked audio clip is not proof; check it first"
+        },
+        {
+          "id": "B",
+          "text": "Audio cannot be faked"
+        },
+        {
+          "id": "C",
+          "text": "Trust leaked audio"
+        },
+        {
+          "id": "D",
+          "text": "Share it quickly"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "A leaked recording is a tip, not a story.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-31",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "AI errors and news",
+      "type": "single",
+      "question": "In the Chicago Sun-Times 2025 case, which book attributed to Isabel Allende was invented?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidewater Dreams"
+        },
+        {
+          "id": "B",
+          "text": "Paula"
+        },
+        {
+          "id": "C",
+          "text": "Eva Luna"
+        },
+        {
+          "id": "D",
+          "text": "The House of the Spirits"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "10 of 15 books did not exist.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-32",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "AI errors and news",
+      "type": "single",
+      "question": "What did the writer say about the mistake?",
+      "options": [
+        {
+          "id": "A",
+          "text": "'Huge mistake on my part'"
+        },
+        {
+          "id": "B",
+          "text": "Nothing"
+        },
+        {
+          "id": "C",
+          "text": "It was a printing error"
+        },
+        {
+          "id": "D",
+          "text": "It was the editor's fault"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Fluent is not the same as true.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-33",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "AI errors and news",
+      "type": "single",
+      "question": "'Fluent is not the same as true' warns that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fluent text is always true"
+        },
+        {
+          "id": "B",
+          "text": "AI text can sound right but be false"
+        },
+        {
+          "id": "C",
+          "text": "Only slow AI is right"
+        },
+        {
+          "id": "D",
+          "text": "AI always cites real sources"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Language models predict likely words.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-34",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "AI errors and news",
+      "type": "single",
+      "question": "In the EBU/BBC study, what share of AI answers had serious sourcing problems?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45%"
+        },
+        {
+          "id": "B",
+          "text": "31%"
+        },
+        {
+          "id": "C",
+          "text": "90%"
+        },
+        {
+          "id": "D",
+          "text": "10%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "22 broadcasters, 18 countries, 14 languages.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-35",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "AI errors and news",
+      "type": "single",
+      "question": "The EBU/BBC study covered which assistants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alexa only"
+        },
+        {
+          "id": "B",
+          "text": "Google Maps"
+        },
+        {
+          "id": "C",
+          "text": "Siri only"
+        },
+        {
+          "id": "D",
+          "text": "ChatGPT, Copilot, Gemini, Perplexity"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Oct. 2025.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-36",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "AI errors and news",
+      "type": "single",
+      "question": "In the Reuters Institute study (Jun. 2026), what share used AI chatbots for news in the previous week?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90%"
+        },
+        {
+          "id": "B",
+          "text": "10%, including 17% of 18–24-year-olds"
+        },
+        {
+          "id": "C",
+          "text": "50%"
+        },
+        {
+          "id": "D",
+          "text": "1%"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "48 markets.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-37",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "AI errors and news",
+      "type": "single",
+      "question": "What does the lecture say about AI in other languages?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is not usable"
+        },
+        {
+          "id": "B",
+          "text": "Quality varies by language; check non-English output twice"
+        },
+        {
+          "id": "C",
+          "text": "It is always better"
+        },
+        {
+          "id": "D",
+          "text": "It is identical"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "AI answers can contain wrong or made-up facts.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-38",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "What does the 'Pause' check mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turn off the phone"
+        },
+        {
+          "id": "B",
+          "text": "Strong emotion? Slow down"
+        },
+        {
+          "id": "C",
+          "text": "Delete the post"
+        },
+        {
+          "id": "D",
+          "text": "Press stop on video"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Emotion is the faker's tool.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-39",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "What does 'Trace' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Copy it"
+        },
+        {
+          "id": "B",
+          "text": "Who posted it first?"
+        },
+        {
+          "id": "C",
+          "text": "Delete it"
+        },
+        {
+          "id": "D",
+          "text": "Draw it"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "From the 6 checks.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-40",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "What does 'Outlet' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Is it plugged in?"
+        },
+        {
+          "id": "B",
+          "text": "Is it free?"
+        },
+        {
+          "id": "C",
+          "text": "Is it on the outlet's own page?"
+        },
+        {
+          "id": "D",
+          "text": "Is it long?"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the 6 checks.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-41",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "What does 'Search' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Search for apps"
+        },
+        {
+          "id": "B",
+          "text": "Reverse-search images and frames"
+        },
+        {
+          "id": "C",
+          "text": "Search for jokes"
+        },
+        {
+          "id": "D",
+          "text": "Search for friends"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Google Lens, TinEye, InVID-WeVerify.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-42",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "What does 'Compare' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compare prices"
+        },
+        {
+          "id": "B",
+          "text": "Check Full Fact, BBC Verify, Reuters Fact Check"
+        },
+        {
+          "id": "C",
+          "text": "Compare colours"
+        },
+        {
+          "id": "D",
+          "text": "Compare followers"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "From the 6 checks.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-43",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "AI detectors give:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Legal proof"
+        },
+        {
+          "id": "B",
+          "text": "A hint, not a verdict"
+        },
+        {
+          "id": "C",
+          "text": "A guaranteed verdict"
+        },
+        {
+          "id": "D",
+          "text": "Perfect accuracy"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-44",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "The most common fake photo is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A drawing"
+        },
+        {
+          "id": "B",
+          "text": "A selfie"
+        },
+        {
+          "id": "C",
+          "text": "Old photo, new claim"
+        },
+        {
+          "id": "D",
+          "text": "A cartoon"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Find the oldest copy with Google Lens or TinEye.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-45",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Checking before sharing",
+      "type": "single",
+      "question": "To check a photo in 30 seconds, you:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Edit it"
+        },
+        {
+          "id": "B",
+          "text": "Share it"
+        },
+        {
+          "id": "C",
+          "text": "Long-press the photo, use Google Lens or TinEye, find the oldest copy"
+        },
+        {
+          "id": "D",
+          "text": "Zoom in"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Don't share yet.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-46",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "Humble AI is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI that is slow"
+        },
+        {
+          "id": "B",
+          "text": "AI with no models"
+        },
+        {
+          "id": "C",
+          "text": "AI that is shy"
+        },
+        {
+          "id": "D",
+          "text": "AI designed to be modest and ethical and to respect its own limits and risks"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Knowles et al., CACM, Sep. 2023.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-47",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "multiple",
+      "question": "Which are listed pillars of Humble AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collaboration with humans"
+        },
+        {
+          "id": "B",
+          "text": "Transparency"
+        },
+        {
+          "id": "C",
+          "text": "Ethics"
+        },
+        {
+          "id": "D",
+          "text": "Accountability"
+        },
+        {
+          "id": "E",
+          "text": "Knows its limits"
+        },
+        {
+          "id": "F",
+          "text": "Maximum speed"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l8-48",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "'Let's be HUMBLE before making AI humble' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use more data"
+        },
+        {
+          "id": "B",
+          "text": "Make AI quiet"
+        },
+        {
+          "id": "C",
+          "text": "Remove AI"
+        },
+        {
+          "id": "D",
+          "text": "We should be humble ourselves first"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Slide message.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-49",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "In 'when should a human decide', a spam filter move is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Say 'I don't know'"
+        },
+        {
+          "id": "B",
+          "text": "Ask a human"
+        },
+        {
+          "id": "C",
+          "text": "Banned"
+        },
+        {
+          "id": "D",
+          "text": "Sure and low risk: AI acts"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Moving an email to spam.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-50",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "A skin-check app is only 55% sure. What should it do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the image"
+        },
+        {
+          "id": "B",
+          "text": "Hide the result"
+        },
+        {
+          "id": "C",
+          "text": "Refer you to a doctor (unsure or high risk: ask a human)"
+        },
+        {
+          "id": "D",
+          "text": "Give a confident diagnosis"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Humble AI shows how sure it is.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-51",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "An X-ray from a new type of scanner the AI has never seen should lead to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A refund"
+        },
+        {
+          "id": "B",
+          "text": "'I don't know'"
+        },
+        {
+          "id": "C",
+          "text": "A confident answer"
+        },
+        {
+          "id": "D",
+          "text": "A random answer"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Never seen it before: say 'I don't know'.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-52",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "'If AI can be wrong, it must...'",
+      "options": [
+        {
+          "id": "A",
+          "text": "Be hidden"
+        },
+        {
+          "id": "B",
+          "text": "Be bigger"
+        },
+        {
+          "id": "C",
+          "text": "Be faster"
+        },
+        {
+          "id": "D",
+          "text": "Know when to stop"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-53",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "RHAIS stands for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Responsible Human-AI Socialisation"
+        },
+        {
+          "id": "B",
+          "text": "Robot Human AI System"
+        },
+        {
+          "id": "C",
+          "text": "Responsible Hybrid AI Safety"
+        },
+        {
+          "id": "D",
+          "text": "Regulated Human AI Standard"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Human values are norms learned from people around us.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-54",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Humble AI",
+      "type": "single",
+      "question": "'What we publish today, AI may learn from tomorrow' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI never learns from the internet"
+        },
+        {
+          "id": "B",
+          "text": "Only books are used"
+        },
+        {
+          "id": "C",
+          "text": "AI deletes old data"
+        },
+        {
+          "id": "D",
+          "text": "Online content may become training data for AI"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "RHAIS slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-55",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "single",
+      "question": "Agentic AI is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI that only reads"
+        },
+        {
+          "id": "B",
+          "text": "AI with no humans"
+        },
+        {
+          "id": "C",
+          "text": "AI that only writes"
+        },
+        {
+          "id": "D",
+          "text": "AI that acts, not just writes"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "AI agents act; humans give permission.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-56",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "multiple",
+      "question": "Which controls keep a human in charge of AI agents?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the access it needs"
+        },
+        {
+          "id": "B",
+          "text": "An off switch"
+        },
+        {
+          "id": "C",
+          "text": "Every action logged"
+        },
+        {
+          "id": "D",
+          "text": "Unlimited access"
+        },
+        {
+          "id": "E",
+          "text": "A human approves"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l8-57",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "single",
+      "question": "EU AI Act 'Unacceptable' risk includes:",
+      "options": [
+        {
+          "id": "A",
+          "text": "CV screening"
+        },
+        {
+          "id": "B",
+          "text": "Chatbots"
+        },
+        {
+          "id": "C",
+          "text": "Spam filters"
+        },
+        {
+          "id": "D",
+          "text": "Banned uses such as social scoring and manipulative AI"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Higher risk, stricter rules.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-58",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "single",
+      "question": "EU AI Act 'High risk' includes:",
+      "options": [
+        {
+          "id": "A",
+          "text": "CV screening, credit scoring, medical AI, exam marking"
+        },
+        {
+          "id": "B",
+          "text": "Spam filters"
+        },
+        {
+          "id": "C",
+          "text": "Video-game AI"
+        },
+        {
+          "id": "D",
+          "text": "Social scoring"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Strict rules: human oversight, documentation, testing.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-59",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "single",
+      "question": "EU AI Act 'Limited risk' requires:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A licence"
+        },
+        {
+          "id": "B",
+          "text": "Nothing at all"
+        },
+        {
+          "id": "C",
+          "text": "A ban"
+        },
+        {
+          "id": "D",
+          "text": "Openness: chatbots and deepfakes must be labelled"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Article 50 guide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-60",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "single",
+      "question": "EU AI Act 'Minimal risk' examples:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Credit scoring"
+        },
+        {
+          "id": "B",
+          "text": "Social scoring"
+        },
+        {
+          "id": "C",
+          "text": "Spam filters and AI in video games"
+        },
+        {
+          "id": "D",
+          "text": "Medical AI"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Free to use.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-61",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "single",
+      "question": "The EU AI Act has been in force since:",
+      "options": [
+        {
+          "id": "A",
+          "text": "2030"
+        },
+        {
+          "id": "B",
+          "text": "2010"
+        },
+        {
+          "id": "C",
+          "text": "August 2024, with rules applying in stages 2025 to 2027"
+        },
+        {
+          "id": "D",
+          "text": "It is not in force"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Regulation (EU) 2024/1689.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-62",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Agentic AI and EU AI Act",
+      "type": "single",
+      "question": "Higher risk categories require:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Human oversight, documentation and testing"
+        },
+        {
+          "id": "B",
+          "text": "Nothing"
+        },
+        {
+          "id": "C",
+          "text": "Only fees"
+        },
+        {
+          "id": "D",
+          "text": "Only marketing"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Stricter rules.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-63",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "In the essay-feedback ELSEA example, the Legal side asks about:",
+      "options": [
+        {
+          "id": "A",
+          "text": "UK GDPR and copyright of essays"
+        },
+        {
+          "id": "B",
+          "text": "Energy use"
+        },
+        {
+          "id": "C",
+          "text": "Bias against non-native writers"
+        },
+        {
+          "id": "D",
+          "text": "Trust"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Should a university use AI to give first feedback?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-64",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "In the same example, the Algorithmic side asks:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do students trust it?"
+        },
+        {
+          "id": "B",
+          "text": "Is it worth the energy?"
+        },
+        {
+          "id": "C",
+          "text": "Accurate? Unfair to non-native English writers?"
+        },
+        {
+          "id": "D",
+          "text": "Is it legal?"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "A is for Algorithmic.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-65",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "The Environmental side asks:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Is it legal?"
+        },
+        {
+          "id": "B",
+          "text": "Is it fair?"
+        },
+        {
+          "id": "C",
+          "text": "Is it accurate?"
+        },
+        {
+          "id": "D",
+          "text": "Worth the energy for every essay?"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the example.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-66",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "ELSEA message: 'No single lens decides.' What then?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore two lenses"
+        },
+        {
+          "id": "B",
+          "text": "Pick the cheapest lens"
+        },
+        {
+          "id": "C",
+          "text": "Weigh all 5, then decide"
+        },
+        {
+          "id": "D",
+          "text": "Ask AI"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Look from all 5 sides, then decide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-67",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "In the ELSEA method, what does 'Rate' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give stars"
+        },
+        {
+          "id": "B",
+          "text": "Time it"
+        },
+        {
+          "id": "C",
+          "text": "Count words"
+        },
+        {
+          "id": "D",
+          "text": "Low, medium or high risk for each side"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Describe, ask, rate, fix, human, write.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-68",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "In the ELSEA method, what does 'Fix' mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fix the AI model code"
+        },
+        {
+          "id": "B",
+          "text": "Delete the risks"
+        },
+        {
+          "id": "C",
+          "text": "Fix grammar"
+        },
+        {
+          "id": "D",
+          "text": "One safeguard for each high risk"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Step 4.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-69",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "Where does the lecture say to put the ELSEA analysis in your report?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The appendix only"
+        },
+        {
+          "id": "B",
+          "text": "Section 1"
+        },
+        {
+          "id": "C",
+          "text": "The title page"
+        },
+        {
+          "id": "D",
+          "text": "Section 5"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Step 6: Write.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-70",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "The elderly-care alerting safeguard is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opt-in only, no cameras in private rooms, a carer confirms every alert"
+        },
+        {
+          "id": "B",
+          "text": "Cameras in every room"
+        },
+        {
+          "id": "C",
+          "text": "Automatic calls"
+        },
+        {
+          "id": "D",
+          "text": "No consent"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "ELSEA example 1 (Topic 2).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-71",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "The Parkinson's wearing-off safeguard is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI suggests, the neurologist decides; every alert is explained"
+        },
+        {
+          "id": "B",
+          "text": "Patients decide alone"
+        },
+        {
+          "id": "C",
+          "text": "AI decides the dose"
+        },
+        {
+          "id": "D",
+          "text": "No explanation"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "ELSEA example 2 (Topic 5).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-72",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "ELSEA",
+      "type": "single",
+      "question": "The pain-assessment safeguard is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only one group tested"
+        },
+        {
+          "id": "B",
+          "text": "Tested across groups; a nurse always checks the score"
+        },
+        {
+          "id": "C",
+          "text": "No testing"
+        },
+        {
+          "id": "D",
+          "text": "The AI is final"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "ELSEA example 3 (Topic 8).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-73",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Worry on AI and wrap-up",
+      "type": "single",
+      "question": "The slide on 'Worry on AI?' raises which questions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only jobs"
+        },
+        {
+          "id": "B",
+          "text": "Whether to worry, misuse by people/corporates/governments, weaponising AI, and regulation"
+        },
+        {
+          "id": "C",
+          "text": "Only cost"
+        },
+        {
+          "id": "D",
+          "text": "Only technical speed"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Also: AI can reduce hard work so we can think and be creative.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-74",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Worry on AI and wrap-up",
+      "type": "single",
+      "question": "'AI is a fast intern, not an expert in every field' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Useful and quick, but needs checking"
+        },
+        {
+          "id": "B",
+          "text": "It replaces experts"
+        },
+        {
+          "id": "C",
+          "text": "It knows everything"
+        },
+        {
+          "id": "D",
+          "text": "It is useless"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From '5 things to remember'.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l8-75",
+      "set": "Lecture 8 (Responsible AI, Humble AI)",
+      "lecture": "L8",
+      "pdf": "8_AI_ResponsibleDeepfakesHumbleAI.pdf",
+      "topic": "Worry on AI and wrap-up",
+      "type": "single",
+      "question": "The closing message of Lecture 8 is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check first, then share"
+        },
+        {
+          "id": "B",
+          "text": "Share first"
+        },
+        {
+          "id": "C",
+          "text": "Trust AI fully"
+        },
+        {
+          "id": "D",
+          "text": "Never use AI"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Be humble, be curious, and do use it.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    }
+  ]
+}

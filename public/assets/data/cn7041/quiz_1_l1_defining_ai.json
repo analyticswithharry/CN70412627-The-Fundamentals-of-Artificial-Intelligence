@@ -1,302 +1,338 @@
-[
-  {
-    "id": "q1-01",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "Defining AI",
-    "type": "multiple",
-    "question": "Which statements match the lecture's definition of AI?",
-    "options": [
-      {
-        "id": "A",
-        "text": "AI is the field of building computer systems that perform tasks associated with intelligence."
-      },
-      {
-        "id": "B",
-        "text": "AI means ChatGPT."
-      },
-      {
-        "id": "C",
-        "text": "AI only means Machine Learning."
-      },
-      {
-        "id": "D",
-        "text": "AI tasks can include learning, reasoning, perception and language."
-      }
-    ],
-    "answer": ["A", "D"],
-    "explanation": "A and D. This is the OECD / EU AI Act style definition. ChatGPT is one product; ML is one part of AI.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-02",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "Machine learning",
-    "type": "multiple",
-    "question": "In 'machine learning', what does the word 'machine' mainly mean?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Only physical hardware, such as a computer or a phone"
-      },
-      {
-        "id": "B",
-        "text": "The software, models and algorithms that learn from data"
-      },
-      {
-        "id": "C",
-        "text": "A factory robot"
-      },
-      {
-        "id": "D",
-        "text": "Only a supercomputer"
-      }
-    ],
-    "answer": ["B"],
-    "explanation": "B only. The software and models do the learning; the same model can run on a phone, laptop or cloud.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-03",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "Digital vs AI",
-    "type": "multiple",
-    "question": "A council replaces parking machines with a pay-by-phone app. Which statements are TRUE?",
-    "options": [
-      {
-        "id": "A",
-        "text": "The app is digital."
-      },
-      {
-        "id": "B",
-        "text": "The app is AI because it runs on a smartphone."
-      },
-      {
-        "id": "C",
-        "text": "Calculating the price (time x rate) is ordinary software."
-      },
-      {
-        "id": "D",
-        "text": "If the app uses a camera to read number plates automatically, that part is AI."
-      }
-    ],
-    "answer": ["A", "C", "D"],
-    "explanation": "A, C, D. Digital is not the same as AI. Price = time x rate is a fixed rule; reading plates is image recognition (AI).",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-04",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "Digital vs automated vs AI",
-    "type": "multiple",
-    "question": "Which of these are AI?",
-    "options": [
-      {
-        "id": "A",
-        "text": "A calculator"
-      },
-      {
-        "id": "B",
-        "text": "A CGPA program that uses if/else to give grades A, B, C ..."
-      },
-      {
-        "id": "C",
-        "text": "A parking app that calculates price = time x rate"
-      },
-      {
-        "id": "D",
-        "text": "An electric kettle that switches off when the water boils"
-      }
-    ],
-    "answer": [],
-    "explanation": "None of them. Fixed rules or simple automation. Digital is not automated, and automated is not AI.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-05",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "Rule-based AI",
-    "type": "multiple",
-    "question": "Which statements about IF-THEN rules are TRUE?",
-    "options": [
-      {
-        "id": "A",
-        "text": "All IF-THEN code is AI."
-      },
-      {
-        "id": "B",
-        "text": "IF-THEN rules that capture expert knowledge and reason to reach conclusions can be rule-based AI (an expert system)."
-      },
-      {
-        "id": "C",
-        "text": "IF-THEN code that just applies a fixed policy (e.g., tax bands) is ordinary software."
-      },
-      {
-        "id": "D",
-        "text": "Rule-based AI learns new rules by itself from experience."
-      }
-    ],
-    "answer": ["B", "C"],
-    "explanation": "B and C. Most IF-THEN code is ordinary software. Rule-based AI does not learn; humans add rules.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-06",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "EU AI Act",
-    "type": "multiple",
-    "question": "EU AI Act, Recital 12: a system where humans wrote every rule, and the computer only executes those rules automatically, is ...",
-    "options": [
-      {
-        "id": "A",
-        "text": "not covered by the definition of an 'AI system'."
-      },
-      {
-        "id": "B",
-        "text": "always a high-risk AI system."
-      },
-      {
-        "id": "C",
-        "text": "Machine Learning."
-      },
-      {
-        "id": "D",
-        "text": "Deep Learning."
-      }
-    ],
-    "answer": ["A"],
-    "explanation": "A only. Recital 12 excludes systems based on rules defined solely by natural persons.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-07",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "Expert systems",
-    "type": "multiple",
-    "question": "A medical expert system uses the rule 'IF fever AND sore throat -> possible infection'. A new disease appears (like COVID-19). What happens?",
-    "options": [
-      {
-        "id": "A",
-        "text": "It learns the new disease by itself from new patients."
-      },
-      {
-        "id": "B",
-        "text": "It may fail, because no rule covers the new disease."
-      },
-      {
-        "id": "C",
-        "text": "Humans must add new rules."
-      },
-      {
-        "id": "D",
-        "text": "It automatically becomes a Machine Learning system."
-      }
-    ],
-    "answer": ["B", "C"],
-    "explanation": "B and C. No rule means no answer or a wrong answer; only humans can update the rules.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-08",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "AI vs ML",
-    "type": "multiple",
-    "question": "Which statements are TRUE?",
-    "options": [
-      {
-        "id": "A",
-        "text": "AI is not equal to ML. AI is broader than ML."
-      },
-      {
-        "id": "B",
-        "text": "All AI learns from data."
-      },
-      {
-        "id": "C",
-        "text": "AI also includes rules, reasoning, search and planning."
-      },
-      {
-        "id": "D",
-        "text": "ML is a major approach within AI."
-      }
-    ],
-    "answer": ["A", "C", "D"],
-    "explanation": "A, C, D. Rule-based AI does not learn from data, so B is false.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-09",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "AI family",
-    "type": "multiple",
-    "question": "About the AI family (AI -> ML -> DL -> GenAI -> LLM), which are TRUE?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Deep Learning is a type of ML that uses multi-layer neural networks."
-      },
-      {
-        "id": "B",
-        "text": "ML is a subset of Deep Learning."
-      },
-      {
-        "id": "C",
-        "text": "LLMs are generative models designed mainly for language."
-      },
-      {
-        "id": "D",
-        "text": "Generative AI creates new content, such as text, images or code."
-      }
-    ],
-    "answer": ["A", "C", "D"],
-    "explanation": "A, C, D. It is the other way round: DL is a subset of ML.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  },
-  {
-    "id": "q1-10",
-    "set": "Quiz 1",
-    "lecture": "L1",
-    "topic": "AI capabilities",
-    "type": "multiple",
-    "question": "Which capability-example pairs are correctly matched?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Learning - Netflix learns what you like"
-      },
-      {
-        "id": "B",
-        "text": "Perception - face unlock on your phone"
-      },
-      {
-        "id": "C",
-        "text": "Problem solving - Google Maps finds the fastest route"
-      },
-      {
-        "id": "D",
-        "text": "Language - a calculator adds two numbers"
-      }
-    ],
-    "answer": ["A", "B", "C"],
-    "explanation": "A, B, C. A calculator does not understand language and is not AI.",
-    "origin": "quiz",
-    "instruction": "Choose ALL correct answers. There may be none."
-  }
-]
+{
+  "title": "Quiz 1 - Defining AI",
+  "group": "Earlier practice",
+  "description": "AI vs ML, rule-based AI, expert systems and the EU AI Act definition.",
+  "order": 200,
+  "questions": [
+    {
+      "id": "q1-01",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "Defining AI",
+      "type": "multiple",
+      "question": "Which statements match the lecture's definition of AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI is the field of building computer systems that perform tasks associated with intelligence."
+        },
+        {
+          "id": "B",
+          "text": "AI means ChatGPT."
+        },
+        {
+          "id": "C",
+          "text": "AI only means Machine Learning."
+        },
+        {
+          "id": "D",
+          "text": "AI tasks can include learning, reasoning, perception and language."
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "A and D. This is the OECD / EU AI Act style definition. ChatGPT is one product; ML is one part of AI.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-02",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "Machine learning",
+      "type": "multiple",
+      "question": "In 'machine learning', what does the word 'machine' mainly mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only physical hardware, such as a computer or a phone"
+        },
+        {
+          "id": "B",
+          "text": "The software, models and algorithms that learn from data"
+        },
+        {
+          "id": "C",
+          "text": "A factory robot"
+        },
+        {
+          "id": "D",
+          "text": "Only a supercomputer"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "B only. The software and models do the learning; the same model can run on a phone, laptop or cloud.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-03",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "Digital vs AI",
+      "type": "multiple",
+      "question": "A council replaces parking machines with a pay-by-phone app. Which statements are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The app is digital."
+        },
+        {
+          "id": "B",
+          "text": "The app is AI because it runs on a smartphone."
+        },
+        {
+          "id": "C",
+          "text": "Calculating the price (time x rate) is ordinary software."
+        },
+        {
+          "id": "D",
+          "text": "If the app uses a camera to read number plates automatically, that part is AI."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "A, C, D. Digital is not the same as AI. Price = time x rate is a fixed rule; reading plates is image recognition (AI).",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-04",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "Digital vs automated vs AI",
+      "type": "multiple",
+      "question": "Which of these are AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A calculator"
+        },
+        {
+          "id": "B",
+          "text": "A CGPA program that uses if/else to give grades A, B, C ..."
+        },
+        {
+          "id": "C",
+          "text": "A parking app that calculates price = time x rate"
+        },
+        {
+          "id": "D",
+          "text": "An electric kettle that switches off when the water boils"
+        }
+      ],
+      "answer": [],
+      "explanation": "None of them. Fixed rules or simple automation. Digital is not automated, and automated is not AI.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-05",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "Rule-based AI",
+      "type": "multiple",
+      "question": "Which statements about IF-THEN rules are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All IF-THEN code is AI."
+        },
+        {
+          "id": "B",
+          "text": "IF-THEN rules that capture expert knowledge and reason to reach conclusions can be rule-based AI (an expert system)."
+        },
+        {
+          "id": "C",
+          "text": "IF-THEN code that just applies a fixed policy (e.g., tax bands) is ordinary software."
+        },
+        {
+          "id": "D",
+          "text": "Rule-based AI learns new rules by itself from experience."
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "B and C. Most IF-THEN code is ordinary software. Rule-based AI does not learn; humans add rules.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-06",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "EU AI Act",
+      "type": "multiple",
+      "question": "EU AI Act, Recital 12: a system where humans wrote every rule, and the computer only executes those rules automatically, is ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "not covered by the definition of an 'AI system'."
+        },
+        {
+          "id": "B",
+          "text": "always a high-risk AI system."
+        },
+        {
+          "id": "C",
+          "text": "Machine Learning."
+        },
+        {
+          "id": "D",
+          "text": "Deep Learning."
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "A only. Recital 12 excludes systems based on rules defined solely by natural persons.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-07",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "Expert systems",
+      "type": "multiple",
+      "question": "A medical expert system uses the rule 'IF fever AND sore throat -> possible infection'. A new disease appears (like COVID-19). What happens?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It learns the new disease by itself from new patients."
+        },
+        {
+          "id": "B",
+          "text": "It may fail, because no rule covers the new disease."
+        },
+        {
+          "id": "C",
+          "text": "Humans must add new rules."
+        },
+        {
+          "id": "D",
+          "text": "It automatically becomes a Machine Learning system."
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "B and C. No rule means no answer or a wrong answer; only humans can update the rules.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-08",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "AI vs ML",
+      "type": "multiple",
+      "question": "Which statements are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI is not equal to ML. AI is broader than ML."
+        },
+        {
+          "id": "B",
+          "text": "All AI learns from data."
+        },
+        {
+          "id": "C",
+          "text": "AI also includes rules, reasoning, search and planning."
+        },
+        {
+          "id": "D",
+          "text": "ML is a major approach within AI."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "A, C, D. Rule-based AI does not learn from data, so B is false.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-09",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "AI family",
+      "type": "multiple",
+      "question": "About the AI family (AI -> ML -> DL -> GenAI -> LLM), which are TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deep Learning is a type of ML that uses multi-layer neural networks."
+        },
+        {
+          "id": "B",
+          "text": "ML is a subset of Deep Learning."
+        },
+        {
+          "id": "C",
+          "text": "LLMs are generative models designed mainly for language."
+        },
+        {
+          "id": "D",
+          "text": "Generative AI creates new content, such as text, images or code."
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "A, C, D. It is the other way round: DL is a subset of ML.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    },
+    {
+      "id": "q1-10",
+      "set": "Quiz 1",
+      "lecture": "L1",
+      "topic": "AI capabilities",
+      "type": "multiple",
+      "question": "Which capability-example pairs are correctly matched?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Learning - Netflix learns what you like"
+        },
+        {
+          "id": "B",
+          "text": "Perception - face unlock on your phone"
+        },
+        {
+          "id": "C",
+          "text": "Problem solving - Google Maps finds the fastest route"
+        },
+        {
+          "id": "D",
+          "text": "Language - a calculator adds two numbers"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "A, B, C. A calculator does not understand language and is not AI.",
+      "origin": "quiz",
+      "instruction": "Choose ALL correct answers. There may be none."
+    }
+  ],
+  "chip": "L1"
+}

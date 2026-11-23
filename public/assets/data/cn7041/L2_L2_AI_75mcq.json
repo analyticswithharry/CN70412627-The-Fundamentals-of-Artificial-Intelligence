@@ -1,0 +1,2543 @@
+{
+  "course": "CN7041 The Fundamentals of Artificial Intelligence",
+  "lecture": "L2",
+  "pdf": "L2_AI.pdf",
+  "title": "AI vs Human Intelligence",
+  "total": 75,
+  "questions": [
+    {
+      "id": "l2-01",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "single",
+      "question": "Which best matches the AI definition used in Lecture 2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only systems that think exactly like humans"
+        },
+        {
+          "id": "B",
+          "text": "Systems that perform tasks associated with intelligent behaviour, such as learning, reasoning, perception and language"
+        },
+        {
+          "id": "C",
+          "text": "Only systems that use neural networks"
+        },
+        {
+          "id": "D",
+          "text": "Any software that runs on a computer"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "The OECD / EU AI Act style definition: tasks associated with intelligent behaviour.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-02",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "single",
+      "question": "What does 'Digital ≠ Automated ≠ AI' tell us?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automation always needs learning"
+        },
+        {
+          "id": "B",
+          "text": "A system can be digital or automated without being AI"
+        },
+        {
+          "id": "C",
+          "text": "AI and automation are the same thing"
+        },
+        {
+          "id": "D",
+          "text": "All digital systems are AI"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Running on a computer or switching automatically does not make something AI.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-03",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "single",
+      "question": "What is the difference between rule-based AI and learning-based AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule-based AI uses neural networks"
+        },
+        {
+          "id": "B",
+          "text": "They are the same"
+        },
+        {
+          "id": "C",
+          "text": "Rule-based AI learns from data; learning-based AI uses fixed rules"
+        },
+        {
+          "id": "D",
+          "text": "Rule-based AI follows rules written by humans; learning-based AI learns patterns from data"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Rule-based AI does not learn; learning-based AI (ML) does.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-04",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "single",
+      "question": "Does AI always learn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, AI never learns"
+        },
+        {
+          "id": "B",
+          "text": "Yes, but only after deployment"
+        },
+        {
+          "id": "C",
+          "text": "No. AI is broader than ML, and some AI is rule-based"
+        },
+        {
+          "id": "D",
+          "text": "Yes, all AI learns from data"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "AI is not equal to ML.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-05",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "multiple",
+      "question": "Which of these are AI approaches that are not ML (as listed in the lecture)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Planning"
+        },
+        {
+          "id": "B",
+          "text": "Supervised learning from labelled data"
+        },
+        {
+          "id": "C",
+          "text": "Search"
+        },
+        {
+          "id": "D",
+          "text": "Reasoning"
+        },
+        {
+          "id": "E",
+          "text": "Rules"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "AI also includes rules, reasoning, search, planning and knowledge representation.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-06",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "single",
+      "question": "How does the lecture describe LLMs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Language-focused generative models, although many are multimodal"
+        },
+        {
+          "id": "B",
+          "text": "Always text-only"
+        },
+        {
+          "id": "C",
+          "text": "Rule-based expert systems"
+        },
+        {
+          "id": "D",
+          "text": "The same thing as AGI"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Many LLMs also handle images and audio.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-07",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "single",
+      "question": "Narrow (weak) AI is best described as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI with consciousness"
+        },
+        {
+          "id": "B",
+          "text": "AI built for specific tasks"
+        },
+        {
+          "id": "C",
+          "text": "AI that is poor quality"
+        },
+        {
+          "id": "D",
+          "text": "AI that matches humans in every task"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "General/strong AI would match humans broadly; narrow AI is task-specific.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-08",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Defining AI",
+      "type": "single",
+      "question": "Which statement about 'No single AI system does all of these' (the AI capabilities) fits the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only rule-based systems do all of them"
+        },
+        {
+          "id": "B",
+          "text": "All current AI is AGI"
+        },
+        {
+          "id": "C",
+          "text": "Every AI system learns, reasons, perceives and speaks"
+        },
+        {
+          "id": "D",
+          "text": "No single AI system does all the capabilities equally well"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The slide states that no single AI system does all of these.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-09",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "single",
+      "question": "Sternberg defined intelligence as the ability to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Learn from experience and adapt to, shape and select environments"
+        },
+        {
+          "id": "B",
+          "text": "Store large amounts of data"
+        },
+        {
+          "id": "C",
+          "text": "Calculate faster than a computer"
+        },
+        {
+          "id": "D",
+          "text": "Win games against humans"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "A psychologist's definition, quoted in the lecture.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-10",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "single",
+      "question": "Is there a single universally agreed definition of intelligence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, the Turing definition"
+        },
+        {
+          "id": "B",
+          "text": "Yes, the OECD definition"
+        },
+        {
+          "id": "C",
+          "text": "Yes, Sternberg's definition"
+        },
+        {
+          "id": "D",
+          "text": "No"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The lecture states there is no single universally agreed definition.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-11",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "single",
+      "question": "The AI researcher quoted in the lecture says the fundamental problem is that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI is too slow"
+        },
+        {
+          "id": "B",
+          "text": "Computers cannot store data"
+        },
+        {
+          "id": "C",
+          "text": "Humans refuse to use AI"
+        },
+        {
+          "id": "D",
+          "text": "Nobody really knows what intelligence is, especially for artificial systems different from humans"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The quote highlights the lack of an agreed definition.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-12",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "single",
+      "question": "Why is it called 'artificial' intelligence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because it only works online"
+        },
+        {
+          "id": "B",
+          "text": "Because it is created by humans, not naturally occurring or biological"
+        },
+        {
+          "id": "C",
+          "text": "Because it is fake and useless"
+        },
+        {
+          "id": "D",
+          "text": "Because it copies the human brain exactly"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "It does not need to work like the human brain.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-13",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "single",
+      "question": "Does AI need to work like the human brain to count as intelligent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, it must be biological"
+        },
+        {
+          "id": "B",
+          "text": "Yes, it must copy neurons exactly"
+        },
+        {
+          "id": "C",
+          "text": "Yes, it must be conscious"
+        },
+        {
+          "id": "D",
+          "text": "No, it only needs to perform tasks that normally need human intelligence"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Artificial intelligence performs tasks associated with intelligence by its own methods.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-14",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "multiple",
+      "question": "Which are the four kinds of intelligence listed in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Creative"
+        },
+        {
+          "id": "B",
+          "text": "Emotional"
+        },
+        {
+          "id": "C",
+          "text": "Physical"
+        },
+        {
+          "id": "D",
+          "text": "Analytical"
+        },
+        {
+          "id": "E",
+          "text": "Practical"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "Analytical, creative, practical and emotional.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-15",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "single",
+      "question": "On emotional-intelligence tests, how did AI compare with humans in the cited study?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI scored 100%, humans 50%"
+        },
+        {
+          "id": "B",
+          "text": "Both scored 81%"
+        },
+        {
+          "id": "C",
+          "text": "AI scored 56% versus humans' 81%"
+        },
+        {
+          "id": "D",
+          "text": "AI scored 81% versus humans' 56%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Large language models were proficient at solving and creating EI tests.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-16",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "single",
+      "question": "'Recognises emotion well on tests ≠ feels emotion' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI is always wrong about emotions"
+        },
+        {
+          "id": "B",
+          "text": "AI feels emotions better than humans"
+        },
+        {
+          "id": "C",
+          "text": "AI cannot recognise emotions at all"
+        },
+        {
+          "id": "D",
+          "text": "There is no evidence that AI experiences emotions, even if it scores well on tests"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Recognition is not the same as feeling.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-17",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "What is intelligence?",
+      "type": "multiple",
+      "question": "Do LLMs have an Emotional Quotient? Choose the answers the lecture marks correct.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes - they understand and feel emotions like humans"
+        },
+        {
+          "id": "B",
+          "text": "No - no evidence they experience emotions, only simulate them"
+        },
+        {
+          "id": "C",
+          "text": "Yes - they can recognise and generate emotional content"
+        },
+        {
+          "id": "D",
+          "text": "No - they are purely rule-based systems"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "Both b) and c) were marked correct on the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-18",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Which describes AI intelligence 'so far' in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A biological brain"
+        },
+        {
+          "id": "B",
+          "text": "Algorithms plus computing; powerful but uneven"
+        },
+        {
+          "id": "C",
+          "text": "Fully general intelligence"
+        },
+        {
+          "id": "D",
+          "text": "Broad, adaptable and conscious"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Human/animal intelligence is biological and broad; AI is powerful but uneven.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-19",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "How do humans learn compared with AI (Learning row of the table)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both learn continuously from every chat"
+        },
+        {
+          "id": "B",
+          "text": "Humans need millions of examples; AI needs a few"
+        },
+        {
+          "id": "C",
+          "text": "Humans learn from experience, often from a few examples, all life long; AI is trained on large datasets and is then mostly fixed"
+        },
+        {
+          "id": "D",
+          "text": "Humans are fixed after school; AI learns all life long"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "AI needs much more data and does not keep learning by itself.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-20",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Where does AI still slip in reasoning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It cannot follow rules"
+        },
+        {
+          "id": "B",
+          "text": "It always reasons perfectly"
+        },
+        {
+          "id": "C",
+          "text": "It only fails on arithmetic"
+        },
+        {
+          "id": "D",
+          "text": "It can be confidently wrong and is weak on commonsense"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the capability table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-21",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Where does AI still slip in perception?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It can be fooled by small changes and struggles in new conditions"
+        },
+        {
+          "id": "B",
+          "text": "It cannot process images"
+        },
+        {
+          "id": "C",
+          "text": "It cannot see colours"
+        },
+        {
+          "id": "D",
+          "text": "It only works with sound"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the capability table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-22",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Where does AI still slip in language?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It cannot produce sentences"
+        },
+        {
+          "id": "B",
+          "text": "It understands meaning like humans"
+        },
+        {
+          "id": "C",
+          "text": "It can sound right but be wrong (hallucination)"
+        },
+        {
+          "id": "D",
+          "text": "It always cites real sources"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the capability table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-23",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "What does Moravec's paradox say?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Humans find chess easier than walking"
+        },
+        {
+          "id": "B",
+          "text": "Tasks hard for humans (chess, maths) can be easy for AI, while tasks easy for humans (walking on rough ground, folding a shirt) can be hard for AI"
+        },
+        {
+          "id": "C",
+          "text": "Hard tasks are always hard for AI"
+        },
+        {
+          "id": "D",
+          "text": "AI finds physical tasks easy"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "This is one reason AI ability is jagged.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-24",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Why are seeing and moving easy for us but hard for AI, according to the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are simple mathematics"
+        },
+        {
+          "id": "B",
+          "text": "They need no processing"
+        },
+        {
+          "id": "C",
+          "text": "Humans have faster CPUs"
+        },
+        {
+          "id": "D",
+          "text": "They took millions of years of evolution, and we do them without noticing the difficulty"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Moravec's explanation.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-25",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Which is harder for AI: beating a chess champion or folding a shirt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither is hard"
+        },
+        {
+          "id": "B",
+          "text": "Both are equally hard"
+        },
+        {
+          "id": "C",
+          "text": "Beating a chess champion"
+        },
+        {
+          "id": "D",
+          "text": "Folding a shirt"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Moravec's paradox.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-26",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Moravec's paradox is linked to which AI property?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Overfitting"
+        },
+        {
+          "id": "B",
+          "text": "Data leakage"
+        },
+        {
+          "id": "C",
+          "text": "Jagged ability: superhuman at some tasks, weak at others"
+        },
+        {
+          "id": "D",
+          "text": "Consciousness"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "The lecture says it is one reason AI ability is jagged.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-27",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "How many examples can a child need to learn 'cat', compared with AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Millions, versus a few for AI"
+        },
+        {
+          "id": "B",
+          "text": "A few examples, versus often millions for AI"
+        },
+        {
+          "id": "C",
+          "text": "None for both"
+        },
+        {
+          "id": "D",
+          "text": "The same number"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Lake et al. (2017) is cited.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-28",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "Roughly how much power does the human brain use?",
+      "options": [
+        {
+          "id": "A",
+          "text": "About 20 Watts"
+        },
+        {
+          "id": "B",
+          "text": "About 20,000 Watts"
+        },
+        {
+          "id": "C",
+          "text": "About 200 Watts"
+        },
+        {
+          "id": "D",
+          "text": "About 2 Watts"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Large AI models need large computing infrastructure.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-29",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Human vs AI",
+      "type": "single",
+      "question": "How does the lecture describe the computing needs of large AI models?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They need no computing"
+        },
+        {
+          "id": "B",
+          "text": "They run on 20 Watts"
+        },
+        {
+          "id": "C",
+          "text": "They run only on phones"
+        },
+        {
+          "id": "D",
+          "text": "They need large computing infrastructure"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Contrast with the brain's ~20 Watts.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-30",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "single",
+      "question": "What is generalisation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Labelling data by hand"
+        },
+        {
+          "id": "B",
+          "text": "Applying learned patterns to new, unseen examples"
+        },
+        {
+          "id": "C",
+          "text": "Memorising training examples"
+        },
+        {
+          "id": "D",
+          "text": "Deleting old data"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Used in the cat recognition example.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-31",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "single",
+      "question": "In deep learning, where do features come from (cat vs dog example)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are fixed by the hardware"
+        },
+        {
+          "id": "B",
+          "text": "Humans always hand-code them"
+        },
+        {
+          "id": "C",
+          "text": "They are learned from the data, not hand-coded by humans"
+        },
+        {
+          "id": "D",
+          "text": "They are copied from the internet"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "The model learns ears, tail, whiskers etc.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-32",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "single",
+      "question": "Which statement about accuracy fits the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No AI is 100% accurate"
+        },
+        {
+          "id": "B",
+          "text": "Rule-based AI is always 100% accurate"
+        },
+        {
+          "id": "C",
+          "text": "Good AI is always 100% accurate"
+        },
+        {
+          "id": "D",
+          "text": "Deep learning is always 100% accurate"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "'Like humans, AI can be wrong.'",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-33",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "single",
+      "question": "Can AI learn bad behaviour, like humans learning poor habits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, if trained on biased or poor-quality data it may replicate bad behaviour"
+        },
+        {
+          "id": "B",
+          "text": "Yes, but it corrects itself automatically without retraining"
+        },
+        {
+          "id": "C",
+          "text": "No, AI is only rule-based"
+        },
+        {
+          "id": "D",
+          "text": "No, AI always behaves correctly"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Slide quiz answer b).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-34",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "single",
+      "question": "Do deployed models usually keep learning from every interaction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, always"
+        },
+        {
+          "id": "B",
+          "text": "Yes, they update every second"
+        },
+        {
+          "id": "C",
+          "text": "No, they mainly learn during training and usually do not permanently learn from each interaction"
+        },
+        {
+          "id": "D",
+          "text": "Only rule-based models do"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Humans learn continuously; AI learns mainly during training.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-35",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "single",
+      "question": "What can current AI do regarding self-checking?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reflect on itself exactly like a human"
+        },
+        {
+          "id": "B",
+          "text": "Permanently improve itself every chat"
+        },
+        {
+          "id": "C",
+          "text": "Never correct itself"
+        },
+        {
+          "id": "D",
+          "text": "Check and correct its own answer within one conversation, but this is not human-like self-reflection"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Reasoning models do this before they reply.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-36",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "single",
+      "question": "'Self-correction ≠ ...'",
+      "options": [
+        {
+          "id": "A",
+          "text": "self-awareness"
+        },
+        {
+          "id": "B",
+          "text": "intelligence"
+        },
+        {
+          "id": "C",
+          "text": "accuracy"
+        },
+        {
+          "id": "D",
+          "text": "training"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Self-correction is not self-awareness.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-37",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "How AI intelligence works",
+      "type": "multiple",
+      "question": "To improve permanently, a model needs which of these?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Other human intervention"
+        },
+        {
+          "id": "B",
+          "text": "Fine-tuning"
+        },
+        {
+          "id": "C",
+          "text": "Retraining"
+        },
+        {
+          "id": "D",
+          "text": "Simply being asked the same question again"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Without outside feedback its self-corrections are not always reliable.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-38",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "What is consciousness, as defined in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Following rules"
+        },
+        {
+          "id": "B",
+          "text": "Passing a test"
+        },
+        {
+          "id": "C",
+          "text": "Processing data quickly"
+        },
+        {
+          "id": "D",
+          "text": "Having subjective experiences, like feeling pain or seeing red"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "AI can talk about feelings but that is not experiencing them.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-39",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "'Talking about a feeling ≠ ...'",
+      "options": [
+        {
+          "id": "A",
+          "text": "experiencing it"
+        },
+        {
+          "id": "B",
+          "text": "remembering it"
+        },
+        {
+          "id": "C",
+          "text": "calculating it"
+        },
+        {
+          "id": "D",
+          "text": "learning it"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "AI can talk about feelings.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-40",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "What does the lecture say about evidence for consciousness in current AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strong proof it is conscious"
+        },
+        {
+          "id": "B",
+          "text": "Scientists all agree it is conscious"
+        },
+        {
+          "id": "C",
+          "text": "No established evidence of consciousness or self-awareness"
+        },
+        {
+          "id": "D",
+          "text": "It is proven conscious in 2025"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Scientists still disagree on how to test consciousness.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-41",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "In Searle's Chinese Room, what is the central question?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Does correct output prove genuine understanding?"
+        },
+        {
+          "id": "B",
+          "text": "Is AI faster than humans?"
+        },
+        {
+          "id": "C",
+          "text": "Can rules be written down?"
+        },
+        {
+          "id": "D",
+          "text": "Can computers speak Chinese?"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The person follows a rulebook without understanding Chinese.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-42",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "In the Chinese Room, syntax and semantics refer to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Syntax = meaning; semantics = rules"
+        },
+        {
+          "id": "B",
+          "text": "Syntax = the rules; semantics = the meaning"
+        },
+        {
+          "id": "C",
+          "text": "Both mean hardware"
+        },
+        {
+          "id": "D",
+          "text": "Both mean data"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Following symbol rules may not give understanding.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-43",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "What is the Systems Reply?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Understanding may belong to the whole system (person, rulebook, stored information), not just the person"
+        },
+        {
+          "id": "B",
+          "text": "The rulebook alone understands"
+        },
+        {
+          "id": "C",
+          "text": "The person understands Chinese"
+        },
+        {
+          "id": "D",
+          "text": "Understanding is impossible"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "So where does understanding live?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-44",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "Who proposed the Chinese Room argument?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mitchell (1997)"
+        },
+        {
+          "id": "B",
+          "text": "Moravec (1988)"
+        },
+        {
+          "id": "C",
+          "text": "Sternberg (2012)"
+        },
+        {
+          "id": "D",
+          "text": "Searle (1980)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Searle, 'Minds, brains, and programs'.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-45",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "What does the head of Microsoft AI warn is the real danger?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI taking all jobs"
+        },
+        {
+          "id": "B",
+          "text": "AI being too slow"
+        },
+        {
+          "id": "C",
+          "text": "'Seemingly Conscious AI'"
+        },
+        {
+          "id": "D",
+          "text": "AI becoming conscious next year"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "People may believe their AI friend is conscious.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-46",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "What is the risk of 'Seemingly Conscious AI'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI will actually become conscious"
+        },
+        {
+          "id": "B",
+          "text": "Millions of users may believe their AI friend or partner is conscious, when it is only mimicry and role-play"
+        },
+        {
+          "id": "C",
+          "text": "AI will stop working"
+        },
+        {
+          "id": "D",
+          "text": "AI will refuse commands"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "There is no friend there, only mimicry.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-47",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "On creativity tests, how did AI compare with humans?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI beat the average human, but the most creative humans beat AI"
+        },
+        {
+          "id": "B",
+          "text": "AI beat all humans"
+        },
+        {
+          "id": "C",
+          "text": "Humans beat AI at every level"
+        },
+        {
+          "id": "D",
+          "text": "AI never scored above zero"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the University of Toronto-related study cited.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-48",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "Who did AlphaGo play when it made 'Move 37' (2016)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Garry Kasparov"
+        },
+        {
+          "id": "B",
+          "text": "Demis Hassabis"
+        },
+        {
+          "id": "C",
+          "text": "Lee Sedol"
+        },
+        {
+          "id": "D",
+          "text": "Magnus Carlsen"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "A highly unusual move; AlphaGo went on to win.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-49",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "Was Move 37 creative, according to the lecture's reasoning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Definitely creative and conscious"
+        },
+        {
+          "id": "B",
+          "text": "Definitely not creative"
+        },
+        {
+          "id": "C",
+          "text": "New/unusual and valuable suggests perhaps yes, but there is no evidence of intention or conscious experience"
+        },
+        {
+          "id": "D",
+          "text": "Just a bug"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Novelty + value versus intention + experience.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-50",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Consciousness and creativity",
+      "type": "single",
+      "question": "Which question goes with AlphaGo in the lecture's '2 big questions'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Is AI conscious?"
+        },
+        {
+          "id": "B",
+          "text": "Does correct output prove understanding?"
+        },
+        {
+          "id": "C",
+          "text": "Can AI learn to walk?"
+        },
+        {
+          "id": "D",
+          "text": "Does novel output prove creativity?"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The Chinese Room asks whether successful output proves understanding.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-51",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "multiple",
+      "question": "AI tends to excel at which of these?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Speed"
+        },
+        {
+          "id": "B",
+          "text": "Pattern detection"
+        },
+        {
+          "id": "C",
+          "text": "Specialised tasks"
+        },
+        {
+          "id": "D",
+          "text": "Scale"
+        },
+        {
+          "id": "E",
+          "text": "Lived experience"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Humans excel at context, broad adaptation, lived experience and judgement.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-52",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "multiple",
+      "question": "Humans tend to excel at which of these?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Judgement"
+        },
+        {
+          "id": "B",
+          "text": "Broad adaptation"
+        },
+        {
+          "id": "C",
+          "text": "Raw speed at scale"
+        },
+        {
+          "id": "D",
+          "text": "Context"
+        },
+        {
+          "id": "E",
+          "text": "Lived experience"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "Neither is simply more intelligent; strengths differ.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-53",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "Which statement does the lecture make about 'more intelligent'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI is more intelligent than humans"
+        },
+        {
+          "id": "B",
+          "text": "Humans are more intelligent than AI"
+        },
+        {
+          "id": "C",
+          "text": "Neither is simply more intelligent; their strengths differ"
+        },
+        {
+          "id": "D",
+          "text": "Intelligence is a single number"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Human + AI used wisely.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-54",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "In the comparison table, feeling emotions and genuine empathy is rated how for AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Good"
+        },
+        {
+          "id": "B",
+          "text": "Very good"
+        },
+        {
+          "id": "C",
+          "text": "About none (no evidence)"
+        },
+        {
+          "id": "D",
+          "text": "Excellent"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Humans are rated excellent.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-55",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "In the table, adapting to brand-new situations is rated how for AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Good"
+        },
+        {
+          "id": "B",
+          "text": "Very good"
+        },
+        {
+          "id": "C",
+          "text": "Very limited"
+        },
+        {
+          "id": "D",
+          "text": "Excellent"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Humans are rated excellent.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-56",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "Everyday common sense for AI is described as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perfect"
+        },
+        {
+          "id": "B",
+          "text": "Excellent"
+        },
+        {
+          "id": "C",
+          "text": "Uneven (jagged)"
+        },
+        {
+          "id": "D",
+          "text": "Absent"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Stanford AI Index 2026 is cited.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-57",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "According to the Stanford AI Index 2026 cited in the lecture, coding scores rose:",
+      "options": [
+        {
+          "id": "A",
+          "text": "From 10% to 20%"
+        },
+        {
+          "id": "B",
+          "text": "Not at all"
+        },
+        {
+          "id": "C",
+          "text": "From 90% to 60%"
+        },
+        {
+          "id": "D",
+          "text": "From about 60% to near 100% in one year"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "AI capability is accelerating.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-58",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "According to the cited report, what share of organisations use AI?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28%"
+        },
+        {
+          "id": "B",
+          "text": "8%"
+        },
+        {
+          "id": "C",
+          "text": "48%"
+        },
+        {
+          "id": "D",
+          "text": "88%"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Also 4 in 5 students use AI.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-59",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "multiple",
+      "question": "Which are listed as places where AI can struggle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Robustness"
+        },
+        {
+          "id": "B",
+          "text": "Common sense"
+        },
+        {
+          "id": "C",
+          "text": "Poor or unfamiliar data"
+        },
+        {
+          "id": "D",
+          "text": "Basic arithmetic"
+        },
+        {
+          "id": "E",
+          "text": "New situations"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Also transfer.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-60",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "A robot hand that does not know a glass is fragile illustrates:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Overfitting"
+        },
+        {
+          "id": "B",
+          "text": "Lack of commonsense"
+        },
+        {
+          "id": "C",
+          "text": "Bias"
+        },
+        {
+          "id": "D",
+          "text": "Data leakage"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Real-world knowledge is missing.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-61",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "A self-driving car trained only on sunny suburban roads struggling in snow illustrates:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perfect generalisation"
+        },
+        {
+          "id": "B",
+          "text": "A rule-based failure"
+        },
+        {
+          "id": "C",
+          "text": "Lack of electricity"
+        },
+        {
+          "id": "D",
+          "text": "Overreliance on data: poor or unrepresentative training data"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "If the data is biased, incomplete or noisy, performance is limited.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-62",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "What did the 2018 sticker experiment show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A few stickers made an image-recognition AI read a STOP sign as 'Speed Limit 45'"
+        },
+        {
+          "id": "B",
+          "text": "AI cannot read signs at all"
+        },
+        {
+          "id": "C",
+          "text": "Stickers improve AI accuracy"
+        },
+        {
+          "id": "D",
+          "text": "Humans are fooled by stickers"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Small changes can fool AI.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-63",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "What is the lesson from the STOP sign example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI is always safe"
+        },
+        {
+          "id": "B",
+          "text": "AI that works in the lab may not work everywhere; safety-critical areas need careful testing"
+        },
+        {
+          "id": "C",
+          "text": "Stickers are illegal"
+        },
+        {
+          "id": "D",
+          "text": "Only humans can read signs"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Robustness matters.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-64",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "multiple",
+      "question": "Today's self-driving cars combine which sensors, making them harder to fool?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cameras"
+        },
+        {
+          "id": "B",
+          "text": "Only a single microphone"
+        },
+        {
+          "id": "C",
+          "text": "Radar"
+        },
+        {
+          "id": "D",
+          "text": "Lidar"
+        },
+        {
+          "id": "E",
+          "text": "Maps"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Per the lecture note.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-65",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "How does the lecture describe transfer in today's foundation models?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They never transfer"
+        },
+        {
+          "id": "B",
+          "text": "They transfer much better using prompts or a little fine-tuning, but still break when a task is far from their training data"
+        },
+        {
+          "id": "C",
+          "text": "They transfer perfectly to any task"
+        },
+        {
+          "id": "D",
+          "text": "They need no training"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Older narrow models needed retraining.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-66",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "multiple",
+      "question": "Which contextual aspects does AI often struggle with?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Situational judgement"
+        },
+        {
+          "id": "B",
+          "text": "Sarcasm and humour"
+        },
+        {
+          "id": "C",
+          "text": "Spelling a word"
+        },
+        {
+          "id": "D",
+          "text": "Cultural references"
+        },
+        {
+          "id": "E",
+          "text": "Unstated context"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "Yet AI scored 81% vs humans' 56% on EI tests.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-67",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "Why is the 'black box' nature of deep learning a problem?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It improves accuracy"
+        },
+        {
+          "id": "B",
+          "text": "It makes models slower"
+        },
+        {
+          "id": "C",
+          "text": "It is hard to understand how it reaches decisions, which matters in healthcare, finance and regulation"
+        },
+        {
+          "id": "D",
+          "text": "It makes models smaller"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Good prediction ≠ understandable reasoning.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-68",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "'Good prediction ≠ ...'",
+      "options": [
+        {
+          "id": "A",
+          "text": "low cost"
+        },
+        {
+          "id": "B",
+          "text": "fast training"
+        },
+        {
+          "id": "C",
+          "text": "correct data"
+        },
+        {
+          "id": "D",
+          "text": "understandable reasoning"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Explainability and interpretability.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-69",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Strengths and failures",
+      "type": "single",
+      "question": "ELSEA in Lecture 2 includes which aspects?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only technical aspects"
+        },
+        {
+          "id": "B",
+          "text": "Only cost aspects"
+        },
+        {
+          "id": "C",
+          "text": "Only legal aspects"
+        },
+        {
+          "id": "D",
+          "text": "Ethical, Legal, Social and Environmental aspects (plus the algorithmic view discussed later)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The lecture says these return in Week 8.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-70",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Humans in the loop",
+      "type": "multiple",
+      "question": "Which are things humans provide in the AI system (the lecture's chain)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data"
+        },
+        {
+          "id": "B",
+          "text": "Goals"
+        },
+        {
+          "id": "C",
+          "text": "Accountability"
+        },
+        {
+          "id": "D",
+          "text": "Nothing; AI is fully autonomous"
+        },
+        {
+          "id": "E",
+          "text": "Checking"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Data, goals, design, checking, decisions, accountability.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l2-71",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Humans in the loop",
+      "type": "single",
+      "question": "What is automation bias?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automating all decisions"
+        },
+        {
+          "id": "B",
+          "text": "Trusting an automated recommendation even when it is wrong"
+        },
+        {
+          "id": "C",
+          "text": "A bias in the training data only"
+        },
+        {
+          "id": "D",
+          "text": "Distrusting all AI"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "GPS and healthcare examples are given.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-72",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Humans in the loop",
+      "type": "single",
+      "question": "A human in the loop (HITL) only helps if:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The human is present"
+        },
+        {
+          "id": "B",
+          "text": "The AI is fast"
+        },
+        {
+          "id": "C",
+          "text": "The human really checks"
+        },
+        {
+          "id": "D",
+          "text": "The data is large"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Good practice: show confidence, ask for reasons, train users.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-73",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Humans in the loop",
+      "type": "single",
+      "question": "In the 758-consultant GPT-4 study, what happened outside the frontier?",
+      "options": [
+        {
+          "id": "A",
+          "text": "People were always faster"
+        },
+        {
+          "id": "B",
+          "text": "People relying on AI were more likely to get the answer wrong than those working without it"
+        },
+        {
+          "id": "C",
+          "text": "Everyone improved"
+        },
+        {
+          "id": "D",
+          "text": "AI never helped anywhere"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Inside the frontier they worked faster and better.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-74",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Humans in the loop",
+      "type": "single",
+      "question": "What is the 'jagged frontier'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An invisible, uneven border around what AI can do well"
+        },
+        {
+          "id": "B",
+          "text": "The edge of the internet"
+        },
+        {
+          "id": "C",
+          "text": "A type of neural network"
+        },
+        {
+          "id": "D",
+          "text": "A map of data centres"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Two similar-looking tasks can be inside or outside it.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l2-75",
+      "set": "Lecture 2 (AI vs Human Intelligence)",
+      "lecture": "L2",
+      "pdf": "L2_AI.pdf",
+      "topic": "Humans in the loop",
+      "type": "single",
+      "question": "What is the lecture's closing message?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI should replace humans"
+        },
+        {
+          "id": "B",
+          "text": "The goal is not Human vs AI but Human + AI, used wisely"
+        },
+        {
+          "id": "C",
+          "text": "Humans should avoid AI"
+        },
+        {
+          "id": "D",
+          "text": "AI will become conscious soon"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Good AI use requires human judgement.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    }
+  ]
+}

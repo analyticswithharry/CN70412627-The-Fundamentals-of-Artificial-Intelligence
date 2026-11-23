@@ -1,0 +1,2515 @@
+{
+  "course": "CN7041 The Fundamentals of Artificial Intelligence",
+  "lecture": "L7",
+  "pdf": "7_AI26.pdf",
+  "title": "Deep Learning and Generative AI",
+  "total": 75,
+  "questions": [
+    {
+      "id": "l7-01",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Recap",
+      "type": "single",
+      "question": "In the one-neuron recap, what is the bias?",
+      "options": [
+        {
+          "id": "A",
+          "text": "How important an input is"
+        },
+        {
+          "id": "B",
+          "text": "The starting point"
+        },
+        {
+          "id": "C",
+          "text": "The error"
+        },
+        {
+          "id": "D",
+          "text": "The output"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Weights say how much each fact matters.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-02",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Recap",
+      "type": "single",
+      "question": "Which statement is TRUE? 'Bias shows how important an input is.'",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "True for ReLU only"
+        },
+        {
+          "id": "C",
+          "text": "True for deep networks only"
+        },
+        {
+          "id": "D",
+          "text": "False; that is the weight. Bias is the starting point"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Slide quiz answer.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-03",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Recap",
+      "type": "single",
+      "question": "ReLU is compared to a:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thermostat"
+        },
+        {
+          "id": "B",
+          "text": "Two-way valve"
+        },
+        {
+          "id": "C",
+          "text": "One-way tap: negative → 0, positive stays the same"
+        },
+        {
+          "id": "D",
+          "text": "Light switch"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Also like a sales bonus that is never negative.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-04",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Recap",
+      "type": "single",
+      "question": "What does 'deep' mean in deep learning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Very large data"
+        },
+        {
+          "id": "B",
+          "text": "Many inputs"
+        },
+        {
+          "id": "C",
+          "text": "Very slow training"
+        },
+        {
+          "id": "D",
+          "text": "Many hidden layers; each layer builds on the one before"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Recap slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-05",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "How does a network learn, in plain words?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memorise, copy, paste"
+        },
+        {
+          "id": "B",
+          "text": "Guess, check, adjust, repeat"
+        },
+        {
+          "id": "C",
+          "text": "Rules, data, labels"
+        },
+        {
+          "id": "D",
+          "text": "Search, plan, act"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "No magic, just many small corrections.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-06",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "multiple",
+      "question": "Which are the four steps in the learning loop?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delete the network"
+        },
+        {
+          "id": "B",
+          "text": "Check (error)"
+        },
+        {
+          "id": "C",
+          "text": "Guess (predict)"
+        },
+        {
+          "id": "D",
+          "text": "Adjust (weights)"
+        },
+        {
+          "id": "E",
+          "text": "Repeat with more examples"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Thousands of times.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-07",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Throwing paper into a bin (too short → harder; too far → softer) is an example of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adjusting a little after each miss, like a network changing weights"
+        },
+        {
+          "id": "B",
+          "text": "Random guessing"
+        },
+        {
+          "id": "C",
+          "text": "Memorising"
+        },
+        {
+          "id": "D",
+          "text": "Overfitting"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Small steps.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-08",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Real salary £25k; guesses £20k, £23k, £24.8k. What is the error after round 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "£5k too low"
+        },
+        {
+          "id": "B",
+          "text": "£2k too low"
+        },
+        {
+          "id": "C",
+          "text": "£20k"
+        },
+        {
+          "id": "D",
+          "text": "£0.2k"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Error = real − guess.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-09",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "In the salary example, after round 2 (guess £23k) the error is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "£0.2k"
+        },
+        {
+          "id": "B",
+          "text": "£25k"
+        },
+        {
+          "id": "C",
+          "text": "£5k"
+        },
+        {
+          "id": "D",
+          "text": "£2k too low"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "25 − 23.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-10",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "The error helps calculate the loss. What do gradients do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delete the error"
+        },
+        {
+          "id": "B",
+          "text": "Collect data"
+        },
+        {
+          "id": "C",
+          "text": "Guide how the weights should change"
+        },
+        {
+          "id": "D",
+          "text": "Choose the activation"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "They tell which way and roughly how much.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-11",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "In the foggy-hill analogy, what does height represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The learning rate"
+        },
+        {
+          "id": "B",
+          "text": "The data size"
+        },
+        {
+          "id": "C",
+          "text": "The loss (error)"
+        },
+        {
+          "id": "D",
+          "text": "The number of layers"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Position = the model parameters.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-12",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "The walker in the fog can feel:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The whole landscape"
+        },
+        {
+          "id": "B",
+          "text": "The slope at their feet"
+        },
+        {
+          "id": "C",
+          "text": "The map"
+        },
+        {
+          "id": "D",
+          "text": "The bottom of the hill"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Gradient = slope; descent = going down.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-13",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Gradient descent takes steps intended to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase data"
+        },
+        {
+          "id": "B",
+          "text": "Reduce the loss"
+        },
+        {
+          "id": "C",
+          "text": "Increase the loss"
+        },
+        {
+          "id": "D",
+          "text": "Add layers"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Small steps downhill.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-14",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "In the kitchen analogy, 'Too salty!' going back through stations represents:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Backpropagation: sending the error backwards"
+        },
+        {
+          "id": "B",
+          "text": "Gradient"
+        },
+        {
+          "id": "C",
+          "text": "Forward pass"
+        },
+        {
+          "id": "D",
+          "text": "Epoch"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The sauce cook added salt, so he changes most.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-15",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "In the kitchen analogy, who changes the most?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nobody"
+        },
+        {
+          "id": "B",
+          "text": "The prep cook"
+        },
+        {
+          "id": "C",
+          "text": "The sauce cook, who added the salt (biggest share of blame)"
+        },
+        {
+          "id": "D",
+          "text": "The customer"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Everyone changes in proportion to blame.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-16",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Backpropagation gives each weight:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Its share of the blame, so big share → bigger change"
+        },
+        {
+          "id": "B",
+          "text": "Equal change"
+        },
+        {
+          "id": "C",
+          "text": "A random change"
+        },
+        {
+          "id": "D",
+          "text": "No change"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Then each weight takes a small step.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-17",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Which statement about backpropagation is TRUE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It chooses the learning rate"
+        },
+        {
+          "id": "B",
+          "text": "It sends the error backwards so every weight knows how much to change"
+        },
+        {
+          "id": "C",
+          "text": "It splits the data"
+        },
+        {
+          "id": "D",
+          "text": "It makes the prediction"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Back + propagate = spread back.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-18",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Backpropagation versus the optimiser:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Backprop updates; optimiser calculates"
+        },
+        {
+          "id": "B",
+          "text": "They are identical"
+        },
+        {
+          "id": "C",
+          "text": "Neither uses gradients"
+        },
+        {
+          "id": "D",
+          "text": "Backprop calculates each weight's contribution to the loss; the optimiser updates the weights"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the slide note.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-19",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "What is an epoch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One round: the network has seen all training examples once"
+        },
+        {
+          "id": "B",
+          "text": "One layer"
+        },
+        {
+          "id": "C",
+          "text": "One example"
+        },
+        {
+          "id": "D",
+          "text": "One batch"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Like practising all 10 past questions once.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-20",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "In the small graduate network, accuracy after 1, 5, 20 and 100 epochs was about:",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.1, 0.2, 0.3, 0.4"
+        },
+        {
+          "id": "B",
+          "text": "0.9, 0.9, 0.9, 0.9"
+        },
+        {
+          "id": "C",
+          "text": "0.55, 0.79, 0.81, 0.80"
+        },
+        {
+          "id": "D",
+          "text": "0.55, 0.45, 0.35, 0.25"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Gains level off after about 20 epochs.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-21",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "The best number of epochs depends on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the labels"
+        },
+        {
+          "id": "B",
+          "text": "Nothing"
+        },
+        {
+          "id": "C",
+          "text": "Only the GPU"
+        },
+        {
+          "id": "D",
+          "text": "The model and dataset"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "More rounds help at first, then level off.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-22",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "6 training photos in batches of 2: how many times do weights change per epoch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "One update per batch.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-23",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "All 6 photos used once is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 iteration"
+        },
+        {
+          "id": "B",
+          "text": "3 epochs"
+        },
+        {
+          "id": "C",
+          "text": "1 epoch"
+        },
+        {
+          "id": "D",
+          "text": "1 batch"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Then epoch 2, epoch 3.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-24",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Overfitting is when a model:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Learns the training data too closely, including noise, and does poorly on new data"
+        },
+        {
+          "id": "B",
+          "text": "Has no weights"
+        },
+        {
+          "id": "C",
+          "text": "Uses too little computing"
+        },
+        {
+          "id": "D",
+          "text": "Learns too little"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Like memorising past papers.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-25",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "How can we spot overfitting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A big gap between training and test (or validation) performance"
+        },
+        {
+          "id": "B",
+          "text": "Equal scores"
+        },
+        {
+          "id": "C",
+          "text": "Low training score"
+        },
+        {
+          "id": "D",
+          "text": "No score"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Training improves but validation stays poor or worsens.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-26",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "k-NN with k = 1 had training 0.99 and test 0.75. This is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Underfitting"
+        },
+        {
+          "id": "B",
+          "text": "Data drift"
+        },
+        {
+          "id": "C",
+          "text": "A good fit"
+        },
+        {
+          "id": "D",
+          "text": "Overfitting"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Remembered from Lecture 5.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-27",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Which are simple fixes for overfitting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remove validation data"
+        },
+        {
+          "id": "B",
+          "text": "Use the test set for tuning"
+        },
+        {
+          "id": "C",
+          "text": "More varied data, a held-out test set, and stopping when results on new data stop improving"
+        },
+        {
+          "id": "D",
+          "text": "Train longer on the same data"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Use a validation set to decide when to stop; keep the test set for final evaluation.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-28",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "The pneumonia X-ray model trained on about 158,000 X-rays from 3 US hospital systems:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Worked equally well everywhere"
+        },
+        {
+          "id": "B",
+          "text": "Often did worse on X-rays from an unseen hospital"
+        },
+        {
+          "id": "C",
+          "text": "Only worked on children"
+        },
+        {
+          "id": "D",
+          "text": "Never used images"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "It partly learned which hospital the X-ray came from.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-29",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "How a network learns",
+      "type": "single",
+      "question": "Why did the pneumonia model fail at the new hospital?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It had too few parameters"
+        },
+        {
+          "id": "B",
+          "text": "The labels were random"
+        },
+        {
+          "id": "C",
+          "text": "It had partly learned the hospital (markers, prevalence), not only the lungs"
+        },
+        {
+          "id": "D",
+          "text": "The lungs were different"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Test across multiple environments before clinical use.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-30",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "Why does a deep network need so much data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It cannot store data"
+        },
+        {
+          "id": "B",
+          "text": "It is lazy"
+        },
+        {
+          "id": "C",
+          "text": "It needs only a few examples"
+        },
+        {
+          "id": "D",
+          "text": "It starts knowing nothing, and more examples give more variety"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Pretrained networks can learn new tasks with less data.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-31",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "ImageNet contains about:",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 million photos"
+        },
+        {
+          "id": "B",
+          "text": "1.2 million labelled training photos in 1,000 classes"
+        },
+        {
+          "id": "C",
+          "text": "12,000 photos"
+        },
+        {
+          "id": "D",
+          "text": "1,000 photos in 12 classes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Russakovsky et al. (2015).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-32",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "GPT-3 (2020) was trained on about:",
+      "options": [
+        {
+          "id": "A",
+          "text": "300 billion tokens"
+        },
+        {
+          "id": "B",
+          "text": "300 million tokens"
+        },
+        {
+          "id": "C",
+          "text": "30 thousand tokens"
+        },
+        {
+          "id": "D",
+          "text": "3 trillion tokens"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Tokens are pieces of words.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-33",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "Who often needs to provide labels?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The model itself"
+        },
+        {
+          "id": "B",
+          "text": "The GPU"
+        },
+        {
+          "id": "C",
+          "text": "Nobody"
+        },
+        {
+          "id": "D",
+          "text": "People: someone must say 'this is a cat'"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Labels often need people.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-34",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "Why do pretrained networks matter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are always 100% accurate"
+        },
+        {
+          "id": "B",
+          "text": "They never need labels"
+        },
+        {
+          "id": "C",
+          "text": "They need more data"
+        },
+        {
+          "id": "D",
+          "text": "They can learn new tasks using much less data"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Training from scratch needs many examples.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-35",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "Why do GPUs help?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They store labels"
+        },
+        {
+          "id": "B",
+          "text": "They remove weights"
+        },
+        {
+          "id": "C",
+          "text": "They are cheaper than CPUs always"
+        },
+        {
+          "id": "D",
+          "text": "They do thousands of small sums at the same time"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "1,000 helpers marking 1,000 scripts.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-36",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "AlexNet (2012) had about how many weights and trained for how long?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 million weights; 5 to 6 days on 2 GPUs"
+        },
+        {
+          "id": "B",
+          "text": "6 million; 5 hours"
+        },
+        {
+          "id": "C",
+          "text": "60 billion; 5 weeks"
+        },
+        {
+          "id": "D",
+          "text": "600; 5 minutes"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Krizhevsky et al. (2012).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-37",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "single",
+      "question": "GPT-3 had about how many weights?",
+      "options": [
+        {
+          "id": "A",
+          "text": "175 million"
+        },
+        {
+          "id": "B",
+          "text": "1.75 trillion"
+        },
+        {
+          "id": "C",
+          "text": "175 thousand"
+        },
+        {
+          "id": "D",
+          "text": "175 billion"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Trained on large GPU clusters.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-38",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "multiple",
+      "question": "Which costs come with training very large models?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electricity"
+        },
+        {
+          "id": "B",
+          "text": "Money"
+        },
+        {
+          "id": "C",
+          "text": "No cost"
+        },
+        {
+          "id": "D",
+          "text": "Carbon"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Cost: money, electricity and carbon.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-39",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Why data and computing",
+      "type": "multiple",
+      "question": "Which are the 3 ingredients of deep learning taking off?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fast computers (GPUs)"
+        },
+        {
+          "id": "B",
+          "text": "Better methods (e.g., ReLU)"
+        },
+        {
+          "id": "C",
+          "text": "Big data"
+        },
+        {
+          "id": "D",
+          "text": "Smaller networks"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Took off around 2012.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-40",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "Finding Wally is compared to a CNN because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "It uses rules"
+        },
+        {
+          "id": "B",
+          "text": "It reads words"
+        },
+        {
+          "id": "C",
+          "text": "It looks at the whole image at once"
+        },
+        {
+          "id": "D",
+          "text": "A CNN slides a small window (filter) looking for one pattern at a time"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Many filters look for many patterns.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-41",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "What does CNN stand for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Classic Neural Network"
+        },
+        {
+          "id": "B",
+          "text": "Cluster Neural Network"
+        },
+        {
+          "id": "C",
+          "text": "Convolutional Neural Network"
+        },
+        {
+          "id": "D",
+          "text": "Computed Neural Network"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "For images.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-42",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "In a CNN face recognition, early layers detect:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rules"
+        },
+        {
+          "id": "B",
+          "text": "Whole faces"
+        },
+        {
+          "id": "C",
+          "text": "Names"
+        },
+        {
+          "id": "D",
+          "text": "Edges"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Then parts, then a whole face.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-43",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "Middle layers of a CNN combine edges into:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pixels"
+        },
+        {
+          "id": "B",
+          "text": "Probabilities"
+        },
+        {
+          "id": "C",
+          "text": "Labels"
+        },
+        {
+          "id": "D",
+          "text": "Parts such as eyes, nose and mouth"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Edges → parts → objects.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-44",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "The final output of a typical multiclass CNN is often:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Softmax probabilities for each class"
+        },
+        {
+          "id": "B",
+          "text": "A filter"
+        },
+        {
+          "id": "C",
+          "text": "Raw pixels"
+        },
+        {
+          "id": "D",
+          "text": "A bias"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Not every CNN uses softmax, and outputs may not be well calibrated.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-45",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "In a standard supervised CNN, filters are learned:",
+      "options": [
+        {
+          "id": "A",
+          "text": "By hand"
+        },
+        {
+          "id": "B",
+          "text": "From the test set"
+        },
+        {
+          "id": "C",
+          "text": "From labelled training examples using backpropagation and an optimiser"
+        },
+        {
+          "id": "D",
+          "text": "From rules only"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Learned hierarchy of features.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-46",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "What is a filter (kernel)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An epoch"
+        },
+        {
+          "id": "B",
+          "text": "A loss"
+        },
+        {
+          "id": "C",
+          "text": "A small grid of learned weights that looks for one pattern"
+        },
+        {
+          "id": "D",
+          "text": "A label"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "E.g., a 3 × 3 vertical-edge filter.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-47",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "What is a feature map?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The training data"
+        },
+        {
+          "id": "B",
+          "text": "A set of labels"
+        },
+        {
+          "id": "C",
+          "text": "The result of one filter: where its pattern was found"
+        },
+        {
+          "id": "D",
+          "text": "The final answer"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "E.g., a map of vertical edges.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-48",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "What does pooling do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Creates labels"
+        },
+        {
+          "id": "B",
+          "text": "Shrinks the feature map, keeping the strongest signals"
+        },
+        {
+          "id": "C",
+          "text": "Removes the filter"
+        },
+        {
+          "id": "D",
+          "text": "Adds weights"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "4 × 4 → 2 × 2 using the maximum.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-49",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "The fully connected layer plus softmax produces:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A new filter"
+        },
+        {
+          "id": "B",
+          "text": "A new image"
+        },
+        {
+          "id": "C",
+          "text": "A probability per class, e.g., face 0.92, cat 0.05, car 0.03"
+        },
+        {
+          "id": "D",
+          "text": "A loss value"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Combines all features.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-50",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "multiple",
+      "question": "Which are real-life CNN uses listed in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Medical images"
+        },
+        {
+          "id": "B",
+          "text": "Recycling sorting"
+        },
+        {
+          "id": "C",
+          "text": "Calculating tax"
+        },
+        {
+          "id": "D",
+          "text": "Face unlock"
+        },
+        {
+          "id": "E",
+          "text": "Number-plate cameras"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "Also farming and cars.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-51",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "CNNs",
+      "type": "single",
+      "question": "A CNN looks at the whole photo with one big rule. True or false?",
+      "options": [
+        {
+          "id": "A",
+          "text": "True for faces only"
+        },
+        {
+          "id": "B",
+          "text": "True"
+        },
+        {
+          "id": "C",
+          "text": "True for X-rays only"
+        },
+        {
+          "id": "D",
+          "text": "False; it slides small filters over the photo"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Slide quiz.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-52",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Generative AI",
+      "type": "single",
+      "question": "Discriminative AI answers:",
+      "options": [
+        {
+          "id": "A",
+          "text": "'Is this a cat or a dog?' (recognise)"
+        },
+        {
+          "id": "B",
+          "text": "'Write a poem'"
+        },
+        {
+          "id": "C",
+          "text": "'Compose a song'"
+        },
+        {
+          "id": "D",
+          "text": "'Draw me a new cat'"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "A judge versus an artist.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-53",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Generative AI",
+      "type": "single",
+      "question": "Generative AI answers:",
+      "options": [
+        {
+          "id": "A",
+          "text": "'Is this spam?'"
+        },
+        {
+          "id": "B",
+          "text": "'Which song is playing?'"
+        },
+        {
+          "id": "C",
+          "text": "'Draw me a new cat' (create)"
+        },
+        {
+          "id": "D",
+          "text": "'Whose face is this?'"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "The artist.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-54",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Generative AI",
+      "type": "single",
+      "question": "Which is discriminative?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compose a new song"
+        },
+        {
+          "id": "B",
+          "text": "Is this email spam? / face unlock"
+        },
+        {
+          "id": "C",
+          "text": "Make a photo of a face that does not exist"
+        },
+        {
+          "id": "D",
+          "text": "Write a polite email"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Face unlock recognises, so it is discriminative.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-55",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Generative AI",
+      "type": "multiple",
+      "question": "Which are generative examples?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Which song is playing?"
+        },
+        {
+          "id": "B",
+          "text": "Make extra practice X-rays"
+        },
+        {
+          "id": "C",
+          "text": "Write a cover letter"
+        },
+        {
+          "id": "D",
+          "text": "Make a photo of a face that does not exist"
+        },
+        {
+          "id": "E",
+          "text": "Compose a new song"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Creates new content.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-56",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Generative AI",
+      "type": "single",
+      "question": "Which tool generates images?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GitHub Copilot"
+        },
+        {
+          "id": "B",
+          "text": "Sora"
+        },
+        {
+          "id": "C",
+          "text": "DALL·E, Midjourney, Stable Diffusion"
+        },
+        {
+          "id": "D",
+          "text": "ChatGPT only"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Text: ChatGPT, Claude, Gemini; code: Copilot; video: Sora, Veo.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-57",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Generative AI",
+      "type": "single",
+      "question": "How does generative AI learn to create (chef analogy)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It uses no data"
+        },
+        {
+          "id": "B",
+          "text": "It learns patterns from millions of examples, then makes a new mix of those patterns"
+        },
+        {
+          "id": "C",
+          "text": "It uses fixed rules"
+        },
+        {
+          "id": "D",
+          "text": "It copies and pastes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "But it can repeat what it saw often, including mistakes and biases.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-58",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "Generative AI",
+      "type": "single",
+      "question": "Can generative AI sometimes reproduce training data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Never"
+        },
+        {
+          "id": "B",
+          "text": "Only for text"
+        },
+        {
+          "id": "C",
+          "text": "Yes, it can sometimes reproduce parts of its training data"
+        },
+        {
+          "id": "D",
+          "text": "Only for images"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Slide quiz.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-59",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "What is a Large Language Model (LLM)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A very big neural network trained on huge amounts of text, often to predict the next token"
+        },
+        {
+          "id": "B",
+          "text": "A database"
+        },
+        {
+          "id": "C",
+          "text": "A search box"
+        },
+        {
+          "id": "D",
+          "text": "A small rule system"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "A giant version of phone keyboard prediction.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-60",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "What is a token?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A layer"
+        },
+        {
+          "id": "B",
+          "text": "A pixel"
+        },
+        {
+          "id": "C",
+          "text": "A password"
+        },
+        {
+          "id": "D",
+          "text": "A word, part of a word, or symbol"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "LLMs generate responses token by token.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-61",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "Which is an LLM family and which is an assistant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Llama is an assistant"
+        },
+        {
+          "id": "B",
+          "text": "ChatGPT is the only LLM"
+        },
+        {
+          "id": "C",
+          "text": "GPT is an image tool"
+        },
+        {
+          "id": "D",
+          "text": "GPT/Claude/Gemini/Llama are LLM families; ChatGPT is an assistant using language models"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "As stated on the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-62",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "Why can an LLM give different answers to the same question?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is broken"
+        },
+        {
+          "id": "B",
+          "text": "It checks a database"
+        },
+        {
+          "id": "C",
+          "text": "There is a little randomness in picking the next word"
+        },
+        {
+          "id": "D",
+          "text": "It forgets the question"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Good for stories, risky for facts.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-63",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "Why do LLM answers sound fluent and confident?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They use fixed rules"
+        },
+        {
+          "id": "B",
+          "text": "They have a brain"
+        },
+        {
+          "id": "C",
+          "text": "They verify every fact"
+        },
+        {
+          "id": "D",
+          "text": "They learned patterns from billions of sentences"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "This explains both amazing answers and mistakes.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-64",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "What is a hallucination?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A system crash"
+        },
+        {
+          "id": "B",
+          "text": "The LLM writes something that sounds right but is false or made up"
+        },
+        {
+          "id": "C",
+          "text": "A secret rule"
+        },
+        {
+          "id": "D",
+          "text": "A fast answer"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "E.g., invented references.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-65",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "In 2023 in New York, lawyers submitted:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Six real cases"
+        },
+        {
+          "id": "B",
+          "text": "A correct brief"
+        },
+        {
+          "id": "C",
+          "text": "Six fabricated court cases generated by ChatGPT; the court imposed a $5,000 penalty"
+        },
+        {
+          "id": "D",
+          "text": "No cases"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Mata v. Avianca.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-66",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "The 2023 Google Bard demo error was about:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The speed of light"
+        },
+        {
+          "id": "B",
+          "text": "The Moon landing"
+        },
+        {
+          "id": "C",
+          "text": "The Hubble launch"
+        },
+        {
+          "id": "D",
+          "text": "Wrongly saying the James Webb telescope took the first photo of an exoplanet"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "A hallucination in a company ad.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-67",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "multiple",
+      "question": "What can you do about hallucinations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check facts with reliable sources"
+        },
+        {
+          "id": "B",
+          "text": "Use AI to explore ideas, not as the final answer"
+        },
+        {
+          "id": "C",
+          "text": "Trust any reference it gives"
+        },
+        {
+          "id": "D",
+          "text": "Open every reference yourself"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "AI tools may invent papers.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-68",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "'If an LLM gives a reference, it must be real.' True or false?",
+      "options": [
+        {
+          "id": "A",
+          "text": "False; always check it yourself"
+        },
+        {
+          "id": "B",
+          "text": "True if it sounds right"
+        },
+        {
+          "id": "C",
+          "text": "True for books"
+        },
+        {
+          "id": "D",
+          "text": "True"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Slide quiz.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-69",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "What is a deepfake?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A slow video"
+        },
+        {
+          "id": "B",
+          "text": "A compressed file"
+        },
+        {
+          "id": "C",
+          "text": "A generated or edited video, photo or voice of a real person doing or saying something they never did"
+        },
+        {
+          "id": "D",
+          "text": "A type of GPU"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Deep learning + fake.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-70",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "multiple",
+      "question": "Which are good uses of deepfake technology listed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Museums bringing history to life"
+        },
+        {
+          "id": "B",
+          "text": "Giving a voice back to people who lost theirs"
+        },
+        {
+          "id": "C",
+          "text": "Fraud"
+        },
+        {
+          "id": "D",
+          "text": "Dubbing films"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "There are good uses too.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-71",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "In 2022 a deepfake showed Ukraine's President Zelensky:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opening a shop"
+        },
+        {
+          "id": "B",
+          "text": "Asking soldiers to surrender"
+        },
+        {
+          "id": "C",
+          "text": "Winning a prize"
+        },
+        {
+          "id": "D",
+          "text": "Visiting space"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "First intentionally used in the war.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-72",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "In 2024 the Arup employee case involved:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A stolen laptop"
+        },
+        {
+          "id": "B",
+          "text": "A phone scam only"
+        },
+        {
+          "id": "C",
+          "text": "A video call in which the 'finance director' and colleagues were all deepfakes"
+        },
+        {
+          "id": "D",
+          "text": "A data leak"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "About £20 million in the L7 slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-73",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "multiple",
+      "question": "How can you protect yourself from deepfake scams?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check the source"
+        },
+        {
+          "id": "B",
+          "text": "Trust urgent calls"
+        },
+        {
+          "id": "C",
+          "text": "Agree a family safe word"
+        },
+        {
+          "id": "D",
+          "text": "Call back on a number you already know"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "But fakes keep improving.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l7-74",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "'If a video call looks real, it must be real.' True or false?",
+      "options": [
+        {
+          "id": "A",
+          "text": "False; check another way"
+        },
+        {
+          "id": "B",
+          "text": "True"
+        },
+        {
+          "id": "C",
+          "text": "True for company calls"
+        },
+        {
+          "id": "D",
+          "text": "True for faces"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Seeing is no longer believing.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l7-75",
+      "set": "Lecture 7 (Deep Learning and Generative AI)",
+      "lecture": "L7",
+      "pdf": "7_AI26.pdf",
+      "topic": "LLMs, hallucinations, deepfakes",
+      "type": "single",
+      "question": "Coursework link in Week 7: how many papers should the literature table start with?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 peer-reviewed papers, 2022 or later"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Start your literature table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    }
+  ]
+}

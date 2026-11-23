@@ -1,71 +1,29 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="assets/css/styles.css" />
-    <title>Results - CN7041 AI Fundamentals Quiz</title>
-  </head>
-  <body>
-    <main class="app">
-      <header class="top">
-        <div>
-          <h1>Your results</h1>
-          <p class="sub" id="r-title"></p>
-        </div>
-        <button id="theme-btn" class="icon-btn" aria-label="Toggle dark mode">
-          <i class="fas fa-moon"></i>
-        </button>
-      </header>
-      <section class="panel result" id="r-panel">
-        <div class="ring" id="ring">
-          <span><span id="percentage-correct">0</span>%</span>
-        </div>
-        <ul class="stats">
-          <li>
-            <i class="fas fa-question-circle"></i> Total
-            <b id="total-questions">0</b>
-          </li>
-          <li class="g">
-            <i class="fas fa-check-circle"></i> Correct
-            <b id="correct-answers">0</b>
-          </li>
-          <li class="r">
-            <i class="fas fa-times-circle"></i> Wrong
-            <b id="wrong-answers">0</b>
-          </li>
-          <li>
-            <i class="fas fa-forward"></i> Skipped <b id="skipped-answers">0</b>
-          </li>
-        </ul>
-        <div class="row-actions">
-          <button id="retry-btn" class="btn primary" hidden>
-            <i class="fas fa-rotate-right"></i> Retry missed questions
-          </button>
-          <a class="btn ghost" href="index.html"
-            ><i class="fas fa-list-check"></i> Pick another quiz</a
-          >
-        </div>
-      </section>
-      <section class="panel" id="topics-panel" hidden>
-        <h2>By topic</h2>
-        <div id="topics"></div>
-      </section>
-      <section class="panel" id="missed-panel" hidden>
-        <h2>Review missed questions</h2>
-        <div id="missed"></div>
-      </section>
-    </main>
-    <script type="module" src="assets/js/results.js"></script>
-  </body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+<link rel="stylesheet" href="assets/css/styles.css" /><title>Results - CN7041 AI Fundamentals Quiz</title></head>
+<body><main class="app">
+<header class="top"><div class="brand"><span class="logo"><i class="fas fa-trophy"></i></span><div><h1>Your results</h1><p class="sub" id="r-title"></p></div></div>
+  <button id="theme-btn" class="icon-btn" aria-label="Toggle dark mode" title="Light / dark"><i class="fas fa-moon"></i></button></header>
+<section class="panel result" id="r-panel">
+  <div class="ring" id="ring"><span><span id="percentage-correct">0</span>%</span></div>
+  <h2 id="verdict"></h2><p class="muted" id="verdict-sub"></p>
+  <ul class="tiles">
+    <li><i class="fas fa-question-circle"></i><b id="total-questions">0</b><span>Total</span></li>
+    <li class="g"><i class="fas fa-check-circle"></i><b id="correct-answers">0</b><span>Correct</span></li>
+    <li class="r"><i class="fas fa-times-circle"></i><b id="wrong-answers">0</b><span>Wrong</span></li>
+    <li><i class="fas fa-forward"></i><b id="skipped-answers">0</b><span>Skipped</span></li>
+    <li><i class="far fa-clock"></i><b id="time-taken">0:00</b><span>Time</span></li>
+  </ul>
+  <div class="row-actions">
+    <button id="retry-btn" class="btn primary" hidden><i class="fas fa-rotate-right"></i> Retry missed questions</button>
+    <a id="retake-btn" class="btn ghost" href="index.html?retake=1" hidden><i class="fas fa-repeat"></i> Retake this quiz</a>
+    <a class="btn ghost" href="index.html"><i class="fas fa-list-check"></i> Pick another quiz</a>
+  </div>
+</section>
+<section class="panel" id="topics-panel" hidden><h2>By topic</h2><p class="muted">Weakest topics first.</p><div id="topics"></div></section>
+<section class="panel" id="missed-panel" hidden><h2>Review missed questions</h2><div id="missed"></div></section>
+</main>
+<script type="module" src="assets/js/results.js"></script></body></html>

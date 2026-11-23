@@ -1,0 +1,2518 @@
+{
+  "course": "CN7041 The Fundamentals of Artificial Intelligence",
+  "lecture": "L3",
+  "pdf": "L3_AI_v1.pdf",
+  "title": "Machine Learning: How Machines Learn from Data",
+  "total": 75,
+  "questions": [
+    {
+      "id": "l3-01",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "Which best defines Machine Learning (ML)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A branch of AI in which computers learn patterns from data and use them to make predictions or decisions"
+        },
+        {
+          "id": "B",
+          "text": "A type of computer hardware"
+        },
+        {
+          "id": "C",
+          "text": "Any software with a user interface"
+        },
+        {
+          "id": "D",
+          "text": "Writing every rule by hand"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "From the lecture definition.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-02",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "Why is a spam filter built with ML rather than rules like 'IF the email contains WIN, THEN spam'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rules are illegal"
+        },
+        {
+          "id": "B",
+          "text": "Spammers change words, so hand-written rules soon break; ML learns patterns from labelled examples"
+        },
+        {
+          "id": "C",
+          "text": "ML needs no data"
+        },
+        {
+          "id": "D",
+          "text": "ML never makes mistakes"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Learn from examples rather than relying only on rules.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-03",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "In traditional programming, humans provide:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the model"
+        },
+        {
+          "id": "B",
+          "text": "Only answers"
+        },
+        {
+          "id": "C",
+          "text": "Rules and data; the computer produces answers"
+        },
+        {
+          "id": "D",
+          "text": "Data and answers; the computer produces rules"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "ML reverses this: data + answers produce rules (the model).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-04",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "In machine learning, humans provide:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the output"
+        },
+        {
+          "id": "B",
+          "text": "Every rule"
+        },
+        {
+          "id": "C",
+          "text": "Data (with labels) and choose a learning method; the algorithm learns the model"
+        },
+        {
+          "id": "D",
+          "text": "Only the hardware"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "During training the algorithm adjusts a model.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-05",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "After training, what happens?",
+      "options": [
+        {
+          "id": "A",
+          "text": "New input goes into the trained model, which gives a prediction"
+        },
+        {
+          "id": "B",
+          "text": "Humans write new rules"
+        },
+        {
+          "id": "C",
+          "text": "The model is deleted"
+        },
+        {
+          "id": "D",
+          "text": "The model asks for rules"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "New input → trained model → prediction.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-06",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "Does every ML model learn explicit, understandable rules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes"
+        },
+        {
+          "id": "B",
+          "text": "Only deep learning does"
+        },
+        {
+          "id": "C",
+          "text": "Only linear regression does"
+        },
+        {
+          "id": "D",
+          "text": "No"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Stated on the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-07",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "In the 'Atiq' robot fruit example, what are pictures, 'apple/banana' and colour/shape/size?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pictures = labels; apple = feature; colour = data"
+        },
+        {
+          "id": "B",
+          "text": "Pictures = data; apple/banana = labels; colour, shape, size = features"
+        },
+        {
+          "id": "C",
+          "text": "Pictures = features; labels = colours"
+        },
+        {
+          "id": "D",
+          "text": "All three are labels"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Taught by examples, not rules.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-08",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "In Mitchell's definition, what are T, E and P?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Time, Error, Prediction"
+        },
+        {
+          "id": "B",
+          "text": "Test, Epoch, Parameter"
+        },
+        {
+          "id": "C",
+          "text": "Training, Evaluation, Probability"
+        },
+        {
+          "id": "D",
+          "text": "Task, Experience, Performance measure"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Performance at tasks T, measured by P, improves with experience E.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-09",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "For a spam filter, what is the Task (T)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Classify each email as spam or not spam"
+        },
+        {
+          "id": "B",
+          "text": "% of emails classified correctly"
+        },
+        {
+          "id": "C",
+          "text": "Thousands of labelled emails"
+        },
+        {
+          "id": "D",
+          "text": "The user's inbox size"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "E = labelled emails; P = % classified correctly.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-10",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "For a spam filter, what is the Experience (E)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The spam folder"
+        },
+        {
+          "id": "B",
+          "text": "Classifying an email"
+        },
+        {
+          "id": "C",
+          "text": "Thousands of emails already labelled by users"
+        },
+        {
+          "id": "D",
+          "text": "Percentage correct"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the Mitchell table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-11",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "For a spam filter, what is the Performance measure (P)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The email text"
+        },
+        {
+          "id": "B",
+          "text": "Number of features"
+        },
+        {
+          "id": "C",
+          "text": "The training time"
+        },
+        {
+          "id": "D",
+          "text": "% of emails classified correctly"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the Mitchell table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-12",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "Does 'more data' guarantee better performance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No; more relevant, representative and accurately labelled data can help, but it is not guaranteed"
+        },
+        {
+          "id": "B",
+          "text": "Yes, always"
+        },
+        {
+          "id": "C",
+          "text": "Yes, if it is unlabelled"
+        },
+        {
+          "id": "D",
+          "text": "Only for deep learning"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The lecture adds this caveat.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-13",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "Does ML mean a machine thinks like a person?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes"
+        },
+        {
+          "id": "B",
+          "text": "Only deep learning does"
+        },
+        {
+          "id": "C",
+          "text": "Only reinforcement learning does"
+        },
+        {
+          "id": "D",
+          "text": "No; a model learns useful patterns and applies them to new cases"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Learning patterns is not the same as understanding.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-14",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "What is ML",
+      "type": "single",
+      "question": "A model is best described as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A physical robot"
+        },
+        {
+          "id": "B",
+          "text": "A human-written rulebook"
+        },
+        {
+          "id": "C",
+          "text": "A mathematical system that maps inputs to outputs"
+        },
+        {
+          "id": "D",
+          "text": "A database"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "It does not necessarily understand the world.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-15",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "AI family",
+      "type": "single",
+      "question": "Deep Learning (DL) is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The same as AI"
+        },
+        {
+          "id": "B",
+          "text": "A branch of ML that uses multi-layer neural networks"
+        },
+        {
+          "id": "C",
+          "text": "A type of database"
+        },
+        {
+          "id": "D",
+          "text": "A branch of rule-based AI"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "AI ⊃ ML ⊃ DL.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-16",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "AI family",
+      "type": "single",
+      "question": "Generative AI is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "AI that only follows rules"
+        },
+        {
+          "id": "B",
+          "text": "AI that only plays games"
+        },
+        {
+          "id": "C",
+          "text": "AI that only classifies"
+        },
+        {
+          "id": "D",
+          "text": "AI that generates content such as text, images, audio or video"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the family list.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-17",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "AI family",
+      "type": "single",
+      "question": "Which AI approaches do not rely on ML?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deep learning"
+        },
+        {
+          "id": "B",
+          "text": "LLMs"
+        },
+        {
+          "id": "C",
+          "text": "Rule-based systems, search and planning"
+        },
+        {
+          "id": "D",
+          "text": "Generative AI"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "But AI ≠ ML.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-18",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Basic steps and data",
+      "type": "multiple",
+      "question": "Which are basic steps in ML listed in L3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prepare data"
+        },
+        {
+          "id": "B",
+          "text": "Skip testing"
+        },
+        {
+          "id": "C",
+          "text": "Evaluate the model"
+        },
+        {
+          "id": "D",
+          "text": "Collect data"
+        },
+        {
+          "id": "E",
+          "text": "Train the model"
+        }
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "Also choose features/method and use/monitor the model.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-19",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Basic steps and data",
+      "type": "single",
+      "question": "Why do we evaluate on data not used for training?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To test performance on unseen data"
+        },
+        {
+          "id": "B",
+          "text": "To remove features"
+        },
+        {
+          "id": "C",
+          "text": "To make training faster"
+        },
+        {
+          "id": "D",
+          "text": "To increase the training score"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Evaluation uses data not used for training.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-20",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Basic steps and data",
+      "type": "multiple",
+      "question": "Which are data types mentioned for ML?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Audio"
+        },
+        {
+          "id": "B",
+          "text": "Tables"
+        },
+        {
+          "id": "C",
+          "text": "Text"
+        },
+        {
+          "id": "D",
+          "text": "Only spreadsheets"
+        },
+        {
+          "id": "E",
+          "text": "Images"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Also video and sensor signals.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-21",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Basic steps and data",
+      "type": "single",
+      "question": "Which is unstructured data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A patient records table"
+        },
+        {
+          "id": "B",
+          "text": "A sales spreadsheet"
+        },
+        {
+          "id": "C",
+          "text": "Text, images and audio"
+        },
+        {
+          "id": "D",
+          "text": "A table of numbers"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Data may be structured or unstructured.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-22",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Basic steps and data",
+      "type": "single",
+      "question": "The lecture's slogan about data is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "More data is always better"
+        },
+        {
+          "id": "B",
+          "text": "No data, no learning. Bad data, bad learning."
+        },
+        {
+          "id": "C",
+          "text": "Rules matter more than data"
+        },
+        {
+          "id": "D",
+          "text": "Data does not matter"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Data is the foundation of ML.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-23",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "In the fruit dataset, which columns are features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Row number"
+        },
+        {
+          "id": "B",
+          "text": "Only colour"
+        },
+        {
+          "id": "C",
+          "text": "Fruit"
+        },
+        {
+          "id": "D",
+          "text": "Colour, weight, length and skin"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The Fruit column is the label.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-24",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "In the fruit dataset, what is the label?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Weight"
+        },
+        {
+          "id": "B",
+          "text": "Colour"
+        },
+        {
+          "id": "C",
+          "text": "The fruit name (apple, orange, banana)"
+        },
+        {
+          "id": "D",
+          "text": "Skin"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "The final column contains the label.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-25",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "For the new yellow, 125 g, 19 cm, smooth fruit, what may the model predict?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Banana, because its features resemble labelled banana examples"
+        },
+        {
+          "id": "B",
+          "text": "Orange"
+        },
+        {
+          "id": "C",
+          "text": "It cannot predict"
+        },
+        {
+          "id": "D",
+          "text": "Apple"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "A prediction is not guaranteed to be correct.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-26",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "Features are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The answer to predict"
+        },
+        {
+          "id": "B",
+          "text": "The inputs: characteristics used to make a prediction"
+        },
+        {
+          "id": "C",
+          "text": "The errors"
+        },
+        {
+          "id": "D",
+          "text": "The test set"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Label = target or answer.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-27",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "A label is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The known outcome we want to predict in supervised learning"
+        },
+        {
+          "id": "B",
+          "text": "A random number"
+        },
+        {
+          "id": "C",
+          "text": "An input column"
+        },
+        {
+          "id": "D",
+          "text": "A model parameter"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Also called target or answer.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-28",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "What is feature engineering?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cleaning the screen"
+        },
+        {
+          "id": "B",
+          "text": "Writing the model"
+        },
+        {
+          "id": "C",
+          "text": "Labelling data"
+        },
+        {
+          "id": "D",
+          "text": "Creating, selecting or transforming useful input variables from existing data"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-29",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "In predicting house prices, the label is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bedrooms"
+        },
+        {
+          "id": "B",
+          "text": "Property size"
+        },
+        {
+          "id": "C",
+          "text": "The house's sale price"
+        },
+        {
+          "id": "D",
+          "text": "Location"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Features: location, bedrooms, size.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-30",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "multiple",
+      "question": "For a spam filter, which are features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Words in the email"
+        },
+        {
+          "id": "B",
+          "text": "Number of links"
+        },
+        {
+          "id": "C",
+          "text": "Spam / not spam"
+        },
+        {
+          "id": "D",
+          "text": "Sender"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Spam / not spam is the label.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-31",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "Does every ML task use labels?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only deep learning uses them"
+        },
+        {
+          "id": "B",
+          "text": "Yes"
+        },
+        {
+          "id": "C",
+          "text": "Only classification uses them"
+        },
+        {
+          "id": "D",
+          "text": "No; unsupervised learning can work with unlabelled data"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Stated on the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-32",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "Labelled data is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data with no answers"
+        },
+        {
+          "id": "B",
+          "text": "Random data"
+        },
+        {
+          "id": "C",
+          "text": "Data with errors"
+        },
+        {
+          "id": "D",
+          "text": "Data where each example has the answer"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "E.g., photo + 'cat'.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-33",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "Why is labelled data costly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "People, often experts, must add the labels"
+        },
+        {
+          "id": "B",
+          "text": "It is illegal"
+        },
+        {
+          "id": "C",
+          "text": "It needs more hardware"
+        },
+        {
+          "id": "D",
+          "text": "It has no features"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Unlabelled data is cheap and plentiful.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-34",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Features and labels",
+      "type": "single",
+      "question": "In wearable-sensor research, what is slow and expensive?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collecting the data"
+        },
+        {
+          "id": "B",
+          "text": "Training the network"
+        },
+        {
+          "id": "C",
+          "text": "Charging the watch"
+        },
+        {
+          "id": "D",
+          "text": "Labelling every activity (walking, sitting, falling)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Collecting is easy; labelling is hard.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-35",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "multiple",
+      "question": "Which are the main types of ML in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unsupervised"
+        },
+        {
+          "id": "B",
+          "text": "Supervised"
+        },
+        {
+          "id": "C",
+          "text": "Semi-supervised"
+        },
+        {
+          "id": "D",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "E",
+          "text": "Rule-based"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Self-supervised is also discussed.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-36",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Supervised learning is like:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A teacher guiding a student with labelled data"
+        },
+        {
+          "id": "B",
+          "text": "A game with rewards"
+        },
+        {
+          "id": "C",
+          "text": "Memorising rules"
+        },
+        {
+          "id": "D",
+          "text": "Self-study without answers"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Learns input → correct answer.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-37",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "multiple",
+      "question": "Which are the two main kinds of supervised learning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clustering"
+        },
+        {
+          "id": "B",
+          "text": "Classification"
+        },
+        {
+          "id": "C",
+          "text": "Anomaly detection"
+        },
+        {
+          "id": "D",
+          "text": "Regression"
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "Classification predicts a category; regression predicts a number.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-38",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Predicting blood glucose level or tomorrow's temperature is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "B",
+          "text": "Regression"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "Classification"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "The answer is a number.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-39",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Spam / not spam is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression"
+        },
+        {
+          "id": "B",
+          "text": "Clustering"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "D",
+          "text": "Classification"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "The answer is a category.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-40",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Fall detection with a wearable trained on motion signals labelled 'fall' or 'normal' is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised learning"
+        },
+        {
+          "id": "C",
+          "text": "Self-supervised learning"
+        },
+        {
+          "id": "D",
+          "text": "Supervised learning"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Labelled examples.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-41",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Most ML used in real products today is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised"
+        },
+        {
+          "id": "C",
+          "text": "Supervised"
+        },
+        {
+          "id": "D",
+          "text": "Rule-based"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Stated on the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-42",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Unsupervised learning:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Looks for structure in unlabelled data by itself"
+        },
+        {
+          "id": "B",
+          "text": "Needs labels"
+        },
+        {
+          "id": "C",
+          "text": "Learns from rewards"
+        },
+        {
+          "id": "D",
+          "text": "Uses only rules"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "E.g., clustering and anomaly detection.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-43",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "multiple",
+      "question": "Which are unsupervised tasks mentioned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clustering"
+        },
+        {
+          "id": "B",
+          "text": "Regression"
+        },
+        {
+          "id": "C",
+          "text": "Classification"
+        },
+        {
+          "id": "D",
+          "text": "Anomaly detection"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Customer groups; unusual card payments.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-44",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "After clustering, who decides what each group means?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A human"
+        },
+        {
+          "id": "B",
+          "text": "The model"
+        },
+        {
+          "id": "C",
+          "text": "The GPU"
+        },
+        {
+          "id": "D",
+          "text": "The dataset"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "The model only finds groups.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-45",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Semi-supervised learning uses:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only labelled examples"
+        },
+        {
+          "id": "B",
+          "text": "Only rewards"
+        },
+        {
+          "id": "C",
+          "text": "A few labelled examples plus many unlabelled ones"
+        },
+        {
+          "id": "D",
+          "text": "Only rules"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "E.g., 200 labelled X-rays + 20,000 unlabelled.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-46",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Self-supervised learning is when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Humans label everything"
+        },
+        {
+          "id": "B",
+          "text": "The data creates its own labels, e.g., hide the next word and predict it"
+        },
+        {
+          "id": "C",
+          "text": "A reward is given"
+        },
+        {
+          "id": "D",
+          "text": "Rules are applied"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "How LLMs are pre-trained.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-47",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Reinforcement learning learns by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memorising rules"
+        },
+        {
+          "id": "B",
+          "text": "Labelled examples"
+        },
+        {
+          "id": "C",
+          "text": "Clustering"
+        },
+        {
+          "id": "D",
+          "text": "Trial and error with rewards"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Like training a pet.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-48",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Which is a reinforcement learning example in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Customer grouping"
+        },
+        {
+          "id": "B",
+          "text": "AlphaZero learning chess by self-play"
+        },
+        {
+          "id": "C",
+          "text": "Spam filter"
+        },
+        {
+          "id": "D",
+          "text": "House price prediction"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Starting only from the rules.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-49",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "RL from human feedback was used to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cut energy use"
+        },
+        {
+          "id": "B",
+          "text": "Label X-rays"
+        },
+        {
+          "id": "C",
+          "text": "Cluster customers"
+        },
+        {
+          "id": "D",
+          "text": "Make chatbots more helpful (people rate answers)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Ouyang et al. (2022).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-50",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "A bank flags payments that look very different from usual, with no fraud labels. This is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement learning"
+        },
+        {
+          "id": "B",
+          "text": "Regression"
+        },
+        {
+          "id": "C",
+          "text": "Unsupervised (anomaly detection)"
+        },
+        {
+          "id": "D",
+          "text": "Supervised classification"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Slide quiz item 6.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-51",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "Predicting house prices from past sales is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised"
+        },
+        {
+          "id": "C",
+          "text": "Supervised (regression)"
+        },
+        {
+          "id": "D",
+          "text": "Semi-supervised"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Slide quiz item 4.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-52",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "100 labelled X-rays + 10,000 unlabelled X-rays is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "B",
+          "text": "Clustering"
+        },
+        {
+          "id": "C",
+          "text": "Semi-supervised"
+        },
+        {
+          "id": "D",
+          "text": "Supervised"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Slide quiz item 5.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-53",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Types of ML",
+      "type": "single",
+      "question": "A shop groups customers by buying habits; nobody names the groups. This is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semi-supervised"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised (clustering)"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "D",
+          "text": "Supervised"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Slide quiz item 2.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-54",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Training, testing, generalisation",
+      "type": "single",
+      "question": "Training data is compared to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Studying; test data is like taking the exam"
+        },
+        {
+          "id": "B",
+          "text": "Cooking"
+        },
+        {
+          "id": "C",
+          "text": "The exam; test data is like studying"
+        },
+        {
+          "id": "D",
+          "text": "Cheating"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Also practice vs the actual match.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-55",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Training, testing, generalisation",
+      "type": "single",
+      "question": "Why train and test on different datasets?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To use less memory"
+        },
+        {
+          "id": "B",
+          "text": "To avoid overfitting, like memorising practice questions but failing new ones"
+        },
+        {
+          "id": "C",
+          "text": "To avoid labelling"
+        },
+        {
+          "id": "D",
+          "text": "To save time"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Overfitting.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-56",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Training, testing, generalisation",
+      "type": "single",
+      "question": "A good model:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Works on new data, not just the training data"
+        },
+        {
+          "id": "B",
+          "text": "Needs no testing"
+        },
+        {
+          "id": "C",
+          "text": "Memorises every training point"
+        },
+        {
+          "id": "D",
+          "text": "Has 100% training accuracy only"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Generalisation is the real goal.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-57",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Training, testing, generalisation",
+      "type": "multiple",
+      "question": "Which forms can a prediction take?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A probability"
+        },
+        {
+          "id": "B",
+          "text": "A number"
+        },
+        {
+          "id": "C",
+          "text": "A category"
+        },
+        {
+          "id": "D",
+          "text": "A rule"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "E.g., 'Spam', £250,000, 92% likely spam.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-58",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Training, testing, generalisation",
+      "type": "single",
+      "question": "A prediction is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Always a probability"
+        },
+        {
+          "id": "B",
+          "text": "Always correct"
+        },
+        {
+          "id": "C",
+          "text": "A best guess, not a fact"
+        },
+        {
+          "id": "D",
+          "text": "A proven fact"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Slide statement.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-59",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Training, testing, generalisation",
+      "type": "single",
+      "question": "Even 95% accuracy means roughly:",
+      "options": [
+        {
+          "id": "A",
+          "text": "None wrong"
+        },
+        {
+          "id": "B",
+          "text": "1 in 20 predictions is wrong"
+        },
+        {
+          "id": "C",
+          "text": "1 in 5 wrong"
+        },
+        {
+          "id": "D",
+          "text": "1 in 100 wrong"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Ask who is harmed when the model is wrong.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-60",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "What does GIGO stand for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Garbage In, Garbage Out"
+        },
+        {
+          "id": "B",
+          "text": "General Input, General Output"
+        },
+        {
+          "id": "C",
+          "text": "Good In, Good Out"
+        },
+        {
+          "id": "D",
+          "text": "Graph In, Graph Out"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Bad data leads to bad predictions.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-61",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "multiple",
+      "question": "Which are examples of poor data quality in the lecture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Correct labels"
+        },
+        {
+          "id": "B",
+          "text": "Noisy sensor signals"
+        },
+        {
+          "id": "C",
+          "text": "Wrong labels"
+        },
+        {
+          "id": "D",
+          "text": "Out-of-date data"
+        },
+        {
+          "id": "E",
+          "text": "Missing values and duplicates"
+        }
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explanation": "The model learns bad data faithfully.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose ALL correct answers."
+    },
+    {
+      "id": "l3-62",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "'More data helps only if it is...'",
+      "options": [
+        {
+          "id": "A",
+          "text": "Old and cheap"
+        },
+        {
+          "id": "B",
+          "text": "Good and representative"
+        },
+        {
+          "id": "C",
+          "text": "Large and unlabelled"
+        },
+        {
+          "id": "D",
+          "text": "Random"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Representative = covers the people and situations where AI will be used.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-63",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "1 million sunny road images may cause a self-driving model to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Work perfectly everywhere"
+        },
+        {
+          "id": "B",
+          "text": "Fail in snow"
+        },
+        {
+          "id": "C",
+          "text": "Become conscious"
+        },
+        {
+          "id": "D",
+          "text": "Need no testing"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Not representative.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-64",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "Health data only from young adults may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Improve fairness"
+        },
+        {
+          "id": "B",
+          "text": "Fail for older patients"
+        },
+        {
+          "id": "C",
+          "text": "Need no labels"
+        },
+        {
+          "id": "D",
+          "text": "Work equally well for all"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Not representative.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-65",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "Complex tasks (images, speech, language) usually need:",
+      "options": [
+        {
+          "id": "A",
+          "text": "No data"
+        },
+        {
+          "id": "B",
+          "text": "Much more data than simple ones"
+        },
+        {
+          "id": "C",
+          "text": "The same data"
+        },
+        {
+          "id": "D",
+          "text": "Less data"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Quantity.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-66",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "Quality data means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only images"
+        },
+        {
+          "id": "B",
+          "text": "Only large size"
+        },
+        {
+          "id": "C",
+          "text": "Correct labels, few errors, consistent measurements"
+        },
+        {
+          "id": "D",
+          "text": "Only recent data"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "From the slide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-67",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "The Gender Shades study found commercial gender classification error rates up to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.8% for darker-skinned women"
+        },
+        {
+          "id": "B",
+          "text": "No differences"
+        },
+        {
+          "id": "C",
+          "text": "34.7% for darker-skinned women, at most 0.8% for lighter-skinned men"
+        },
+        {
+          "id": "D",
+          "text": "10% for all groups"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Buolamwini and Gebru (2018).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-68",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "Why was Amazon's experimental recruiting tool scrapped?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It learned from 10 years of mostly male CVs and penalised the word 'women's'"
+        },
+        {
+          "id": "B",
+          "text": "It was too accurate"
+        },
+        {
+          "id": "C",
+          "text": "It was too slow"
+        },
+        {
+          "id": "D",
+          "text": "It used no data"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "AI learns patterns in data, including unfair ones.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-69",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "Which question belongs in a 'Who is in your data?' check?",
+      "options": [
+        {
+          "id": "A",
+          "text": "What colour is the chart?"
+        },
+        {
+          "id": "B",
+          "text": "How many layers?"
+        },
+        {
+          "id": "C",
+          "text": "How fast is the GPU?"
+        },
+        {
+          "id": "D",
+          "text": "Who is missing (age, gender, skin tone, country, disability)?"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Also: are the labels correct, who labelled them?",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-70",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "Data quality, GIGO and bias",
+      "type": "single",
+      "question": "Pain assessment is mentioned because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pain is easy to label"
+        },
+        {
+          "id": "B",
+          "text": "It is always accurate"
+        },
+        {
+          "id": "C",
+          "text": "It needs no data"
+        },
+        {
+          "id": "D",
+          "text": "Facial expressions of pain differ across cultures and ages"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Data coverage matters.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-71",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "ML around us",
+      "type": "single",
+      "question": "Google Maps arrival time prediction is which ML type?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "B",
+          "text": "Semi-supervised"
+        },
+        {
+          "id": "C",
+          "text": "Unsupervised (anomaly)"
+        },
+        {
+          "id": "D",
+          "text": "Supervised (regression)"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the 'ML in your day' table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-72",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "ML around us",
+      "type": "single",
+      "question": "Netflix / YouTube recommendations are listed as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not ML"
+        },
+        {
+          "id": "B",
+          "text": "Reinforcement only"
+        },
+        {
+          "id": "C",
+          "text": "Rule-based only"
+        },
+        {
+          "id": "D",
+          "text": "Supervised + unsupervised"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "From the table.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-73",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "ML around us",
+      "type": "single",
+      "question": "Face unlock is listed as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "D",
+          "text": "Self-supervised"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Camera image → unlock or not.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-74",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "ML around us",
+      "type": "single",
+      "question": "A bank fraud alert is listed as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regression"
+        },
+        {
+          "id": "B",
+          "text": "Reinforcement"
+        },
+        {
+          "id": "C",
+          "text": "Unsupervised (anomaly)"
+        },
+        {
+          "id": "D",
+          "text": "Supervised"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Learns your normal spending.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    },
+    {
+      "id": "l3-75",
+      "set": "Lecture 3 (Machine Learning: How Machines Learn from Data)",
+      "lecture": "L3",
+      "pdf": "L3_AI_v1.pdf",
+      "topic": "ML around us",
+      "type": "single",
+      "question": "Which statement summarises the 'Remember' slide?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Garbage in, garbage out. Biased data gives a biased model"
+        },
+        {
+          "id": "B",
+          "text": "Models think like humans"
+        },
+        {
+          "id": "C",
+          "text": "Testing is optional"
+        },
+        {
+          "id": "D",
+          "text": "More rules give better AI"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Also: train on some data, test on unseen data; goal is generalisation.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one answer."
+    }
+  ]
+}

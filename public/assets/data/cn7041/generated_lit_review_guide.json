@@ -1,182 +1,210 @@
-[
-  {
-    "id": "gen-lit-01",
-    "set": "Generated from lecture slides",
-    "lecture": "Lit review guide",
-    "topic": "Coursework rules",
-    "type": "multiple",
-    "question": "What are the reference requirements for the CN7041 coursework?",
-    "options": [
-      {
-        "id": "A",
-        "text": "At least 30 references"
-      },
-      {
-        "id": "B",
-        "text": "At least 15 peer-reviewed"
-      },
-      {
-        "id": "C",
-        "text": "At least 80% from 2022 or later"
-      },
-      {
-        "id": "D",
-        "text": "IEEE format"
-      }
-    ],
-    "answer": ["A", "B", "C", "D"],
-    "explanation": "All four are stated in the guide.",
-    "origin": "generated from lecture slides",
-    "instruction": "Choose one, or all four may be correct."
-  },
-  {
-    "id": "gen-lit-02",
-    "set": "Generated from lecture slides",
-    "lecture": "Lit review guide",
-    "topic": "Coursework rules",
-    "type": "multiple",
-    "question": "Which are TRUE about the CN7041 report?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Report is 2,500-3,000 words"
-      },
-      {
-        "id": "B",
-        "text": "Literature review is 25% of the report mark"
-      },
-      {
-        "id": "C",
-        "text": "Presentation is 25% of the total mark"
-      },
-      {
-        "id": "D",
-        "text": "Abstract should be 400-500 words"
-      }
-    ],
-    "answer": ["A", "B", "C"],
-    "explanation": "Abstract guidance is 100-150 words.",
-    "origin": "generated from lecture slides",
-    "instruction": "Choose one, or all four may be correct."
-  },
-  {
-    "id": "gen-lit-03",
-    "set": "Generated from lecture slides",
-    "lecture": "Lit review guide",
-    "topic": "Searching",
-    "type": "multiple",
-    "question": "In a database search, how do you combine synonyms and concepts?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Synonyms with OR, concepts with AND"
-      },
-      {
-        "id": "B",
-        "text": "Synonyms with AND, concepts with OR"
-      },
-      {
-        "id": "C",
-        "text": "Everything with NOT"
-      },
-      {
-        "id": "D",
-        "text": "Everything with OR"
-      }
-    ],
-    "answer": ["A"],
-    "explanation": "OR inside a concept, AND between concepts, NOT only when you must.",
-    "origin": "generated from lecture slides",
-    "instruction": "Choose one, or all four may be correct."
-  },
-  {
-    "id": "gen-lit-04",
-    "set": "Generated from lecture slides",
-    "lecture": "Lit review guide",
-    "topic": "Sources",
-    "type": "multiple",
-    "question": "Which are acceptable ways to treat these sources?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Wikipedia: starting point only, not citable"
-      },
-      {
-        "id": "B",
-        "text": "arXiv: sparingly, labelled as preprint"
-      },
-      {
-        "id": "C",
-        "text": "Company white papers: context only, not evidence"
-      },
-      {
-        "id": "D",
-        "text": "Google Scholar alone as the full search method"
-      }
-    ],
-    "answer": ["A", "B", "C"],
-    "explanation": "Google Scholar is good for discovery but not on its own (results change, mixes sources).",
-    "origin": "generated from lecture slides",
-    "instruction": "Choose one, or all four may be correct."
-  },
-  {
-    "id": "gen-lit-05",
-    "set": "Generated from lecture slides",
-    "lecture": "Lit review guide",
-    "topic": "Writing",
-    "type": "multiple",
-    "question": "Which is a 'synthesis' rather than a 'summary'?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Paper [1] used silhouettes. Paper [2] used a new network."
-      },
-      {
-        "id": "B",
-        "text": "Silhouette methods [1], [2] degrade under occlusion, skeleton methods [3] depend on pose quality; few test realistic occlusion."
-      },
-      {
-        "id": "C",
-        "text": "Paper [3] used skeletons."
-      },
-      {
-        "id": "D",
-        "text": "A list of all papers by year"
-      }
-    ],
-    "answer": ["B"],
-    "explanation": "Synthesis groups, compares and ends with a gap.",
-    "origin": "generated from lecture slides",
-    "instruction": "Choose one, or all four may be correct."
-  },
-  {
-    "id": "gen-lit-06",
-    "set": "Generated from lecture slides",
-    "lecture": "Lit review guide",
-    "topic": "Plagiarism",
-    "type": "multiple",
-    "question": "Which statements about AI tools in the coursework are TRUE per the guide?",
-    "options": [
-      {
-        "id": "A",
-        "text": "Allowed: exploring ideas and finding sources (check them)"
-      },
-      {
-        "id": "B",
-        "text": "Not allowed: writing, rewriting or polishing your report or slides"
-      },
-      {
-        "id": "C",
-        "text": "Save prompts and answers for the 'AI use declaration' appendix"
-      },
-      {
-        "id": "D",
-        "text": "Copy-pasting images from elsewhere is fine if credited"
-      }
-    ],
-    "answer": ["A", "B", "C"],
-    "explanation": "Never copy-paste an image or table; draw your own and cite the source of the information.",
-    "origin": "generated from lecture slides",
-    "instruction": "Choose one, or all four may be correct."
-  }
-]
+{
+  "title": "Literature review guide",
+  "group": "Earlier practice",
+  "description": "Extra practice on sources, searching, writing and plagiarism.",
+  "order": 220,
+  "questions": [
+    {
+      "id": "gen-lit-01",
+      "set": "Generated from lecture slides",
+      "lecture": "Lit review guide",
+      "topic": "Coursework rules",
+      "type": "multiple",
+      "question": "What are the reference requirements for the CN7041 coursework?",
+      "options": [
+        {
+          "id": "A",
+          "text": "At least 30 references"
+        },
+        {
+          "id": "B",
+          "text": "At least 15 peer-reviewed"
+        },
+        {
+          "id": "C",
+          "text": "At least 80% from 2022 or later"
+        },
+        {
+          "id": "D",
+          "text": "IEEE format"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "All four are stated in the guide.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct."
+    },
+    {
+      "id": "gen-lit-02",
+      "set": "Generated from lecture slides",
+      "lecture": "Lit review guide",
+      "topic": "Coursework rules",
+      "type": "multiple",
+      "question": "Which are TRUE about the CN7041 report?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Report is 2,500-3,000 words"
+        },
+        {
+          "id": "B",
+          "text": "Literature review is 25% of the report mark"
+        },
+        {
+          "id": "C",
+          "text": "Presentation is 25% of the total mark"
+        },
+        {
+          "id": "D",
+          "text": "Abstract should be 400-500 words"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Abstract guidance is 100-150 words.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct."
+    },
+    {
+      "id": "gen-lit-03",
+      "set": "Generated from lecture slides",
+      "lecture": "Lit review guide",
+      "topic": "Searching",
+      "type": "multiple",
+      "question": "In a database search, how do you combine synonyms and concepts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Synonyms with OR, concepts with AND"
+        },
+        {
+          "id": "B",
+          "text": "Synonyms with AND, concepts with OR"
+        },
+        {
+          "id": "C",
+          "text": "Everything with NOT"
+        },
+        {
+          "id": "D",
+          "text": "Everything with OR"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "OR inside a concept, AND between concepts, NOT only when you must.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct."
+    },
+    {
+      "id": "gen-lit-04",
+      "set": "Generated from lecture slides",
+      "lecture": "Lit review guide",
+      "topic": "Sources",
+      "type": "multiple",
+      "question": "Which are acceptable ways to treat these sources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wikipedia: starting point only, not citable"
+        },
+        {
+          "id": "B",
+          "text": "arXiv: sparingly, labelled as preprint"
+        },
+        {
+          "id": "C",
+          "text": "Company white papers: context only, not evidence"
+        },
+        {
+          "id": "D",
+          "text": "Google Scholar alone as the full search method"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Google Scholar is good for discovery but not on its own (results change, mixes sources).",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct."
+    },
+    {
+      "id": "gen-lit-05",
+      "set": "Generated from lecture slides",
+      "lecture": "Lit review guide",
+      "topic": "Writing",
+      "type": "multiple",
+      "question": "Which is a 'synthesis' rather than a 'summary'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paper [1] used silhouettes. Paper [2] used a new network."
+        },
+        {
+          "id": "B",
+          "text": "Silhouette methods [1], [2] degrade under occlusion, skeleton methods [3] depend on pose quality; few test realistic occlusion."
+        },
+        {
+          "id": "C",
+          "text": "Paper [3] used skeletons."
+        },
+        {
+          "id": "D",
+          "text": "A list of all papers by year"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Synthesis groups, compares and ends with a gap.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct."
+    },
+    {
+      "id": "gen-lit-06",
+      "set": "Generated from lecture slides",
+      "lecture": "Lit review guide",
+      "topic": "Plagiarism",
+      "type": "multiple",
+      "question": "Which statements about AI tools in the coursework are TRUE per the guide?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allowed: exploring ideas and finding sources (check them)"
+        },
+        {
+          "id": "B",
+          "text": "Not allowed: writing, rewriting or polishing your report or slides"
+        },
+        {
+          "id": "C",
+          "text": "Save prompts and answers for the 'AI use declaration' appendix"
+        },
+        {
+          "id": "D",
+          "text": "Copy-pasting images from elsewhere is fine if credited"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Never copy-paste an image or table; draw your own and cite the source of the information.",
+      "origin": "generated from lecture slides",
+      "instruction": "Choose one, or all four may be correct."
+    }
+  ],
+  "chip": "Guide"
+}
