@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CN7041 Quiz 3 Practice – Lectures 6 & 7</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1d2433;--muted:#5d6678;--border:#d9deea;--accent:#3b5bdb;--accent-ink:#fff;--ok:#1b8a4b;--ok-bg:#e6f6ec;--bad:#c92a2a;--bad-bg:#fdeaea;--miss-bg:#fff4db;--miss:#b7791f}
+@media(prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2030;--text:#e8ebf3;--muted:#9aa3b8;--border:#2e3550;--accent:#7c93ff;--accent-ink:#10142a;--ok:#4cd488;--ok-bg:#15301f;--bad:#ff7b7b;--bad-bg:#3a1b1e;--miss-bg:#3a2f14;--miss:#f2c066}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.5rem;margin:.2em 0}
+.sub{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text);padding:10px 16px}
+button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,.opt:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.setup label{display:flex;gap:10px;align-items:center;margin:10px 0}
+select{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--text)}
+.bar{height:8px;background:var(--border);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.9rem;gap:8px;flex-wrap:wrap}
+.tag{display:inline-block;font-size:.75rem;padding:2px 8px;border-radius:99px;border:1px solid var(--border);color:var(--muted)}
+.q{font-size:1.15rem;font-weight:600;margin:12px 0 4px}
+.hint{color:var(--muted);font-size:.88rem;margin:0 0 12px}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--border);border-radius:12px;padding:12px 14px;margin:8px 0;cursor:pointer;background:var(--card)}
+.opt:hover{border-color:var(--accent)}
+.opt input{margin-top:5px;width:18px;height:18px;accent-color:var(--accent);flex:none}
+.opt .l{font-weight:700;color:var(--muted);min-width:1.2em}
+.opt.sel{border-color:var(--accent)}
+.opt.ok{border-color:var(--ok);background:var(--ok-bg)}
+.opt.bad{border-color:var(--bad);background:var(--bad-bg)}
+.opt.miss{border-color:var(--miss);background:var(--miss-bg)}
+.opt .badge{margin-left:auto;font-size:.8rem;font-weight:700;white-space:nowrap}
+.ok .badge{color:var(--ok)}.bad .badge{color:var(--bad)}.miss .badge{color:var(--miss)}
+.locked .opt{cursor:default}
+.fb{margin-top:14px;border-radius:12px;padding:12px 14px;border:1px solid var(--border)}
+.fb.ok{background:var(--ok-bg);border-color:var(--ok)}.fb.bad{background:var(--bad-bg);border-color:var(--bad)}
+.fb b.h{display:block;margin-bottom:4px}
+.ref{color:var(--muted);font-size:.88rem;margin-top:6px}
+.nav{display:flex;justify-content:space-between;margin-top:18px;gap:10px;flex-wrap:wrap}
+.score{font-size:3rem;font-weight:800;margin:.1em 0}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin:14px 0}
+.dots button{width:30px;height:30px;padding:0;font-size:.72rem;border-radius:6px}
+.dots .ok{background:var(--ok-bg);border-color:var(--ok)}.dots .bad{background:var(--bad-bg);border-color:var(--bad)}
+.dots .cur{outline:2px solid var(--accent)}
+details{border:1px solid var(--border);border-radius:10px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CN7041 · Quiz 3 Practice</h1>
+  <p class="sub">The Fundamentals of Artificial Intelligence · Lectures 6 &amp; 7 · 100 multiple-choice questions</p>
+
+  <section id="start" class="card setup">
+    <p style="margin-top:0">Each question has <b>either one correct answer or all four correct</b>. Tick every option you think is right, then press <b>Check answer</b>.</p>
+    <label>Lectures:
+      <select id="lec">
+        <option value="all">Lectures 6 &amp; 7 (all 100)</option>
+        <option value="6">Lecture 6 only</option>
+        <option value="7">Lecture 7 only</option>
+      </select>
+    </label>
+    <label>Number of questions:
+      <select id="count">
+        <option value="0">All in selection</option>
+        <option value="10">10</option>
+        <option value="20">20</option>
+        <option value="30">30</option>
+        <option value="50">50</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="shuf"> Shuffle question order</label>
+    <label><input type="checkbox" id="shufopt"> Shuffle answer options</label>
+    <div class="row" style="margin-top:14px"><button class="primary" id="go">Start quiz</button></div>
+  </section>
+
+  <section id="quiz" class="hidden">
+    <div class="meta"><span id="pos"></span><span id="liveScore"></span></div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="card" id="qcard">
+      <span class="tag" id="qtag"></span>
+      <div class="q" id="qtext"></div>
+      <p class="hint">Choose one, or all four may be correct.</p>
+      <div id="opts"></div>
+      <div id="fb"></div>
+    </div>
+    <div class="nav">
+      <button id="prev">← Previous</button>
+      <div class="row">
+        <button class="primary" id="check">Check answer</button>
+        <button class="primary hidden" id="next">Next →</button>
+      </div>
+    </div>
+    <div class="row" style="margin-top:14px"><button id="finish">Finish &amp; see score</button></div>
+  </section>
+
+  <section id="result" class="hidden card">
+    <div class="meta">Your result</div>
+    <div class="score" id="big"></div>
+    <p id="msg"></p>
+    <div class="dots" id="dots"></div>
+    <div id="review"></div>
+    <div class="row" style="margin-top:14px">
+      <button class="primary" id="again">New attempt</button>
+      <button id="retryWrong">Retry wrong/skipped only</button>
+    </div>
+  </section>
+</div>
+
+<script>
+const DATA = [{"n": 1, "lec": 6, "q": "In the graduate jobs data, which column is the label?", "opts": ["Coding score", "Communication score", "Student ID", "Offer in 6 months? (Yes/No)"], "ans": [3], "why": "The label is what we want to predict: the offer. Coding and communication are the features.", "ref": "Lecture 6, slide 4"}, {"n": 2, "lec": 6, "q": "Predicting whether a graduate gets an offer (Yes or No) is an example of:", "opts": ["Regression", "Clustering", "Classification", "Data cleaning"], "ans": [2], "why": "The answer is a category (Yes or No), so it is classification.", "ref": "Lecture 6, slide 4"}, {"n": 3, "lec": 6, "q": "Deep Learning is:", "opts": ["A set of fixed if-then rules", "A type of spreadsheet", "Machine Learning with no data", "Machine Learning with many-layer neural networks"], "ans": [3], "why": "Deep Learning = Machine Learning with many-layer neural networks that learn increasingly complex patterns.", "ref": "Lecture 6, slide 9"}, {"n": 4, "lec": 6, "q": "The handwritten digits dataset used in the lecture has images of size:", "opts": ["2 × 2 pixels", "100 × 100 pixels", "8 × 8 pixels", "1,000 × 1,000 pixels"], "ans": [2], "why": "Each digit image is 8 × 8 = 64 pixels (open UCI dataset). no need to memorise!", "ref": "Lecture 6, slide 11"}, {"n": 5, "lec": 6, "q": "A computer sees a photo as:", "opts": ["A grid of numbers", "A sentence of words", "A list of rules", "A sound wave"], "ans": [0], "why": "Each pixel is one number (three numbers for colour).", "ref": "Lecture 6, slide 12"}, {"n": 6, "lec": 6, "q": "In the digits dataset, what does a pixel value of 0 mean?", "opts": ["Darkest ink", "A red pixel", "Blank paper", "A missing image"], "ans": [2], "why": "In this dataset, 0 = blank paper and 16 = darkest ink. Understand it for other cases. In other words, 0 represents the dark background, while 16 represents the brightest pixel intensity, usually part of the handwritten digit.", "ref": "Lecture 6, slide 12"}, {"n": 7, "lec": 6, "q": "Why do fixed rules fail for recognising handwritten 7s?", "opts": ["7s can be thick, thin or slanted", "A 1 also has a line going down", "A 4 can look similar", "Even thousands of rules still make mistakes"], "ans": [0, 1, 2, 3], "why": "All four are correct. This is the rule-based limit. Better: learn the patterns from many labelled examples.", "ref": "Lecture 6, slide 13"}, {"n": 8, "lec": 6, "q": "Instead of writing fixed rules, the better way to recognise digits is to:", "opts": ["Learn the patterns from many labelled examples", "Write more rules by hand", "Use only one example of each digit", "Ask the user every time"], "ans": [0], "why": "Learning from many labelled examples handles the many shapes of each digit.", "ref": "Lecture 6, slide 13"}, {"n": 9, "lec": 6, "q": "In classical Machine Learning, who designs the features (e.g., edges, colours)?", "opts": ["The network, from data", "The camera", "Nobody", "A human expert"], "ans": [3], "why": "Classic ML: a human designs the features. This is feature engineering.", "ref": "Lecture 6, slides 14, 15"}, {"n": 10, "lec": 6, "q": "In Deep Learning, who finds the useful features?", "opts": ["The network, from data", "A human expert, by hand", "The camera", "The user"], "ans": [0], "why": "Deep Learning learns useful features automatically from raw data. This is feature learning.", "ref": "Lecture 6, slides 14, 15"}, {"n": 11, "lec": 6, "q": "When training a large deep learning model from scratch, how much data is usually needed?", "opts": ["Usually one example", "Usually thousands to millions … of examples or more", "Usually exactly 10 examples", "No data at all"], "ans": [1], "why": "Feature engineering: hundreds can be enough. Feature learning: usually thousands or more.", "ref": "Lecture 6, slide 15"}, {"n": 12, "lec": 6, "q": "Classic ML with hand-designed features is usually best for:", "opts": ["Large photo collections", "Long videos", "Tables and small data", "Voice recordings"], "ans": [2], "why": "Classic ML suits tables and small data. Deep Learning suits images, sound and text.", "ref": "Lecture 6, slide 15"}, {"n": 13, "lec": 6, "q": "Which is usually easier to explain?", "opts": ["A very deep neural network", "A network with millions of weights", "Classic ML with hand-designed features", "A large language model"], "ans": [2], "why": "Feature engineering: usually easy to explain. Feature learning: usually not.", "ref": "Lecture 6, slide 15"}, {"n": 14, "lec": 6, "q": "Which of these can use Deep Learning?", "opts": ["Face unlock on your phone", "Voice assistants and speech-to-text", "Google Translate", "Smartwatch fall detection"], "ans": [0, 1, 2, 3], "why": "All four are correct. Deep Learning works on images, sound, language and sensor signals.", "ref": "Lecture 6, slide 16"}, {"n": 15, "lec": 6, "q": "On the handwritten digits (images), which model scored 0.98?", "opts": ["The decision tree", "Both models", "Neither model", "The neural network"], "ans": [3], "why": "Digits: tree 0.82, neural network 0.98. Pixels are where neural networks shine. – not to memorise but understand these.", "ref": "Lecture 6, slide 17"}, {"n": 16, "lec": 6, "q": "On the graduate jobs table (2 features, 400 rows): tree 0.75, neural network 0.80. What does this show?", "opts": ["Only a small gain, and the tree is easier to explain", "Deep Learning always wins by a lot", "The tree failed completely", "Tables need very deep networks"], "ans": [0], "why": "On a small table, the gain was small and the tree is easier to explain.", "ref": "Lecture 6, slide 17"}, {"n": 17, "lec": 6, "q": "The best model depends on:", "opts": ["The data", "The task", "The resources", "The evaluation"], "ans": [0, 1, 2, 3], "why": "All four are correct. Deep Learning does not always win.", "ref": "Lecture 6, slide 17"}, {"n": 18, "lec": 6, "q": "Which statement is correct about Deep Learning?", "opts": ["It learns features, but people still choose the data, the network and how to test it", "It never needs any human design", "It needs no data", "It always works without testing"], "ans": [0], "why": "Deep Learning learns features, but people still make the key choices.", "ref": "Lecture 6, slide 18"}, {"n": 19, "lec": 6, "q": "An artificial neuron is:", "opts": ["An exact copy of a brain neuron", "Inspired by the brain, but it is just maths", "A living cell", "A type of computer screen"], "ans": [1], "why": "‘Inspired by’ does not mean ‘works like’.", "ref": "Lecture 6, slide 23"}, {"n": 20, "lec": 6, "q": "In the brain analogy, ‘the cell body adds them up’ matches which part of an artificial neuron?", "opts": ["The output", "The input data", "Weighted sum + bias", "The label"], "ans": [2], "why": "The cell body adds signals. The artificial neuron adds the weighted inputs and the bias.", "ref": "Lecture 6, slide 23"}, {"n": 21, "lec": 6, "q": "In the brain analogy, ‘fires if strong enough’ matches:", "opts": ["The activation function", "The input", "The weight", "The dataset"], "ans": [0], "why": "The activation function decides the output.", "ref": "Lecture 6, slide 23"}, {"n": 22, "lec": 6, "q": "An input to a neuron is:", "opts": ["The final answer", "One number the neuron receives", "A learned weight", "The whole network"], "ans": [1], "why": "An input = one number the neuron receives.", "ref": "Lecture 6, slide 27"}, {"n": 23, "lec": 6, "q": "Which of these can be an input to a neuron?", "opts": ["A coding score", "A pixel value", "The output of another neuron", "How often ‘free’ appears in an email"], "ans": [0, 1, 2, 3], "why": "All four are correct. An input is a feature, a pixel, or the output of another neuron.", "ref": "Lecture 6, slide 27"}, {"n": 24, "lec": 6, "q": "A weight shows:", "opts": ["The final answer", "The starting point", "The number of layers", "How important an input is"], "ans": [3], "why": "Big weight: matters a lot. Weights are learned from data. A weight controls how strongly an input contributes to a neuron's weighted sum. Its sign indicates the direction of its contribution for a positive input.", "ref": "Lecture 6, slide 28"}, {"n": 25, "lec": 6, "q": "A negative weight:", "opts": ["Pushes the answer up", "Has no effect", "Deletes the input", "Pushes the answer down"], "ans": [3], "why": "E.g., deadline tomorrow w = −4 pushes the party decision down.", "ref": "Lecture 6, slide 28"}, {"n": 26, "lec": 6, "q": "Where do the weights come from?", "opts": ["They are learned from data", "The user types them in", "They are always 1", "They come from the camera"], "ans": [0], "why": "Weights are learned from data during training.", "ref": "Lecture 6, slide 28"}, {"n": 27, "lec": 6, "q": "For a neuron, the bias is like which part of y = m × x + c?", "opts": ["m", "x", "y", "c"], "ans": [3], "why": "Weight = m (slope). Bias = c (the starting point).", "ref": "Lecture 6, slides 30, 33"}, {"n": 28, "lec": 6, "q": "Taxi: the meter shows £3 before moving, and each mile adds £2. Which is the bias?", "opts": ["£2", "£3", "4 miles", "£11"], "ans": [1], "why": "Fare = 2 × miles + 3. The £3 starting amount is the bias. The £2 per mile is the weight.", "ref": "Lecture 6, slide 31"}, {"n": 29, "lec": 6, "q": "Taxi: fare = 2 × miles + 3. What is the fare for 4 miles?", "opts": ["£5", "£8", "£9", "£11"], "ans": [3], "why": "2 × 4 + 3 = £11.", "ref": "Lecture 6, slide 31"}, {"n": 30, "lec": 6, "q": "When the weight (m) changes, the line:", "opts": ["Moves up or down only", "Gets steeper or flatter", "Disappears", "Becomes a circle"], "ans": [1], "why": "Weight changes the slope. Bias moves the whole line up or down.", "ref": "Lecture 6, slide 33"}, {"n": 31, "lec": 6, "q": "When the bias (c) changes, the line:", "opts": ["Gets steeper or flatter", "Turns into a curve", "Moves up or down", "Stays exactly the same"], "ans": [2], "why": "The bias shifts the whole line up or down.", "ref": "Lecture 6, slide 33"}, {"n": 32, "lec": 6, "q": "Sam and Ali get the same inputs and the same weights, but different biases. What happens?", "opts": ["They always decide the same", "The weights change automatically", "They can reach different decisions", "Neither can decide"], "ans": [2], "why": "Same weights, different bias, different decision.", "ref": "Lecture 6, slide 32"}, {"n": 33, "lec": 6, "q": "Party: friend goes (x=1, w=+3), raining (x=1, w=−1), deadline (x=0, w=−4), bias −1. What is z?", "opts": ["−3", "1", "3", "0"], "ans": [1], "why": "z = 3 − 1 + 0 − 1 = 1. Above 0, so go! – take time to understand.", "ref": "Lecture 6, slide 35"}, {"n": 34, "lec": 6, "q": "Same party, but now the deadline is tomorrow (x₃ = 1). What is z, and the decision?", "opts": ["z = 1, go", "z = 5, go", "z = 0, go", "z = −3, stay home"], "ans": [3], "why": "z = 3 − 1 − 4 − 1 = −3. Below 0, so stay home.", "ref": "Lecture 6, slide 35"}, {"n": 35, "lec": 6, "q": "Friend does not go (0), no rain (0), no deadline (0), bias −1. What is z?", "opts": ["−1", "0", "1", "3"], "ans": [0], "why": "z = 0 + 0 + 0 − 1 = −1. Below 0: stay home. The bias decided!", "ref": "Lecture 6, slide 36"}, {"n": 36, "lec": 6, "q": "In output = f(z), what is f?", "opts": ["The input data", "The bias", "The label", "The activation function"], "ans": [3], "why": "z is the weighted sum. f is the activation function.", "ref": "Lecture 6, slide 37"}, {"n": 37, "lec": 6, "q": "A neuron’s output depends on:", "opts": ["The inputs (x)", "The weights (w)", "The bias (b)", "The activation function (f)"], "ans": [0, 1, 2, 3], "why": "All four are correct. output = f(w₁x₁ + w₂x₂ + … + b).", "ref": "Lecture 6, slides 34, 37"}, {"n": 38, "lec": 6, "q": "Which values are learned during training?", "opts": ["The inputs (data)", "The labels", "The weights and the bias", "The pixel values"], "ans": [2], "why": "x = inputs (data). w and b are learned in training.", "ref": "Lecture 6, slide 37"}, {"n": 39, "lec": 6, "q": "Coding 0.7 (weight 2), communication 0.8 (weight 3), bias −3. What is z?", "opts": ["3.8", "0.8", "−0.8", "1.5"], "ans": [1], "why": "z = 1.4 + 2.4 − 3 = 0.8. [A full numerical example with the jobs data. The weights here are illustrative, chosen to keep the arithmetic simple. Students can check every step with a simple math. Practice at home].", "ref": "Lecture 6, slide 38"}, {"n": 40, "lec": 6, "q": "Inputs 1 and 0, weights 2 and 5, bias −1. What is z?", "opts": ["6", "1", "7", "−1"], "ans": [1], "why": "z = 1×2 + 0×5 − 1 = 1.", "ref": "Lecture 6, slide 39"}, {"n": 41, "lec": 6, "q": "Why do we need an activation function?", "opts": ["It lets the network learn curves, not only straight lines", "It removes all the weights", "It stores the data", "It makes the network smaller"], "ans": [0], "why": "Activation = non-linearity. It bends the output so the network can follow curves.", "ref": "Lecture 6, slide 41"}, {"n": 42, "lec": 6, "q": "If you stack 100 neurons with no activation function, the result is:", "opts": ["A perfect curve", "A circle", "Still one straight line", "A random answer"], "ans": [2], "why": "Without activation, many layers act like one straight line.", "ref": "Lecture 6, slide 41"}, {"n": 43, "lec": 6, "q": "A linear activation (output = z) is typically used at the output for:", "opts": ["Predicting a number, e.g., a salary", "Choosing between 3 classes", "Yes or no only", "Hidden layers in most modern networks"], "ans": [0], "why": "Linear: any number, used for regression outputs, e.g., salary.", "ref": "Lecture 6, slides 42, 47"}, {"n": 44, "lec": 6, "q": "A step activation gives:", "opts": ["0 or 1", "Any number", "0 or more", "Values that add up to 1"], "ans": [0], "why": "Step: yes or no, a hard jump. Used in early neurons (1950s) and simple demos.", "ref": "Lecture 6, slides 42, 47"}, {"n": 45, "lec": 6, "q": "Which statements about ReLU are correct?", "opts": ["ReLU turns −2 into 0", "ReLU turns 3 into 3", "ReLU stands for Rectified Linear Unit", "ReLU is commonly used in hidden layers of neural networks."], "ans": [0, 1, 2, 3], "why": "All four are correct. Negative → 0, positive stays the same.", "ref": "Lecture 6, slides 43, 47"}, {"n": 46, "lec": 6, "q": "Why is ReLU popular?", "opts": ["It always outputs 1", "It is very fast and keeps the learning signal strong", "It needs no data", "It removes the need for layers"], "ans": [1], "why": "Fast, and it keeps the learning signal strong in deep networks.", "ref": "Lecture 6, slide 43"}, {"n": 47, "lec": 6, "q": "Which activation has the output range ‘0 to 1, adds up to 1’ and is used for 3 or more classes?", "opts": ["ReLU", "Step", "Linear", "Softmax"], "ans": [3], "why": "Softmax gives probabilities for 3 or more classes that add up to 1.", "ref": "Lecture 6, slide 47"}, {"n": 48, "lec": 6, "q": "Which output activation suits ‘walking, sitting or running’?", "opts": ["Linear", "Step", "ReLU", "Softmax"], "ans": [3], "why": "Three or more classes: softmax.", "ref": "Lecture 6, slides 47, 48"}, {"n": 49, "lec": 6, "q": "Which output activation suits ‘chance of an offer: 69%’ (yes or no)?", "opts": ["Linear", "Sigmoid", "ReLU", "Step"], "ans": [1], "why": "Sigmoid: output 0 to 1, for yes or no, e.g., offer 69%.", "ref": "Lecture 6, slide 47"}, {"n": 50, "lec": 6, "q": "The three types of layers are:", "opts": ["Start, middle, end", "Input, hidden, output", "Data, label, model", "Red, green, blue"], "ans": [1], "why": "Input: the data. Hidden: find patterns. Output: the answer.", "ref": "Lecture 6, slide 51"}, {"n": 51, "lec": 6, "q": "Hidden layers are called ‘hidden’ because:", "opts": ["They are secret", "They are switched off", "They are neither inputs nor outputs, and we do not tell them what to learn", "They have no weights"], "ans": [2], "why": "Hidden = learned in between. Not secret, just not given by us.", "ref": "Lecture 6, slides 52, 60"}, {"n": 52, "lec": 6, "q": "‘Deep’ in Deep Learning means:", "opts": ["Very large photos", "Many hidden layers", "Very slow computers", "A lot of colours"], "ans": [1], "why": "Deep = many hidden layers. Each layer builds on the one before.", "ref": "Lecture 6, slide 56"}, {"n": 53, "lec": 6, "q": "In a face network, early layers usually find:", "opts": ["A whole face", "The person’s name", "Edges and lines", "The camera model"], "ans": [2], "why": "Early: edges and lines. Middle: eyes, nose, mouth. Later: a whole face.", "ref": "Lecture 6, slide 56"}, {"n": 54, "lec": 6, "q": "LeNet, AlexNet, VGG and ResNet are examples of:", "opts": ["CNNs (Convolutional Neural Networks)", "Decision trees", "Spreadsheets", "Fixed rule systems"], "ans": [0], "why": "Their layers are convolution filters.", "ref": "Lecture 6, slides 50, 55"}, {"n": 55, "lec": 6, "q": "According to the lecture, GPT-3 (2020) has about:", "opts": ["105 parameters", "60,000 parameters", "60 million parameters", "175 billion parameters"], "ans": [3], "why": "GPT-3: 96 layers, 175 billion parameters, for language. ‘175’ is not the key – but billions vs. millions vs. thousands – get an idea. Light-weight models have less parameters and check for more ☺.", "ref": "Lecture 6, slide 55"}, {"n": 56, "lec": 6, "q": "How many parameters did our graduate jobs network have?", "opts": ["60 million", "105", "138 million", "175 billion"], "ans": [1], "why": "Our jobs network: 2 scores in, 3 layers, 105 parameters. – to get an idea. This is important to know a range or concept. Not to memorise fully.", "ref": "Lecture 6, slide 55"}, {"n": 57, "lec": 6, "q": "Which is correct about deeper networks?", "opts": ["They are always better", "They need no data", "They need more data, computing and care", "They never overfit"], "ans": [2], "why": "Deeper is not always better. Our jobs data needed only a small network.", "ref": "Lecture 6, slide 60"}, {"n": 58, "lec": 7, "q": "ReLU is like a sales bonus. If you sell below the target, your bonus is:", "opts": ["Negative", "Doubled", "Random", "0"], "ans": [3], "why": "Below the target: 0, never a negative bonus. Like ReLU: negative → 0.", "ref": "Lecture 7, slide 6"}, {"n": 59, "lec": 7, "q": "A neural network learns by:", "opts": ["Copying the answer from a database", "Guess, check, adjust, repeat", "Learning everything in one step", "Following fixed rules only"], "ans": [1], "why": "No magic. Just many small corrections.", "ref": "Lecture 7, slides 10, 11"}, {"n": 60, "lec": 7, "q": "In the learning loop, ‘check’ means:", "opts": ["Deleting the data", "Adding more layers", "Printing the result", "Finding how wrong the guess was (the error)"], "ans": [3], "why": "1. Guess. 2. Check: how wrong was it? 3. Adjust. 4. Repeat.", "ref": "Lecture 7, slide 11"}, {"n": 61, "lec": 7, "q": "In the learning loop, ‘adjust’ means:", "opts": ["Changing the data", "Changing the weights a little", "Changing the labels", "Removing all neurons"], "ans": [1], "why": "Adjust = change the weights a little.", "ref": "Lecture 7, slide 11"}, {"n": 62, "lec": 7, "q": "Paper into a bin: your arm changes a little after each miss. In a network, what changes a little after each mistake?", "opts": ["The training labels", "The weights", "The photos", "The number of examples"], "ans": [1], "why": "A network changes its weights a little after each mistake.", "ref": "Lecture 7, slide 12"}, {"n": 63, "lec": 7, "q": "Cooking: ‘Too much salt at once spoils it.’ What does this teach about learning?", "opts": ["Take small steps", "Take one huge step", "Never adjust", "Stop after the first try"], "ans": [0], "why": "Small steps! Same loop every time: guess, check, adjust, repeat.", "ref": "Lecture 7, slide 13"}, {"n": 64, "lec": 7, "q": "Which everyday examples show the learning loop (guess, check, adjust, repeat)?", "opts": ["Throwing paper into a bin", "Adding salt while cooking", "Setting the shower temperature", "Riding a bike"], "ans": [0, 1, 2, 3], "why": "All four are correct. Same loop every time.", "ref": "Lecture 7, slide 13"}, {"n": 65, "lec": 7, "q": "In the salary example: Error = ?", "opts": ["Guess × real", "Guess + real", "Real − guess", "Real ÷ 2"], "ans": [2], "why": "Error = real − guess. Error = real − guess. The error helps calculate the loss. Gradients then guide how the weights should change. It tells the network which way to change, and roughly how much.", "ref": "Lecture 7, slide 14"}, {"n": 66, "lec": 7, "q": "Real salary £25k, first guess £20k. What is the error?", "opts": ["£5k too low", "£5k too high", "£45k", "£0"], "ans": [0], "why": "25 − 20 = £5k too low.", "ref": "Lecture 7, slide 14"}, {"n": 67, "lec": 7, "q": "Gradient descent: ‘gradient’ means slope and ‘descent’ means:", "opts": ["Going up", "Standing still", "Jumping", "Going down"], "ans": [3], "why": "Gradient descent = going down the slope, in small steps.", "ref": "Lecture 7, slide 15"}, {"n": 68, "lec": 7, "q": "Foggy hill: in a network, the height of the hill represents:", "opts": ["The number of layers", "The loss (error)", "The input data", "The labels"], "ans": [1], "why": "Height = loss. Position = the weights (model parameters).", "ref": "Lecture 7, slide 15"}, {"n": 69, "lec": 7, "q": "Foggy hill: in a network, your position on the hill represents:", "opts": ["The error", "The photos", "The weights (model parameters)", "The epochs"], "ans": [2], "why": "Gradient descent moves the weights in small steps to reduce the loss.", "ref": "Lecture 7, slide 15"}, {"n": 70, "lec": 7, "q": "Kitchen: the customer says ‘Too salty!’ Who changes the most?", "opts": ["The prep cook", "The customer", "Nobody", "The sauce cook, who added the salt"], "ans": [3], "why": "Big share of blame → big change. The prep cook hardly changes.", "ref": "Lecture 7, slide 16"}, {"n": 71, "lec": 7, "q": "Backpropagation means:", "opts": ["Sending the error backwards, so every weight knows how much to change", "Sending the data forwards only", "Deleting wrong examples", "Adding new layers"], "ans": [0], "why": "‘Back’ + ‘propagate’ = spread back.", "ref": "Lecture 7, slide 17"}, {"n": 72, "lec": 7, "q": "In backpropagation, a weight with a big share of the blame gets:", "opts": ["A bigger change", "No change", "Removed", "A smaller change"], "ans": [0], "why": "Big share → bigger change. Small share → small change.", "ref": "Lecture 7, slide 17"}, {"n": 73, "lec": 7, "q": "Backpropagation calculates how each weight contributes to the loss. What then updates the weights?", "opts": ["The input data", "The optimiser, e.g., gradient descent", "The customer", "The label"], "ans": [1], "why": "Backpropagation finds the gradients. The optimiser updates the weights.", "ref": "Lecture 7, slide 17"}, {"n": 74, "lec": 7, "q": "The correct order of one training step is:", "opts": ["Update → forward → error → backward", "Backward → forward → error → update", "Forward guess → error → backward → update weights", "Error → update → forward → backward"], "ans": [2], "why": "Forward, error, back, step. Then repeat.", "ref": "Lecture 7, slides 17, 18"}, {"n": 75, "lec": 7, "q": "One epoch means:", "opts": ["One single example", "The network has seen all the training examples once", "One layer", "One weight"], "ans": [1], "why": "Epoch = all training examples once.", "ref": "Lecture 7, slide 19"}, {"n": 76, "lec": 7, "q": "Graduate jobs: 1 epoch 0.55, 5 epochs 0.79, 20 epochs 0.81, 100 epochs 0.80. What happened?", "opts": ["Performance improved at first, then levelled off", "It got worse every epoch", "It reached 1.00", "Nothing changed"], "ans": [0], "why": "More rounds help at first, then the gain levels off.", "ref": "Lecture 7, slide 19"}, {"n": 77, "lec": 7, "q": "A group of training examples processed together is called:", "opts": ["An epoch", "A layer", "A batch", "A label"], "ans": [2], "why": "6 photos in groups of 2: each group is a batch.", "ref": "Lecture 7, slide 20"}, {"n": 78, "lec": 7, "q": "6 training photos, batches of 2. How many weight updates in one epoch?", "opts": ["3", "1", "2", "6"], "ans": [0], "why": "6 ÷ 2 = 3 batches. The weights change after every batch.", "ref": "Lecture 7, slide 20"}, {"n": 79, "lec": 7, "q": "The pneumonia X-ray model was trained on about:", "opts": ["158 X-rays", "1,580 X-rays", "158,000 X-rays", "158 million X-rays"], "ans": [2], "why": "About 158,000 X-rays from 3 US hospital systems.", "ref": "Lecture 7, slide 22"}, {"n": 80, "lec": 7, "q": "Why did the X-ray model often do worse on a new hospital?", "opts": ["The new X-rays were in colour", "It had too few weights", "It had partly learned which hospital an X-ray came from", "It was never trained"], "ans": [2], "why": "It learned the hospital, not only the lungs.", "ref": "Lecture 7, slide 22"}, {"n": 81, "lec": 7, "q": "Lesson from the X-ray example:", "opts": ["Test on one hospital only", "Never use labels", "Use fewer X-rays", "Test models across multiple hospitals before clinical use"], "ans": [3], "why": "Deep learning models must be carefully tested across multiple environments.", "ref": "Lecture 7, slide 22"}, {"n": 82, "lec": 7, "q": "More epochs always make a network better on new data?", "opts": ["Yes, always", "No, it can start to memorise (overfitting)", "Yes, after 1 epoch", "Only for images"], "ans": [1], "why": "Too much practice on the same examples can cause overfitting.", "ref": "Lecture 7, slide 23"}, {"n": 83, "lec": 7, "q": "Why does a deep network need so much data?", "opts": ["It already knows everything", "Data makes it smaller", "It only needs one example", "It starts knowing nothing, so it needs many varied examples"], "ans": [3], "why": "More examples = more variety: angles, light, breeds, backgrounds.", "ref": "Lecture 7, slide 25"}, {"n": 84, "lec": 7, "q": "ImageNet has about:", "opts": ["1,000 photos in 2 classes", "12 photos in 1 class", "1.2 million labelled training photos in 1,000 classes", "1.2 billion photos in 3 classes"], "ans": [2], "why": "ImageNet: about 1.2 million labelled training photos, 1,000 classes.", "ref": "Lecture 7, slide 25"}, {"n": 85, "lec": 7, "q": "GPT-3 (2020) was trained on about:", "opts": ["300 tokens", "300 billion tokens", "300 thousand tokens", "3 million tokens"], "ans": [1], "why": "About 300 billion tokens (pieces of words).", "ref": "Lecture 7, slide 25"}, {"n": 86, "lec": 7, "q": "More training examples give more variety. Which kinds of variety does the lecture mention for photos?", "opts": ["Angles", "Light", "Breeds", "Backgrounds"], "ans": [0, 1, 2, 3], "why": "All four are correct. Variety helps the network recognise new photos.", "ref": "Lecture 7, slide 25"}, {"n": 87, "lec": 7, "q": "Pretrained networks:", "opts": ["Always need more data than new networks", "Cannot learn new tasks", "Have no weights", "Can learn new tasks using much less data"], "ans": [3], "why": "Training from scratch needs many examples. Pretrained networks need fewer for a new task.", "ref": "Lecture 7, slide 25"}, {"n": 88, "lec": 7, "q": "Why does Deep Learning need so much computing power?", "opts": ["Many weights × many examples × many epochs = billions of small sums", "It needs only one sum", "It uses no maths", "It works without computers"], "ans": [0], "why": "Billions of small sums.", "ref": "Lecture 7, slide 26"}, {"n": 89, "lec": 7, "q": "GPUs help because they:", "opts": ["Store photos only", "Remove the need for data", "Write the labels", "Do thousands of small sums at the same time"], "ans": [3], "why": "Like 1,000 helpers each marking one script.", "ref": "Lecture 7, slide 26"}, {"n": 90, "lec": 7, "q": "The lecture lists the costs of training very large models as:", "opts": ["Money, electricity and carbon", "No cost at all", "Only paper and pens", "Only a few seconds on a phone"], "ans": [0], "why": "Training very large models costs money, electricity and carbon.", "ref": "Lecture 7, slide 26"}, {"n": 91, "lec": 7, "q": "The 3 ingredients that made Deep Learning take off are:", "opts": ["Big data + fast computers (GPUs) + better methods (e.g., ReLU)", "Fixed rules + paper + pencils", "Small data + slow computers + no methods", "Only electricity"], "ans": [0], "why": "Big data + GPUs + better methods.", "ref": "Lecture 7, slide 27"}, {"n": 92, "lec": 7, "q": "Deep Learning took off around:", "opts": ["1950", "1990", "2012", "2025"], "ans": [2], "why": "Around 2012, with big data, GPUs and better methods.", "ref": "Lecture 7, slide 27"}, {"n": 93, "lec": 7, "q": "CNN stands for:", "opts": ["Computer Network Node", "Convolutional Neural Network", "Central Number Network", "Coded Neuron Number"], "ans": [1], "why": "CNN = Convolutional Neural Network.", "ref": "Lecture 7, slide 30"}, {"n": 94, "lec": 7, "q": "How does a CNN look at a photo?", "opts": ["It uses one big rule for the whole photo", "It slides a small window (a filter) over the photo", "It reads the photo as words", "It looks only at the centre pixel"], "ans": [1], "why": "Like finding Wally: scan a small area at a time.", "ref": "Lecture 7, slide 30"}, {"n": 95, "lec": 7, "q": "In a CNN, many filters:", "opts": ["Look for many different patterns", "Look for the same pattern", "Delete the photo", "Replace the labels"], "ans": [0], "why": "Each filter looks for one pattern, e.g., an edge.", "ref": "Lecture 7, slide 30"}, {"n": 96, "lec": 7, "q": "A CNN learns a hierarchy of features. The order is:", "opts": ["Objects → parts → edges", "Parts → edges → objects", "Objects only", "Edges → parts → objects"], "ans": [3], "why": "Each layer builds on the one before.", "ref": "Lecture 7, slides 31, 32"}, {"n": 97, "lec": 7, "q": "For a multiclass task, a CNN often ends with softmax, which gives values:", "opts": ["Between 0 and 1 that add up to 1", "Only 0 or 1", "Any negative number", "That add up to 100"], "ans": [0], "why": "Softmax gives a value for each class, between 0 and 1, summing to 1.", "ref": "Lecture 7, slide 32"}, {"n": 98, "lec": 7, "q": "In a standard supervised CNN, the filters are:", "opts": ["Drawn by hand", "Random forever", "Copied from the internet", "Learned from labelled examples using backpropagation and an optimiser"], "ans": [3], "why": "The filters are learned weights.", "ref": "Lecture 7, slide 32"}, {"n": 99, "lec": 7, "q": "Face unlock on your phone uses:", "opts": ["A spreadsheet", "A fixed list of rules", "A CNN-like network", "No AI at all"], "ans": [2], "why": "Face unlock recognises faces, using CNN-like networks.", "ref": "Lecture 7, slide 37"}, {"n": 100, "lec": 7, "q": "Which statements about generative AI are correct?", "opts": ["Generative AI creates new content, e.g., text, images, music or code", "Discriminative AI recognises or decides, e.g., ‘Is this email spam?’", "Discriminative AI is like a judge (‘Is this a cat or a dog?’). Generative AI is like an artist (e.g., ‘Draw me a new cat’)", "Using a generative AI tool to draft a polite email is an example of generative AI. AI-based face recognition is an example of discriminative AI."], "ans": [0, 1, 2, 3], "why": "The core difference: discriminative AI recognises, generative AI creates.", "ref": "Lecture 7, slides 40 to 42 and 58"}];
+const L = ['A','B','C','D'];
+const $ = id => document.getElementById(id);
+let run = [], idx = 0;   // run: [{q, order, sel:Set, done, correct}]
+
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function setEq(a,b){return a.size===b.size&&[...a].every(x=>b.has(x))}
+
+function start(list){
+  const so = $('shufopt').checked;
+  run = list.map(q=>({q, order: so?shuffle([0,1,2,3]):[0,1,2,3], sel:new Set(), done:false, correct:false}));
+  idx = 0;
+  $('start').classList.add('hidden'); $('result').classList.add('hidden'); $('quiz').classList.remove('hidden');
+  render();
+}
+$('go').onclick = ()=>{
+  let list = DATA.filter(q=>$('lec').value==='all'||String(q.lec)===$('lec').value);
+  if($('shuf').checked) list = shuffle(list);
+  const n = +$('count').value; if(n && n<list.length) list = list.slice(0,n);
+  start(list);
+};
+
+function render(){
+  const r = run[idx], q = r.q;
+  $('pos').textContent = `Question ${idx+1} of ${run.length}`;
+  const done = run.filter(x=>x.done), ok = done.filter(x=>x.correct).length;
+  $('liveScore').textContent = `Score: ${ok} / ${done.length}`;
+  $('prog').style.width = (done.length/run.length*100)+'%';
+  $('qtag').textContent = `Q${q.n} · Lecture ${q.lec}`;
+  $('qtext').textContent = q.q;
+  const box = $('opts'); box.innerHTML=''; box.className = r.done?'locked':'';
+  r.order.forEach((oi,k)=>{
+    const lab = document.createElement('label'); lab.className='opt';
+    const inp = document.createElement('input'); inp.type='checkbox'; inp.checked = r.sel.has(oi); inp.disabled = r.done;
+    inp.onchange = ()=>{ inp.checked ? r.sel.add(oi) : r.sel.delete(oi); lab.classList.toggle('sel',inp.checked); $('check').disabled = r.sel.size===0; };
+    const l = document.createElement('span'); l.className='l'; l.textContent = L[k]+')';
+    const t = document.createElement('span'); t.textContent = q.opts[oi];
+    lab.append(inp,l,t);
+    if(inp.checked) lab.classList.add('sel');
+    if(r.done){
+      const isAns = q.ans.includes(oi), picked = r.sel.has(oi);
+      const b = document.createElement('span'); b.className='badge';
+      if(isAns&&picked){lab.classList.add('ok');b.textContent='✓ Correct'}
+      else if(isAns){lab.classList.add('miss');b.textContent='Missed'}
+      else if(picked){lab.classList.add('bad');b.textContent='✗ Wrong'}
+      if(b.textContent) lab.append(b);
+    }
+    box.append(lab);
+  });
+  const fb = $('fb'); fb.innerHTML='';
+  if(r.done){
+    const all = q.ans.length===4;
+    const correctText = all ? 'All four options are correct.' : 'Correct answer: ' + q.ans.map(a=>L[r.order.indexOf(a)]+') '+q.opts[a]).join('; ');
+    const d = document.createElement('div'); d.className='fb '+(r.correct?'ok':'bad');
+    d.innerHTML = `<b class="h">${r.correct?'Correct!':'Not quite.'}</b><div></div><div class="ref"></div>`;
+    d.children[1].textContent = correctText + (q.why?' '+q.why:'');
+    d.children[2].textContent = q.ref ? 'See '+q.ref+'.' : '';
+    fb.append(d);
+  }
+  $('check').classList.toggle('hidden', r.done);
+  $('check').disabled = r.sel.size===0;
+  $('next').classList.toggle('hidden', !r.done);
+  $('next').textContent = idx===run.length-1 ? 'See result →' : 'Next →';
+  $('prev').disabled = idx===0;
+}
+
+$('check').onclick = ()=>{
+  const r = run[idx]; if(!r.sel.size) return;
+  r.done = true; r.correct = setEq(r.sel,new Set(r.q.ans)); render();
+};
+$('next').onclick = ()=>{ idx===run.length-1 ? showResult() : (idx++, render(), scrollTo(0,0)); };
+$('prev').onclick = ()=>{ if(idx>0){idx--;render();scrollTo(0,0)} };
+$('finish').onclick = ()=>{
+  const left = run.filter(x=>!x.done).length;
+  if(left && !confirm(`${left} question(s) unanswered. Finish anyway?`)) return;
+  showResult();
+};
+
+function showResult(){
+  $('quiz').classList.add('hidden'); $('result').classList.remove('hidden');
+  const ok = run.filter(x=>x.correct).length, n = run.length, pct = Math.round(ok/n*100);
+  $('big').textContent = `${ok} / ${n} (${pct}%)`;
+  $('msg').textContent = pct>=80 ? 'Excellent work!' : pct>=60 ? 'Good progress. Review the missed ones below.' : 'Keep going. Revisit the lecture slides referenced below.';
+  const dots = $('dots'); dots.innerHTML='';
+  run.forEach((r,i)=>{ const b=document.createElement('button'); b.textContent=r.q.n; b.title='Q'+r.q.n;
+    b.className = r.done ? (r.correct?'ok':'bad') : ''; b.onclick=()=>{ $('result').classList.add('hidden'); $('quiz').classList.remove('hidden'); idx=i; render(); }; dots.append(b); });
+  const rv = $('review'); rv.innerHTML='';
+  const wrong = run.filter(r=>!r.correct);
+  if(wrong.length){
+    const h=document.createElement('p'); h.innerHTML='<b>To review</b> ('+wrong.length+')'; rv.append(h);
+    wrong.forEach(r=>{
+      const d=document.createElement('details'); const s=document.createElement('summary');
+      s.textContent = `Q${r.q.n}. ${r.q.q}`; d.append(s);
+      const p=document.createElement('div');
+      const ans = r.q.ans.length===4 ? 'All four options are correct.' : 'Correct: '+r.q.ans.map(a=>r.q.opts[a]).join('; ');
+      p.textContent = (r.done?'':'(Not answered) ')+ans+' '+r.q.why+(r.q.ref?' ('+r.q.ref+')':'');
+      p.style.marginTop='6px'; d.append(p); rv.append(d);
+    });
+  }
+  $('retryWrong').classList.toggle('hidden', wrong.length===0);
+  scrollTo(0,0);
+}
+$('again').onclick = ()=>{ $('result').classList.add('hidden'); $('start').classList.remove('hidden'); };
+$('retryWrong').onclick = ()=>{ start(run.filter(r=>!r.correct).map(r=>r.q)); };
+</script>
+</body>
+</html>
