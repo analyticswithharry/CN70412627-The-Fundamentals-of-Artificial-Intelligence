@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Search tree: BFS, DFS and Greedy</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <style>
+      body {
+        margin: 0;
+        background: #14171e;
+        color: #e6e9ef;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 24px 16px;
+      }
+      h1 {
+        font:
+          600 1.6rem Georgia,
+          serif;
+        margin: 0 0 4px;
+      }
+      p {
+        color: #aab2c3;
+        margin: 6px 0;
+      }
+      .tabs {
+        display: flex;
+        gap: 8px;
+        margin: 16px 0;
+      }
+      button {
+        background: #222836;
+        color: #e6e9ef;
+        border: 1px solid #3a4254;
+        border-radius: 6px;
+        padding: 8px 14px;
+        font: inherit;
+        cursor: pointer;
+      }
+      button[aria-pressed="true"] {
+        background: #378add;
+        border-color: #378add;
+      }
+      button:focus-visible {
+        outline: 2px solid #6ea3ec;
+        outline-offset: 2px;
+      }
+      .scroll {
+        overflow-x: auto;
+      }
+      svg {
+        display: block;
+        width: 100%;
+        min-width: 640px;
+        height: auto;
+      }
+      .box {
+        background: #1c212b;
+        border: 1px solid #2f3644;
+        border-radius: 10px;
+        padding: 12px;
+      }
+      .info {
+        margin-top: 14px;
+      }
+      .order {
+        font:
+          14px/1.6 ui-monospace,
+          Menlo,
+          monospace;
+        color: #c3cad8;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        font-size: 13px;
+        color: #aab2c3;
+        margin-top: 8px;
+      }
+      .legend i {
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        margin-right: 5px;
+        vertical-align: -1px;
+      }
+      .wm {
+        text-align: center;
+        color: #8a93a6;
+        font-size: 13px;
+        margin-top: 28px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>The search tree</h1>
+      <p>
+        Start at A, reach goal N. Pick an algorithm to see the order it expands
+        nodes (the number on each node) and the solution it finds.
+      </p>
+      <div class="tabs" id="tabs"></div>
+      <div class="box">
+        <div class="scroll"><svg id="t" viewBox="0 0 1000 300"></svg></div>
+        <div class="legend">
+          <span
+            ><i style="background: #2b2b2b; border: 1px solid #fff6"></i>Dead
+            end / not on solution</span
+          ><span><i style="background: #4a6fa5"></i>Expanded</span
+          ><span><i style="background: #97c459"></i>Solution path</span>
+        </div>
+      </div>
+      <div class="info">
+        <p id="what"></p>
+        <div class="order" id="ord"></div>
+      </div>
+      <p class="wm">© Hemant Thapa Copyright 2026</p>
+    </main>
+    <script>
+      const SS = {
+        A: ["B"],
+        B: ["C"],
+        C: ["D", "G"],
+        D: ["E"],
+        E: ["F"],
+        F: [],
+        G: ["H"],
+        H: ["K", "I"],
+        K: ["L"],
+        L: ["M"],
+        M: ["N"],
+        N: [],
+        I: ["J"],
+        J: [],
+      };
+      const H = {
+        A: 10,
+        B: 9,
+        C: 8,
+        D: 7,
+        E: 6,
+        F: 5,
+        G: 8,
+        H: 6,
+        I: 5,
+        J: 4,
+        K: 5,
+        L: 4,
+        M: 2,
+        N: 0,
+      };
+      const DESC = {
+        BFS: "Breadth-first uses a queue: oldest discovered node first, so it sweeps the tree level by level. It finds the shortest path but expands every node at a level before going deeper.",
+        DFS: "Depth-first uses a stack: newest node first, so it dives down one branch and backtracks at dead ends. It uses little memory but gives no shortest-path guarantee.",
+        Greedy:
+          "Greedy picks the frontier node with the lowest heuristic h. It is fast when h is trustworthy, but here h(D)=7 beats h(G)=8 and lures it into the dead end D, E, F.",
+      };
+      function run(kind) {
+        const fr = ["A"],
+          par = { A: null },
+          ord = [];
+        while (fr.length) {
+          let n;
+          if (kind === "BFS") n = fr.shift();
+          else if (kind === "DFS") n = fr.pop();
+          else {
+            n = fr.reduce((a, b) =>
+              H[b] < H[a] || (H[b] == H[a] && b < a) ? b : a,
+            );
+            fr.splice(fr.indexOf(n), 1);
+          }
+          ord.push(n);
+          if (n === "N") {
+            const s = [];
+            for (let x = n; x; x = par[x]) s.unshift(x);
+            return { ord, sol: s };
+          }
+          const k = SS[n].filter((c) => !(c in par));
+          k.forEach((c) => (par[c] = n));
+          fr.push(...(kind === "DFS" ? [...k].reverse() : k));
+        }
+        return { ord, sol: [] };
+      }
+      const lvl = { A: 0 },
+        y = {},
+        pos = {};
+      let row = 0;
+      (function f(n) {
+        for (const c of SS[n]) {
+          lvl[c] = lvl[n] + 1;
+          f(c);
+        }
+      })("A");
+      (function p(n) {
+        const k = SS[n];
+        if (!k.length) y[n] = row++;
+        else {
+          k.forEach(p);
+          y[n] = k.reduce((s, c) => s + y[c], 0) / k.length;
+        }
+      })("A");
+      for (const n in y) pos[n] = [60 + lvl[n] * 110, 50 + y[n] * 90];
+      const NS = "http://www.w3.org/2000/svg",
+        svg = document.getElementById("t");
+      function el(t, a, x) {
+        const e = document.createElementNS(NS, t);
+        for (const k in a) e.setAttribute(k, a[k]);
+        if (x != null) e.textContent = x;
+        svg.appendChild(e);
+      }
+      function show(kind) {
+        const r = run(kind),
+          on = (a, b) => {
+            const i = r.sol.indexOf(a);
+            return i >= 0 && r.sol[i + 1] === b;
+          };
+        svg.innerHTML =
+          '<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#888"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#97C459"/></marker></defs>';
+        for (let l = 0; l <= 8; l++) {
+          el("line", {
+            x1: 60 + l * 110,
+            x2: 60 + l * 110,
+            y1: 22,
+            y2: 290,
+            stroke: "#444",
+            "stroke-dasharray": "4 4",
+          });
+          el(
+            "text",
+            {
+              x: 60 + l * 110,
+              y: 14,
+              fill: "#aaa",
+              "font-size": 11,
+              "text-anchor": "middle",
+            },
+            "Level " + l,
+          );
+        }
+        for (const a in SS)
+          for (const b of SS[a]) {
+            const [x1, y1] = pos[a],
+              [x2, y2] = pos[b],
+              L = Math.hypot(x2 - x1, y2 - y1),
+              ux = (x2 - x1) / L,
+              uy = (y2 - y1) / L,
+              p = on(a, b);
+            el("line", {
+              x1: x1 + ux * 21,
+              y1: y1 + uy * 21,
+              x2: x2 - ux * 24,
+              y2: y2 - uy * 24,
+              stroke: p ? "#97C459" : "#888",
+              "stroke-width": p ? 3 : 1.5,
+              "marker-end": `url(#${p ? "g" : "a"})`,
+            });
+          }
+        for (const n in pos) {
+          const [x, yy] = pos[n],
+            i = r.ord.indexOf(n),
+            s = r.sol.includes(n);
+          el("circle", {
+            cx: x,
+            cy: yy,
+            r: 21,
+            fill: s ? "#97C459" : i >= 0 ? "#4a6fa5" : "#2b2b2b",
+            stroke: "#fff",
+            "stroke-width": 0.8,
+          });
+          el(
+            "text",
+            {
+              x,
+              y: yy + 5,
+              fill: "#fff",
+              "font-weight": 700,
+              "font-size": 14,
+              "text-anchor": "middle",
+            },
+            n,
+          );
+          if (i >= 0)
+            el(
+              "text",
+              {
+                x: x + 22,
+                y: yy - 18,
+                fill: "#EF9F27",
+                "font-size": 12,
+                "font-weight": 700,
+                "text-anchor": "middle",
+              },
+              "#" + (i + 1),
+            );
+          if (kind === "Greedy")
+            el(
+              "text",
+              {
+                x,
+                y: yy + 36,
+                fill: "#bbb",
+                "font-size": 10,
+                "text-anchor": "middle",
+              },
+              "h=" + H[n],
+            );
+        }
+        document.getElementById("what").textContent = DESC[kind];
+        document.getElementById("ord").innerHTML =
+          `Expansion order: ${r.ord.join(" → ")} (${r.ord.length} nodes)<br>Solution: ${r.sol.join(" → ")}`;
+        document
+          .querySelectorAll("#tabs button")
+          .forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === kind));
+      }
+      for (const [k, n] of [
+        ["BFS", "Breadth-First"],
+        ["DFS", "Depth-First"],
+        ["Greedy", "Greedy"],
+      ]) {
+        const b = document.createElement("button");
+        b.textContent = n;
+        b.dataset.k = k;
+        b.onclick = () => show(k);
+        document.getElementById("tabs").appendChild(b);
+      }
+      show("BFS");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Search tree: BFS, DFS and Greedy</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <style>
+      body {
+        margin: 0;
+        background: #14171e;
+        color: #e6e9ef;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 24px 16px;
+      }
+      h1 {
+        font:
+          600 1.6rem Georgia,
+          serif;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font: 600 1rem system-ui;
+        margin: 0 0 8px;
+      }
+      p {
+        color: #aab2c3;
+        margin: 6px 0;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        margin: 14px 0;
+      }
+      button,
+      select {
+        background: #222836;
+        color: #e6e9ef;
+        border: 1px solid #3a4254;
+        border-radius: 6px;
+        padding: 8px 14px;
+        font: inherit;
+        cursor: pointer;
+      }
+      #pause {
+        background: #b5772a;
+        border-color: #b5772a;
+        min-width: 84px;
+      }
+      button:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+      }
+      button[aria-pressed="true"] {
+        background: #378add;
+        border-color: #378add;
+      }
+      #play {
+        background: #2f7d4f;
+        border-color: #2f7d4f;
+        min-width: 84px;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      input:focus-visible {
+        outline: 2px solid #6ea3ec;
+        outline-offset: 2px;
+      }
+      input[type="range"] {
+        flex: 1;
+        min-width: 140px;
+      }
+      .box {
+        background: #1c212b;
+        border: 1px solid #2f3644;
+        border-radius: 10px;
+        padding: 12px;
+        margin-top: 12px;
+      }
+      .scroll {
+        overflow-x: auto;
+      }
+      svg {
+        display: block;
+        width: 100%;
+        min-width: 640px;
+        height: auto;
+      }
+      .msg {
+        font-weight: 600;
+        min-height: 3em;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 12px;
+      }
+      .mono {
+        font:
+          14px/1.7 ui-monospace,
+          Menlo,
+          monospace;
+        color: #c3cad8;
+      }
+      .ds {
+        display: flex;
+        gap: 8px;
+        align-items: stretch;
+      }
+      .ds.stack {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .items {
+        display: flex;
+        gap: 6px;
+      }
+      .stack .items {
+        flex-direction: column;
+      }
+      .lab {
+        font-size: 12px;
+        color: #8fb4ee;
+        align-self: center;
+        max-width: 120px;
+      }
+      .stack .lab {
+        max-width: none;
+      }
+      .chip {
+        background: #2b3140;
+        border: 2px solid #ef9f27;
+        border-radius: 8px;
+        padding: 4px 8px;
+        min-width: 84px;
+        display: flex;
+        flex-direction: column;
+        font-size: 11px;
+        color: #c3cad8;
+      }
+      .chip b {
+        font-size: 18px;
+        color: #fff;
+      }
+      .chip.new {
+        background: #3a3220;
+        box-shadow: 0 0 0 2px #fff4;
+      }
+      .empty {
+        color: #8a93a6;
+        font-style: italic;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        font-size: 13px;
+        color: #aab2c3;
+        margin-top: 8px;
+      }
+      .legend i {
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        margin-right: 5px;
+        vertical-align: -1px;
+      }
+      .wm {
+        text-align: center;
+        color: #8a93a6;
+        font-size: 13px;
+        margin-top: 28px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>The search tree, step by step</h1>
+      <p>
+        Press Play. Watch the frontier (the to-do list) and which end each
+        algorithm takes from.
+      </p>
+      <div class="row" id="tabs"></div>
+      <div class="row">
+        <button id="prev">Back</button><button id="play">Play</button
+        ><button id="pause">Pause</button><button id="next">Next</button
+        ><button id="reset">Reset</button>
+        <input
+          type="range"
+          id="sl"
+          min="0"
+          max="0"
+          value="0"
+          aria-label="Step"
+        /><span id="sn"></span>
+        <select id="speed" aria-label="Speed">
+          <option value="1600">Slow</option>
+          <option value="1000" selected>Normal</option>
+          <option value="500">Fast</option>
+        </select>
+      </div>
+      <div class="box">
+        <div class="msg" id="msg" aria-live="polite"></div>
+        <div class="scroll"><svg id="t" viewBox="0 0 1000 300"></svg></div>
+        <div class="legend">
+          <span
+            ><i style="background: #2b2b2b; border: 1px solid #fff6"></i
+            >Untouched</span
+          ><span><i style="background: #ef9f27"></i>In frontier</span
+          ><span><i style="background: #378add"></i>Just removed</span
+          ><span><i style="background: #4a6fa5"></i>Visited</span
+          ><span><i style="background: #97c459"></i>Solution</span>
+        </div>
+      </div>
+      <div class="cols">
+        <div class="box">
+          <h2 id="dst"></h2>
+          <div class="scroll"><div id="ds"></div></div>
+          <p id="rule"></p>
+        </div>
+        <div class="box">
+          <h2>Level and path</h2>
+          <div class="mono" id="lp"></div>
+        </div>
+      </div>
+      <p class="wm">© Hemant Thapa Copyright 2026</p>
+    </main>
+    <script>
+      const SS = {
+        A: ["B"],
+        B: ["C"],
+        C: ["D", "G"],
+        D: ["E"],
+        E: ["F"],
+        F: [],
+        G: ["H"],
+        H: ["K", "I"],
+        K: ["L"],
+        L: ["M"],
+        M: ["N"],
+        N: [],
+        I: ["J"],
+        J: [],
+      };
+      const H = {
+        A: 10,
+        B: 9,
+        C: 8,
+        D: 7,
+        E: 6,
+        F: 5,
+        G: 8,
+        H: 6,
+        I: 5,
+        J: 4,
+        K: 5,
+        L: 4,
+        M: 2,
+        N: 0,
+      };
+      const P0 = { A: null };
+      (function f(n) {
+        for (const c of SS[n]) {
+          P0[c] = n;
+          f(c);
+        }
+      })("A");
+      const pathOf = (n) => {
+          const p = [];
+          for (let x = n; x; x = P0[x]) p.unshift(x);
+          return p;
+        },
+        lv = (n) => pathOf(n).length - 1;
+      const INFO = {
+        BFS: {
+          t: "FIFO queue: first in, first out",
+          r: "Remove from the FRONT, add new nodes at the BACK. Older (shallower) nodes always leave first, so levels never decrease from front to back and the tree is swept level by level.",
+        },
+        DFS: {
+          t: "LIFO stack: last in, first out",
+          r: "Push and pop at the TOP. The newest node leaves first, so the search dives deeper on one branch and only returns to older nodes at a dead end.",
+        },
+        Greedy: {
+          t: "Priority queue sorted by h",
+          r: "Keep the frontier sorted by heuristic h (ties by name) and remove the lowest h. Level and path do not matter, only the estimate does.",
+        },
+      };
+      const RULE = {
+        BFS: "front of queue",
+        DFS: "top of stack",
+        Greedy: "lowest h",
+      };
+      function build(kind) {
+        const fr = ["A"],
+          par = { A: null },
+          ord = [],
+          st = [];
+        const disp = () =>
+          kind === "Greedy"
+            ? [...fr].sort((a, b) => H[a] - H[b] || (a < b ? -1 : 1))
+            : kind === "DFS"
+              ? [...fr].reverse()
+              : [...fr];
+        st.push({
+          cur: null,
+          fr: disp(),
+          added: ["A"],
+          vis: [],
+          sol: [],
+          msg: "Start: put A in the frontier.",
+        });
+        while (fr.length) {
+          let n;
+          if (kind === "BFS") n = fr.shift();
+          else if (kind === "DFS") n = fr.pop();
+          else {
+            n = disp()[0];
+            fr.splice(fr.indexOf(n), 1);
+          }
+          ord.push(n);
+          if (n === "N") {
+            const sol = pathOf(n);
+            st.push({
+              cur: n,
+              fr: disp(),
+              added: [],
+              vis: [...ord],
+              sol,
+              msg: `Remove N (${RULE[kind]}): it is the goal! Solution: ${sol.join(" → ")}`,
+            });
+            return st;
+          }
+          const k = SS[n].filter((c) => !(c in par));
+          k.forEach((c) => (par[c] = n));
+          fr.push(...(kind === "DFS" ? [...k].reverse() : k));
+          const add = k.length
+            ? kind === "DFS"
+              ? `Push ${[...k].reverse().join(", ")} (${k[0]} lands on top)`
+              : `Add ${k.join(", ")}`
+            : "Nothing to add (dead end)";
+          st.push({
+            cur: n,
+            fr: disp(),
+            added: k,
+            vis: [...ord],
+            sol: [],
+            msg: `Remove ${n} (${RULE[kind]}${kind === "Greedy" ? ", h=" + H[n] : ""}). ${add}.`,
+          });
+        }
+        return st;
+      }
+      const S = {};
+      for (const k in INFO) S[k] = build(k);
+      const lvl = {},
+        y = {},
+        pos = {};
+      let row = 0;
+      for (const n in SS) lvl[n] = lv(n);
+      (function p(n) {
+        const k = SS[n];
+        if (!k.length) y[n] = row++;
+        else {
+          k.forEach(p);
+          y[n] = k.reduce((s, c) => s + y[c], 0) / k.length;
+        }
+      })("A");
+      for (const n in y) pos[n] = [60 + lvl[n] * 110, 50 + y[n] * 90];
+      const NS = "http://www.w3.org/2000/svg",
+        svg = document.getElementById("t");
+      function el(t, a, x) {
+        const e = document.createElementNS(NS, t);
+        for (const k in a) e.setAttribute(k, a[k]);
+        if (x != null) e.textContent = x;
+        svg.appendChild(e);
+      }
+      let kind = "BFS",
+        timer = null;
+      const sl = document.getElementById("sl"),
+        $ = (id) => document.getElementById(id);
+      function chip(n, isNew) {
+        return `<div class="chip${isNew ? " new" : ""}"><b>${n}</b><span>Level ${lvl[n]}</span><span>${pathOf(n).join("→")}</span>${kind === "Greedy" ? `<span>h=${H[n]}</span>` : ""}</div>`;
+      }
+      function render() {
+        const st = S[kind],
+          i = +sl.value,
+          s = st[i];
+        svg.innerHTML =
+          '<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#888"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#97C459"/></marker></defs>';
+        for (let l = 0; l <= 8; l++) {
+          el("line", {
+            x1: 60 + l * 110,
+            x2: 60 + l * 110,
+            y1: 22,
+            y2: 290,
+            stroke: "#444",
+            "stroke-dasharray": "4 4",
+          });
+          el(
+            "text",
+            {
+              x: 60 + l * 110,
+              y: 14,
+              fill: "#aaa",
+              "font-size": 11,
+              "text-anchor": "middle",
+            },
+            "Level " + l,
+          );
+        }
+        const on = (a, b) => {
+          const j = s.sol.indexOf(a);
+          return j >= 0 && s.sol[j + 1] === b;
+        };
+        for (const a in SS)
+          for (const b of SS[a]) {
+            const [x1, y1] = pos[a],
+              [x2, y2] = pos[b],
+              L = Math.hypot(x2 - x1, y2 - y1),
+              ux = (x2 - x1) / L,
+              uy = (y2 - y1) / L,
+              p = on(a, b);
+            el("line", {
+              x1: x1 + ux * 21,
+              y1: y1 + uy * 21,
+              x2: x2 - ux * 24,
+              y2: y2 - uy * 24,
+              stroke: p ? "#97C459" : "#888",
+              "stroke-width": p ? 3 : 1.5,
+              "marker-end": `url(#${p ? "g" : "a"})`,
+            });
+          }
+        for (const n in pos) {
+          const [x, yy] = pos[n],
+            vi = s.vis.indexOf(n);
+          const c = s.sol.includes(n)
+            ? "#97C459"
+            : n === s.cur
+              ? "#378ADD"
+              : s.fr.includes(n)
+                ? "#EF9F27"
+                : vi >= 0
+                  ? "#4a6fa5"
+                  : "#2b2b2b";
+          el("circle", {
+            cx: x,
+            cy: yy,
+            r: 21,
+            fill: c,
+            stroke: "#fff",
+            "stroke-width": 0.8,
+          });
+          el(
+            "text",
+            {
+              x,
+              y: yy + 5,
+              fill: "#fff",
+              "font-weight": 700,
+              "font-size": 14,
+              "text-anchor": "middle",
+            },
+            n,
+          );
+          if (vi >= 0)
+            el(
+              "text",
+              {
+                x: x + 22,
+                y: yy - 18,
+                fill: "#EF9F27",
+                "font-size": 12,
+                "font-weight": 700,
+                "text-anchor": "middle",
+              },
+              "#" + (vi + 1),
+            );
+          if (kind === "Greedy")
+            el(
+              "text",
+              {
+                x,
+                y: yy + 36,
+                fill: "#bbb",
+                "font-size": 10,
+                "text-anchor": "middle",
+              },
+              "h=" + H[n],
+            );
+        }
+        $("msg").textContent = `Step ${i}/${st.length - 1}: ${s.msg}`;
+        $("sn").textContent = `${i}/${st.length - 1}`;
+        $("dst").textContent = "Frontier as a " + INFO[kind].t;
+        $("rule").textContent = INFO[kind].r;
+        const items = s.fr.length
+          ? s.fr.map((n) => chip(n, s.added.includes(n))).join("")
+          : '<span class="empty">empty</span>';
+        const lab =
+          kind === "DFS"
+            ? ["▼ TOP: push and pop here", "BOTTOM: oldest, waits longest"]
+            : kind === "BFS"
+              ? ["◀ FRONT: leaves first", "BACK: new nodes join ▶"]
+              : ["◀ LOWEST h: leaves first", "HIGHEST h ▶"];
+        $("ds").innerHTML =
+          kind === "DFS"
+            ? `<div class="ds stack"><div class="lab">${lab[0]}</div><div class="items">${items}</div><div class="lab">${lab[1]}</div></div>`
+            : `<div class="ds"><div class="lab">${lab[0]}</div><div class="items">${items}</div><div class="lab">${lab[1]}</div></div>`;
+        const c = s.cur;
+        $("lp").innerHTML =
+          (c
+            ? `Just removed: <b>${c}</b><br>Level: ${lvl[c]}<br>Path from A: ${pathOf(c).join(" → ")}<br>`
+            : "Nothing removed yet.<br>") +
+          `<br>Frontier levels: ${s.fr.map((n) => n + "=L" + lvl[n]).join(", ") || "–"}<br><br>Visited (node, level):<br>${s.vis.map((n) => n + "(L" + lvl[n] + ")").join(" → ") || "none"}`;
+        document
+          .querySelectorAll("#tabs button")
+          .forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === kind));
+      }
+      function stop() {
+        clearInterval(timer);
+        timer = null;
+        $("play").disabled = false;
+        $("pause").disabled = true;
+      }
+      function start() {
+        stop();
+        timer = setInterval(() => {
+          if (+sl.value >= +sl.max) return stop();
+          sl.value = +sl.value + 1;
+          render();
+        }, +$("speed").value);
+        $("play").disabled = true;
+        $("pause").disabled = false;
+      }
+      function pick(k) {
+        stop();
+        kind = k;
+        sl.max = S[k].length - 1;
+        sl.value = 0;
+        render();
+      }
+      for (const [k, n] of [
+        ["BFS", "Breadth-First"],
+        ["DFS", "Depth-First"],
+        ["Greedy", "Greedy"],
+      ]) {
+        const b = document.createElement("button");
+        b.textContent = n;
+        b.dataset.k = k;
+        b.onclick = () => pick(k);
+        $("tabs").appendChild(b);
+      }
+      $("play").onclick = () => {
+        if (timer) return;
+        if (+sl.value >= +sl.max) sl.value = 0;
+        render();
+        start();
+      };
+      $("pause").onclick = stop;
+      $("prev").onclick = () => {
+        sl.value = Math.max(0, +sl.value - 1);
+        render();
+      };
+      $("next").onclick = () => {
+        sl.value = Math.min(+sl.max, +sl.value + 1);
+        render();
+      };
+      $("reset").onclick = () => {
+        stop();
+        sl.value = 0;
+        render();
+      };
+      $("speed").onchange = () => {
+        if (timer) start();
+      };
+      sl.oninput = render;
+      pick("BFS");
+    </script>
+  </body>
+</html>
